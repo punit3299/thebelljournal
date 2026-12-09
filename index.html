@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Bell Journal · Daily pre-market news brief for India and US</title>
+<meta name="description" content="A 30-second pre-market news brief for the Indian and US stock markets: overnight cues, index levels, company announcements and today's calendar. News only, no buy or sell calls.">
+<meta property="og:title" content="The Bell Journal · Pre-market news brief">
+<meta property="og:description" content="Overnight cues, index levels, company news and today's calendar for India and the US. News only, no buy or sell calls.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f3f4f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Archivo+Narrow:wght@600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Layout: a pre-market bulletin per market — status bar, opening signal, overnight cues, stocks in today's news, levels, timeline. */
+:root{
+  --bg:#f3f4f1;--panel:#ffffff;--ink:#12151b;--mute:#5b616b;--faint:#8b9099;--line:#dfe1dc;
+  --acc:#2346d8;--accbg:#e7ebfb;--up:#0b8a4d;--dn:#c8322b;--upbg:#e2f3ea;--dnbg:#fbe8e6;--flat:#e9eae6;--warn:#8a5a00;--warnbg:#fbf1dc;
+  --f-display:"Archivo Narrow","Arial Narrow",system-ui,sans-serif;
+  --f-body:Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101216;--panel:#171a1f;--ink:#eceef1;--mute:#a3a8b1;--faint:#767b84;--line:#272b32;--acc:#8ea6ff;--accbg:#1d2440;--up:#3fd08a;--dn:#ff6b62;--upbg:#14301f;--dnbg:#3a1a19;--flat:#22262c;--warn:#f0c060;--warnbg:#3a2e14;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101216;--panel:#171a1f;--ink:#eceef1;--mute:#a3a8b1;--faint:#767b84;--line:#272b32;--acc:#8ea6ff;--accbg:#1d2440;--up:#3fd08a;--dn:#ff6b62;--upbg:#14301f;--dnbg:#3a1a19;--flat:#22262c;--warn:#f0c060;--warnbg:#3a2e14;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+a,button,summary{-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-body);margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-weight:500}
+.up{color:var(--up)}.dn{color:var(--dn)}
+a{color:var(--acc)}
+[hidden]{display:none!important}
+
+/* masthead + market tabs */
+header.mast{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px;flex-wrap:wrap}
+.logo{font:700 20px/1 var(--f-display);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.logo span{color:var(--acc)}
+.tabs{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}
+.tab{all:unset;cursor:pointer;font:600 14px var(--f-body);padding:7px 14px;border-radius:7px;color:var(--mute);white-space:nowrap}
+.tab small{font:500 11px var(--f-mono);color:var(--faint);margin-left:6px}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--panel)}
+.tab[aria-selected="true"] small{color:color-mix(in srgb,var(--panel) 70%,transparent)}
+.tab:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
+/* hero + status */
+.hero{padding-block:28px 20px}
+.status{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.chip{display:inline-flex;align-items:center;gap:7px;font:600 12.5px var(--f-body);letter-spacing:.04em;padding:5px 10px;border-radius:999px;background:var(--accbg);color:var(--acc);white-space:nowrap}
+.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.chip.live{background:var(--upbg);color:var(--up)}
+.chip.closed{background:var(--flat);color:var(--mute)}
+.chip.old{background:var(--warnbg);color:var(--warn)}
+.meta{font:500 13px var(--f-mono);color:var(--mute)}
+h1{font:700 clamp(32px,5.2vw,56px)/1.04 var(--f-display);margin:0 0 12px;text-wrap:balance;letter-spacing:-.01em;max-width:32ch}
+.lede{font-size:18px;color:var(--mute);margin:0;text-wrap:pretty}
+.note-old{margin-top:16px;background:var(--warnbg);color:var(--warn);border-radius:10px;padding:10px 14px;font-size:14.5px}
+
+/* sections */
+section{padding-block:30px 6px}
+h2{font:700 27px/1.1 var(--f-display);margin:0 0 6px;letter-spacing:-.005em}
+.h2sub{color:var(--mute);margin:0 0 18px;font-size:15px;text-wrap:pretty}
+.lab{font:600 12px var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin:0 0 8px}
+
+/* signal */
+.signal{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}
+.sig{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.gn{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
+.gn .big{font:700 50px/1 var(--f-display)}
+.gn .d{font-size:18px}
+.sig p{margin:12px 0 0;color:var(--mute);font-size:15px}
+.mood{display:flex;flex-direction:column;gap:9px}
+.mood .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.mood .row:last-child{border-bottom:0;padding-bottom:0}
+.mood .row .num{white-space:nowrap}
+
+/* cues */
+.cues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cue{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.cue .ic{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font:700 14px var(--f-mono)}
+.cue .ic.up{background:var(--upbg);color:var(--up)}.cue .ic.dn{background:var(--dnbg);color:var(--dn)}.cue .ic.fl{background:var(--flat);color:var(--mute)}
+.cue .t{font-weight:600;font-size:15px}.cue .s{color:var(--mute);font-size:13.5px}
+.cue .v{font-size:14.5px;text-align:right;white-space:nowrap}
+
+/* stocks in today's news */
+/* company news: one band per sector — heading and cue on the left (sticky), companies on the right, so every row lines up and reads top to bottom */
+.sc2{display:flex;flex-direction:column;gap:18px}
+.sc2>.scard{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);column-gap:36px;row-gap:0;padding:24px 26px 10px;align-items:start;scroll-margin-top:92px}
+.sc2>.scard .shead{position:sticky;top:92px}
+.sc2>.scard .stk{border-left:1px solid var(--line);padding-left:32px;min-width:0}
+.sc2>.scard .stk li:first-child{padding-top:0}
+.hdr-r{display:flex;align-items:center;gap:10px;margin-left:auto}
+.theme{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);flex:none;transition:background-color .15s,border-color .15s}
+.theme:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.theme:active{transform:scale(.96)}
+.theme .i-sun{display:none}
+:root[data-theme="dark"] .theme .i-moon{display:none}
+:root[data-theme="dark"] .theme .i-sun{display:block}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme .i-moon{display:none}:root:not([data-theme="light"]) .theme .i-sun{display:block}}
+@media (hover:hover){.theme:hover{background:var(--flat);border-color:color-mix(in srgb,var(--ink) 25%,var(--line))}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 16px}
+.chips a{display:inline-flex;align-items:center;min-height:36px;font:600 13px var(--f-body);text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 13px;transition:border-color .15s,color .15s,background-color .15s}
+.chips a b{color:var(--acc);margin-left:6px;font:600 12px var(--f-mono)}
+.chips a:active{background:var(--accbg)}
+.src-btn{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:5px 11px;margin-left:auto;border-radius:8px;border:1px solid color-mix(in srgb,var(--acc) 35%,transparent);background:var(--accbg);color:var(--acc);font:600 12.5px var(--f-body);text-decoration:none;white-space:nowrap;transition:background-color .15s,color .15s,border-color .15s}
+.src-btn:active{transform:scale(.98)}
+.stk .sc{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:4px;font:600 12px var(--f-body);color:var(--mute)}
+.ctx{margin-top:8px;font-size:13.5px;line-height:1.45;color:var(--mute);background:var(--bg);border-radius:8px;padding:8px 11px}
+.ctx b{font-weight:600;color:var(--ink)}
+details.how-more{margin-top:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 20px}
+details.how-more summary{cursor:pointer;font-weight:600}
+.scard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px 8px;display:flex;flex-direction:column;gap:4px;transition:border-color .15s,box-shadow .15s}
+.scard .top{display:flex;justify-content:space-between;align-items:center;gap:8px 10px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:4px;border-bottom:2px solid var(--ink)}
+.scard .cnt{font:600 12px var(--f-body);color:var(--mute);background:var(--flat);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.scard .gcue{margin:0 0 6px;font-size:14px;color:var(--mute);text-wrap:pretty}
+.scard h3{margin:0;font:700 21px/1.15 var(--f-display);letter-spacing:-.005em}
+.tag{flex:none;font:600 11px/1.4 var(--f-body);letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:6px;white-space:nowrap;margin-top:2px}
+.tag.pos{background:var(--upbg);color:var(--up)}.tag.neg{background:var(--dnbg);color:var(--dn)}.tag.mix{background:var(--flat);color:var(--mute)}
+.cue2{font-size:14px;color:var(--mute);margin:0;padding:10px 12px;background:var(--bg);border-radius:8px}
+.stk{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.stk li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:14px 0;border-top:1px solid var(--line)}
+.stk li:first-child{border-top:0;padding-top:2px}
+.stk .nm{font-weight:650;font-size:16px;line-height:1.35}
+.stk .sy{display:inline-block;font:500 11px var(--f-mono);color:var(--mute);background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:0 6px;margin-left:6px;white-space:nowrap;vertical-align:2px}
+.stk .px{font:500 14px var(--f-mono);color:var(--ink);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stk .px small{display:block;font:600 10px var(--f-body);letter-spacing:.07em;text-transform:uppercase;color:var(--faint);margin-bottom:1px}
+.stk .nw{grid-column:1/-1;margin-top:6px}
+.stk .fact{margin:0;font-size:15.5px;line-height:1.5;color:var(--ink);text-wrap:pretty}
+.stk .meta{margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font:500 12.5px var(--f-body);color:var(--mute)}
+.stk .meta .k{color:var(--acc);font-weight:600}
+.refs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
+.refs .rf{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.refs .rf span{display:block;font:600 11px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.refs .rf b{display:block;margin-top:4px;font:500 16px var(--f-mono);font-variant-numeric:tabular-nums}
+.refs .rf small{display:block;font-size:12.5px;color:var(--mute);margin-top:2px}
+.refnote{font-size:12.5px;color:var(--faint);margin:8px 0 0}
+@media (max-width:860px){.refs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+.bd{font:600 10px/1.6 var(--f-body);letter-spacing:.07em;text-transform:uppercase;border-radius:5px;padding:1px 7px;white-space:nowrap;background:var(--accbg);color:var(--acc)}
+.bd.when{background:var(--flat);color:var(--mute)}
+
+/* levels */
+.ladder{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 22px 20px;max-width:640px}
+.lad{display:flex;flex-direction:column;position:relative}
+.lad::before{content:"";position:absolute;left:7px;top:18px;bottom:18px;width:2px;background:var(--line)}
+.lvr{display:grid;grid-template-columns:16px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 0;border-top:1px dashed var(--line)}
+.lvr:first-child{border-top:0}
+.lvr .dot{width:14px;height:14px;border-radius:50%;position:relative;z-index:1;background:var(--faint);border:3px solid var(--panel)}
+.lvr.r .dot{background:var(--up)}.lvr.s .dot{background:var(--dn)}.lvr.c .dot{background:var(--ink)}.lvr.g .dot{background:var(--acc)}
+.lvr .ln{font-size:14.5px}
+.lvr.c .ln,.lvr.g .ln{font-weight:600}
+.lvr.g .ln,.lvr.g .lvv{color:var(--acc)}
+.lvr .lvv{font-size:15px;text-align:right;white-space:nowrap}
+.lvr .dist{font-size:12.5px;color:var(--faint);text-align:right;min-width:76px;white-space:nowrap}
+.lvr.r .dist{color:var(--up)}.lvr.s .dist{color:var(--dn)}
+.ladnote{font-size:13.5px;color:var(--mute);margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+
+/* timeline */
+.tl{display:flex;flex-direction:column;border-left:2px solid var(--line);margin:14px 0 0 8px}
+.te{position:relative;padding:0 0 18px 22px}
+.te:last-child{padding-bottom:0}
+.te::before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--panel);border:2px solid var(--acc)}
+.te .when{font:500 13px var(--f-mono);color:var(--acc)}
+.te h3{margin:2px 0;font-size:16.5px}.te p{margin:0;color:var(--mute);font-size:14.5px}
+
+/* habits */
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.box h3{margin:0 0 10px;font-size:17px}
+.box ol{margin:0;padding-left:20px}.box li{margin-bottom:8px}
+.state{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;color:var(--mute);margin-top:8px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-block:24px 48px;color:var(--mute);font-size:13.5px}
+footer p{margin:0 0 10px;text-wrap:pretty}
+
+.glance{margin:18px 0 0;padding:16px 20px 16px 38px;background:var(--panel);border:1px solid var(--line);border-radius:14px;font-size:16px}
+.glance li{margin:4px 0}
+.glance-h{font:600 12px var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin:22px 0 0}
+.explain{background:var(--accbg);border:1px solid color-mix(in srgb,var(--acc) 25%,transparent);border-radius:14px;padding:18px 22px;margin-top:14px}
+.explain .lab{color:var(--acc);margin-bottom:4px}
+.explain h3{margin:0 0 6px;font-size:18px}.explain p{margin:0;color:var(--ink)}
+.src{font-size:12.5px;margin-left:6px;white-space:nowrap}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tab{min-height:40px;transition:background-color .15s,color .15s}
+.tab:active{transform:scale(.98)}
+/* hover states only where a pointer exists, so taps on phones don't leave a stuck colour */
+@media (hover:hover){
+  .tab:hover{color:var(--ink);background:color-mix(in srgb,var(--line) 55%,transparent)}
+  .tab[aria-selected="true"]:hover{background:var(--ink);color:var(--panel)}
+  .chips a:hover{border-color:var(--acc);color:var(--acc)}
+  .src-btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+  .scard:hover{border-color:color-mix(in srgb,var(--acc) 40%,var(--line));box-shadow:0 6px 18px -12px color-mix(in srgb,var(--ink) 35%,transparent)}
+  .cue:hover{border-color:color-mix(in srgb,var(--ink) 22%,var(--line))}
+  .box:hover,.how-more:hover{border-color:color-mix(in srgb,var(--ink) 22%,var(--line))}
+  .stk li:hover .nm{color:var(--acc)}
+  .stk li .nm{transition:color .15s}
+}
+@media (max-width:860px){
+  .signal,.cues,.how{grid-template-columns:minmax(0,1fr)}
+  .sc2>.scard{grid-template-columns:minmax(0,1fr);row-gap:12px;padding:20px 20px 8px}
+  .sc2>.scard .shead{position:static}
+  .sc2>.scard .shead .top{border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:0}
+  .sc2>.scard .stk{border-left:0;padding-left:0}
+  .refs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mrow{justify-content:center}
+}
+@media (max-width:520px){
+  .wrap{padding-left:14px;padding-right:14px}
+  .mrow{gap:10px}.logo{font-size:18px}
+  .hdr-r{width:100%;margin-left:0}.tabs{flex:1 1 0}.tab{flex:1 1 0;padding:9px 10px;font-size:15px}.tab small{display:none}
+  .theme{width:40px;height:40px}
+  .hero{padding-block:20px 14px}
+  .status{gap:6px 8px}.status .chip[style]{margin-left:0!important}
+  h1{font-size:clamp(30px,9vw,40px)}
+  .lede{font-size:16.5px}
+  h2{font-size:24px}
+  .gn .big{font-size:42px}.ladder{padding:14px 16px 16px}.lvr{gap:10px}.lvr .dist{min-width:0}
+  .sig,.scard{padding:16px}
+  .scard h3{font-size:19px}
+  .stk li{grid-template-columns:minmax(0,1fr);row-gap:6px;padding:14px 0}
+  .stk .px{text-align:left}
+  .stk .px small{display:inline;margin-right:6px}
+  .src-btn{margin-left:0;min-height:40px;padding:8px 14px;font-size:13.5px}
+  .chips a{min-height:40px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-inline:-14px;padding-inline:14px;padding-bottom:4px}
+  .chips::-webkit-scrollbar{display:none}
+  .chips a{flex:none}
+  .cue{grid-template-columns:30px minmax(0,1fr);row-gap:4px;align-items:start}
+  .cue .v{grid-column:2;text-align:left;white-space:normal;max-width:none}
+  .stk .sy{white-space:normal}
+  .mood .row{flex-wrap:wrap;row-gap:2px}
+  .mood .row .num{white-space:normal;text-align:right;min-width:0;overflow-wrap:anywhere}
+  .gn{flex-wrap:wrap}.gn .d{font-size:16px}
+  .glance{padding:14px 16px 14px 34px;font-size:15.5px}
+}
+.cue .v{max-width:22ch}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap mrow">
+  <div class="logo">The Bell <span>Journal</span></div>
+  <div class="hdr-r">
+    <div class="tabs" role="tablist" aria-label="Market">
+      <button class="tab" role="tab" data-m="in" aria-selected="true">India<small>NSE</small></button>
+      <button class="tab" role="tab" data-m="us" aria-selected="false">US<small>NYSE · Nasdaq</small></button>
+    </div>
+    <button id="theme" class="theme" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div class="status"><span class="chip" id="chip">Loading…</span><span class="meta" id="meta"></span><span class="chip closed" style="margin-left:auto">News only · No buy/sell calls</span></div>
+  <h1 id="headline">Today's pre-market brief</h1>
+  <p class="lede" id="lede">Loading this morning's brief…</p>
+  <div class="note-old" id="oldnote" hidden></div>
+  <div id="glanceWrap" hidden><div class="glance-h">Today in 30 seconds</div><ul class="glance" id="glance"></ul></div>
+</div>
+
+<div id="content" hidden>
+<section class="wrap" style="padding-top:0" aria-labelledby="h-open">
+  <h2 id="h-open">Pre-market indicator</h2>
+  <p class="h2sub" id="sigsub"></p>
+  <div class="signal">
+    <div class="sig">
+      <div class="lab" id="sigLab"></div>
+      <div class="gn"><span class="big num" id="sigVal"></span><span class="d num" id="sigChg"></span></div>
+      <p id="sigNote"></p>
+    </div>
+    <div class="sig mood" id="last"></div>
+  </div>
+  <div id="refWrap" hidden><div class="refs" id="refs"></div><p class="refnote" id="refNote"></p></div>
+</section>
+
+<section class="wrap" aria-labelledby="h-sx">
+  <h2 id="h-sx">Company news since the last close</h2>
+  <p class="h2sub" id="sxsub"></p>
+  <div class="chips" id="sxchips"></div>
+  <div class="sc2" id="sclist"></div>
+</section>
+
+<section class="wrap" aria-labelledby="h-cues">
+  <h2 id="h-cues">What changed overnight</h2>
+  <p class="h2sub">Green: usually positive for the overall market. Red: usually negative. Grey: mixed or neutral. These describe the market as a whole, not any single stock.</p>
+  <div class="cues" id="cuelist"></div>
+</section>
+
+<section class="wrap" aria-labelledby="h-tl">
+  <h2 id="h-tl">Today's calendar</h2>
+  <div class="tl" id="tl"></div>
+</section>
+
+<section class="wrap" aria-labelledby="h-use">
+  <h2 id="h-use">How to read this brief</h2>
+  <div class="explain" id="exbox" hidden><div class="lab">Explainer</div><h3 id="exT"></h3><p id="exP"></p></div>
+  <div class="how" style="grid-template-columns:minmax(0,1fr)">
+    <div class="box"><h3>Good to know today</h3><ol id="tips"></ol></div>
+  </div>
+  <details class="how-more"><summary>How to check a company headline yourself</summary><ol>
+      <li>Read the company's own filing on the NSE or BSE website (or the SEC for US companies) before trusting a headline.</li>
+      <li>Compare the amount with the company's yearly revenue to judge its size.</li>
+      <li>Check when the news came out. News from before the last close may already be in the price.</li>
+    </ol></details>
+</section>
+</div>
+<div class="wrap"><div class="state" id="state" hidden></div></div>
+</main>
+
+<footer><div class="wrap">
+  <p id="disc"></p>
+  <p id="src"></p>
+  <p><strong>Editorial policy.</strong> The Bell Journal reports news and data from public sources: exchange filings, company releases, government data and named news reports. Companies appear only when they make news, never because of a view on their shares. If we get a fact wrong, we correct it in the next brief.</p>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>typeof v==='number'&&isFinite(v);
+const arr=v=>Array.isArray(v)?v:[];
+const dirc=d=>d==='up'?'up':d==='dn'?'dn':'';
+const MK={
+  in:{file:'edition.json',tz:'Asia/Kolkata',open:[9,15],close:[15,30],cur:'₹',loc:'en-IN',name:'Indian market',
+      openLbl:'9:15 AM IST',briefLbl:'about 8:40 AM IST on trading days',
+      sigsub:'GIFT Nifty trades before the Indian market opens and gives an early read on where the Nifty may start. It is an indicator, not a forecast.',
+      sxsub:'Grouped by type of announcement, with the source of each item. These are reported facts, not a view on any stock. The last close is the previous NSE closing price.',
+      disc:'<strong>For information and education only.</strong> The Bell Journal is not registered with SEBI as an investment adviser or research analyst. The Bell Journal reports news and data only: nothing here is a recommendation to buy, sell or hold any security, and nothing here predicts prices. Companies appear only because they made news. Investing carries market risk; do your own research and consult a SEBI-registered professional for personal advice.',
+      prices:'NSE prices via Groww'},
+  us:{file:'us.json',tz:'America/New_York',open:[9,30],close:[16,0],cur:'$',loc:'en-US',name:'US market',
+      openLbl:'9:30 AM ET',briefLbl:'about 9:05 AM ET (7:35 PM IST in winter, 6:35 PM IST in US summer time) on US trading days',
+      sigsub:'US index futures trade before the 9:30 AM ET open and give an early read on where stocks may start. They are an indicator, not a forecast.',
+      sxsub:'Grouped by type of announcement, with the source of each item. These are reported facts, not a view on any stock. The last close is the previous official US closing price.',
+      disc:'<strong>For information and education only.</strong> The Bell Journal is not a registered investment adviser or broker in India or the US. The Bell Journal reports news and data only: nothing here is a recommendation to buy, sell or hold any security, and nothing here predicts prices. Companies appear only because they made news. US investing from India also carries currency and tax considerations; do your own research and consult a qualified professional for personal advice.',
+      prices:'US prices via INDmoney'}
+};
+const cache={},err={};
+let mkt=null;
+
+/* time helpers: wall-clock parts in a market's timezone */
+function parts(tz,d=new Date()){
+  const o={};for(const p of new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}).formatToParts(d))o[p.type]=p.value;
+  return {date:`${o.year}-${o.month}-${o.day}`,mins:(+o.hour)*60+(+o.minute),wd:o.weekday};
+}
+const dlabel=s=>{const d=new Date(String(s)+'T12:00:00Z');return isNaN(d)?String(s):d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})};
+function istOf(tz,h,m,dateStr){ /* convert a wall time in tz on dateStr to IST label */
+  try{
+    const guess=new Date(`${dateStr}T${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:00Z`);
+    const p=parts(tz,guess);const diff=((p.mins-(h*60+m))+1440*((p.date>dateStr)?1:(p.date<dateStr)?-1:0));
+    const real=new Date(guess.getTime()-diff*60000);
+    return real.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit'}).replace(/\b(am|pm)\b/i,s=>s.toUpperCase())+' IST';
+  }catch(e){return ''}
+}
+const fmtMins=m=>{const h=Math.floor(m/60),mm=m%60;return h?`${h}h ${mm}m`:`${mm}m`};
+
+function status(M,E){
+  const now=parts(M.tz),o=M.open[0]*60+M.open[1],c=M.close[0]*60+M.close[1];
+  const wk=now.wd==='Sat'||now.wd==='Sun';
+  if(E.date>now.date)return {cls:'',txt:`Brief for ${dlabel(E.date)} · before the open`};
+  if(E.date<now.date){
+    if(wk||now.mins<o)return {cls:'old',txt:`Last brief · ${dlabel(E.date)}`,old:`This is the brief for ${dlabel(E.date)}. The next one arrives ${M.briefLbl}, before the ${M.openLbl} open.`};
+    return {cls:'old',txt:`Older brief · ${dlabel(E.date)}`,old:`This brief was for ${dlabel(E.date)}, and today's has not arrived yet. It normally arrives ${M.briefLbl}.`};
+  }
+  if(now.mins<o)return {cls:'',txt:`Before the open · opens in ${fmtMins(o-now.mins)}`};
+  if(now.mins<c)return {cls:'live',txt:'Market open now',old:'The market is open. This brief was written before the open, so prices may have moved since.'};
+  return {cls:'closed',txt:'Closed for the day',old:`Today's session has ended. The next brief arrives ${M.briefLbl}.`};
+}
+
+function money(M,v){return num(v)?M.cur+v.toLocaleString(M.loc,{maximumFractionDigits:2}):'—'}
+const nfmt=(M,v)=>v.toLocaleString(M.loc,{maximumFractionDigits:2});
+
+function render(){
+  const M=MK[mkt],raw=cache[mkt];
+  const E=raw&&raw.format==='news'?raw:null;
+  const pending=!!raw&&!E;
+  for(const b of document.querySelectorAll('.tab'))b.setAttribute('aria-selected',String(b.dataset.m===mkt));
+  $('disc').innerHTML=M.disc;
+  if(!E){
+    $('content').hidden=true;$('oldnote').hidden=true;$('glanceWrap').hidden=true;$('refWrap').hidden=true;
+    $('chip').className='chip closed';$('chip').textContent=pending?'Updating':err[mkt]?'Not published yet':'Loading…';
+    $('meta').textContent='';
+    $('headline').textContent=mkt==='us'?'US pre-market brief':'India pre-market brief';
+    $('lede').textContent=pending?`Today's ${M.name} brief is being checked and will appear shortly. It normally arrives ${M.briefLbl}.`:err[mkt]?`The first ${M.name} brief arrives ${M.briefLbl}.`:'Loading…';
+    $('state').hidden=!(err[mkt]||pending);$('state').textContent=pending?'Please check back in a few minutes.':err[mkt]?`No ${M.name} brief has been published yet. Check back ${M.briefLbl}.`:'';
+    $('src').textContent='';return;
+  }
+  const st=status(M,E);
+  $('chip').className='chip '+st.cls;$('chip').textContent=st.txt;
+  const openIst=mkt==='us'?` (${istOf(M.tz,M.open[0],M.open[1],E.date)})`:'';
+  $('meta').textContent=[E.session_label||dlabel(E.date)+' session',E.prepared?'prepared '+E.prepared:'',`opens ${M.openLbl}${openIst}`].filter(Boolean).join(' · ');
+  $('headline').textContent=E.headline||'Pre-market brief';
+  $('lede').textContent=E.lede||'';
+  $('oldnote').hidden=!st.old;$('oldnote').textContent=st.old||'';
+  const GL=arr(E.glance);$('glanceWrap').hidden=!GL.length;$('glance').innerHTML=GL.map(x=>`<li>${esc(x)}</li>`).join('');
+  const X=E.explainer||{};$('exbox').hidden=!X.term;$('exT').textContent=X.term||'';$('exP').textContent=X.text||'';
+  $('sigsub').textContent=M.sigsub;
+  const S=E.signal||{};
+  $('sigLab').textContent=S.label||'';$('sigVal').textContent=S.value||'—';
+  $('sigChg').textContent=S.change||'';$('sigChg').className='d num '+dirc(S.dir);$('sigNote').textContent=S.note||'';
+  const L=E.last||{};
+  $('last').innerHTML=`<div class="lab">${esc(L.label||'Last session')}</div>`+arr(L.rows).map(([a,b,d])=>`<div class="row"><span>${esc(a)}</span><span class="num ${dirc(d)}">${esc(b)}</span></div>`).join('');
+  $('cuelist').innerHTML=arr(E.cues).map(([d,t,s,v])=>`<div class="cue"><span class="ic ${d==='up'||d==='dn'?d:'fl'}" aria-hidden="true">${d==='up'?'▲':d==='dn'?'▼':'•'}</span><div><div class="t">${esc(t)}</div><div class="s">${esc(s)}</div></div><span class="v num ${dirc(d)}">${esc(v)}</span></div>`).join('');
+  $('sxsub').textContent=M.sxsub;
+  const secs=arr(E.sectors);
+  $('sxchips').innerHTML=secs.map((g,i)=>`<a href="#grp${i}">${esc(g.name)}<b>${arr(g.stocks).length}</b></a>`).join('');
+  $('sclist').innerHTML=secs.length?secs.map((g,i)=>`<div class="scard" id="grp${i}"><div class="shead"><div class="top"><h3>${esc(g.name)}</h3><span class="cnt">${esc(g.count||'')}</span></div>${g.cue?`<p class="gcue">${esc(g.cue)}</p>`:''}</div><ul class="stk">${arr(g.stocks).map(([n,sy,ref,k,w,when,u,cx])=>`<li><div class="nm">${esc(n)}<span class="sy">${esc(sy)}</span></div><div class="px"><small>Last close</small>${money(M,ref)}</div><div class="nw"><p class="fact">${esc(w)}</p>${cx?`<div class="ctx"><b>Context:</b> ${esc(cx)}</div>`:''}<div class="meta">${k?`<span class="k">${esc(k)}</span>`:''}${when?`<span>${esc(when)}</span>`:''}${/^https:\/\//.test(String(u||''))?`<a class="src-btn" href="${esc(u)}" target="_blank" rel="noopener">Read source ↗<span class="sr-only"> for ${esc(n)}</span></a>`:''}</div></div></li>`).join('')}</ul></div>`).join(''):`<div class="state">${esc(E.sectors_note||'No stock-specific news met the bar this morning.')}</div>`;
+  const R=E.refs;
+  if(R&&arr(R.rows).length){$('refWrap').hidden=false;$('refs').innerHTML=arr(R.rows).map(([l,v,s])=>`<div class="rf"><span>${esc(l)}</span><b>${esc(v)}</b>${s?`<small>${esc(s)}</small>`:''}</div>`).join('');$('refNote').textContent=R.note||'';}else $('refWrap').hidden=true;
+  $('tl').innerHTML=arr(E.timeline).map(([w,t,p])=>`<div class="te"><div class="when">${esc(w)}</div><h3>${esc(t)}</h3><p>${esc(p)}</p></div>`).join('');
+  $('tips').innerHTML=arr(E.tips).map(t=>`<li>${esc(t)}</li>`).join('');
+  const src=arr(E.sources).filter(([,u])=>/^https:\/\//.test(String(u)));
+  $('src').innerHTML='Sources: '+(src.length?src.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(', ')+'; ':'')+M.prices+'. Sources sometimes differ slightly on overnight figures.';
+  $('state').hidden=true;$('content').hidden=false;
+}
+
+function load(m){
+  if(cache[m]||err[m])return Promise.resolve();
+  return fetch(MK[m].file,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{cache[m]=j}).catch(()=>{err[m]=true});
+}
+function pick(m,push){
+  mkt=m;try{history.replaceState(null,'','#'+(m==='us'?'us':'india'))}catch(e){}
+  render();load(m).then(()=>{if(mkt===m)render()});
+}
+for(const b of document.querySelectorAll('.tab'))b.addEventListener('click',()=>pick(b.dataset.m));
+document.querySelector('.tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;const n=mkt==='in'?'us':'in';pick(n);document.querySelector(`.tab[data-m="${n}"]`).focus()});
+/* theme: follow the device by default; the button stores an explicit choice */
+const root=document.documentElement,tbtn=$('theme');
+const sysDark=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null;
+const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':!!(sysDark&&sysDark.matches);
+function label(){const l=isDark()?'Switch to light mode':'Switch to dark mode';tbtn.setAttribute('aria-label',l);tbtn.title=l}
+function setTheme(t,save){
+  root.dataset.theme=t;label();
+  if(save)try{localStorage.setItem('m30-theme',t)}catch(e){}
+}
+try{const s=localStorage.getItem('m30-theme');if(s==='dark'||s==='light')root.dataset.theme=s}catch(e){}
+label();
+if(sysDark&&sysDark.addEventListener)sysDark.addEventListener('change',label);
+tbtn.addEventListener('click',()=>setTheme(isDark()?'light':'dark',true));
+/* default tab: hash, else whichever market's session is next/ongoing from India's clock (US from 5 PM to 3 AM IST) */
+let start='in';const h=location.hash.replace('#','');
+if(h==='us'||h==='india')start=h==='us'?'us':'in';
+else{const ist=parts('Asia/Kolkata');if(ist.mins>=17*60||ist.mins<3*60)start='us'}
+pick(start);
+load(start==='in'?'us':'in');
+setInterval(()=>{if(cache[mkt])render()},60000);
+}
+</script>
+</body>
+</html>
