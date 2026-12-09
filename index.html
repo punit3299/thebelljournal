@@ -280,7 +280,7 @@ footer p{margin:0 0 10px;text-wrap:pretty}
 </section>
 
 <section class="wrap" aria-labelledby="h-sx">
-  <h2 id="h-sx">Company news since the last close</h2>
+  <h2 id="h-sx">Company news since the last session</h2>
   <p class="h2sub" id="sxsub"></p>
   <div class="chips" id="sxchips"></div>
   <div class="sc2" id="sclist"></div>
@@ -314,8 +314,9 @@ footer p{margin:0 0 10px;text-wrap:pretty}
 </main>
 
 <footer><div class="wrap">
-  <p id="disc"></p>
+  <p><strong>News summary, not advice.</strong> The Bell Journal is a news summary. It is not registered with SEBI as an investment adviser or research analyst. Nothing here is a recommendation to buy, sell or hold any security, or a prediction of prices. Companies appear only because they made news. Investing carries market risk; consult a SEBI-registered professional for personal advice.</p>
   <p id="src"></p>
+  <div id="about" hidden><p><strong>About and contact.</strong> Published by [OPERATOR NAME]. Contact: [CONTACT EMAIL]. Grievance officer: [GRIEVANCE NAME], [GRIEVANCE EMAIL]. We acknowledge complaints and resolve them within 15 days.</p></div>
   <p><strong>Editorial policy.</strong> The Bell Journal reports news and data from public sources: exchange filings, company releases, government data and named news reports. Companies appear only when they make news, never because of a view on their shares. If we get a fact wrong, we correct it in the next brief.</p>
 </div></footer>
 
@@ -330,15 +331,11 @@ const MK={
   in:{file:'edition.json',tz:'Asia/Kolkata',open:[9,15],close:[15,30],cur:'₹',loc:'en-IN',name:'Indian market',
       openLbl:'9:15 AM IST',briefLbl:'about 8:40 AM IST on trading days',
       sigsub:'GIFT Nifty trades before the Indian market opens and gives an early read on where the Nifty may start. It is an indicator, not a forecast.',
-      sxsub:'Grouped by type of announcement, with the source of each item. These are reported facts, not a view on any stock. The last close is the previous NSE closing price.',
-      disc:'<strong>For information and education only.</strong> The Bell Journal is not registered with SEBI as an investment adviser or research analyst. The Bell Journal reports news and data only: nothing here is a recommendation to buy, sell or hold any security, and nothing here predicts prices. Companies appear only because they made news. Investing carries market risk; do your own research and consult a SEBI-registered professional for personal advice.',
-      prices:'NSE prices via Groww'},
+      sxsub:'Grouped by type of announcement, with the source of each item. These are reported facts, not a view on any stock.',},
   us:{file:'us.json',tz:'America/New_York',open:[9,30],close:[16,0],cur:'$',loc:'en-US',name:'US market',
       openLbl:'9:30 AM ET',briefLbl:'about 9:05 AM ET (7:35 PM IST in winter, 6:35 PM IST in US summer time) on US trading days',
       sigsub:'US index futures trade before the 9:30 AM ET open and give an early read on where stocks may start. They are an indicator, not a forecast.',
-      sxsub:'Grouped by type of announcement, with the source of each item. These are reported facts, not a view on any stock. The last close is the previous official US closing price.',
-      disc:'<strong>For information and education only.</strong> The Bell Journal is not a registered investment adviser or broker in India or the US. The Bell Journal reports news and data only: nothing here is a recommendation to buy, sell or hold any security, and nothing here predicts prices. Companies appear only because they made news. US investing from India also carries currency and tax considerations; do your own research and consult a qualified professional for personal advice.',
-      prices:'US prices via INDmoney'}
+      sxsub:'Grouped by type of announcement, with the source of each item. These are reported facts, not a view on any stock.',}
 };
 const cache={},err={};
 let mkt=null;
@@ -380,7 +377,6 @@ function render(){
   const E=raw&&raw.format==='news'?raw:null;
   const pending=!!raw&&!E;
   for(const b of document.querySelectorAll('.tab'))b.setAttribute('aria-selected',String(b.dataset.m===mkt));
-  $('disc').innerHTML=M.disc;
   if(!E){
     $('content').hidden=true;$('oldnote').hidden=true;$('glanceWrap').hidden=true;$('refWrap').hidden=true;
     $('chip').className='chip closed';$('chip').textContent=pending?'Updating':err[mkt]?'Not published yet':'Loading…';
@@ -409,13 +405,13 @@ function render(){
   $('sxsub').textContent=M.sxsub;
   const secs=arr(E.sectors);
   $('sxchips').innerHTML=secs.map((g,i)=>`<a href="#grp${i}">${esc(g.name)}<b>${arr(g.stocks).length}</b></a>`).join('');
-  $('sclist').innerHTML=secs.length?secs.map((g,i)=>`<div class="scard" id="grp${i}"><div class="shead"><div class="top"><h3>${esc(g.name)}</h3><span class="cnt">${esc(g.count||'')}</span></div>${g.cue?`<p class="gcue">${esc(g.cue)}</p>`:''}</div><ul class="stk">${arr(g.stocks).map(([n,sy,ref,k,w,when,u,cx])=>`<li><div class="nm">${esc(n)}<span class="sy">${esc(sy)}</span></div><div class="px"><small>Last close</small>${money(M,ref)}</div><div class="nw"><p class="fact">${esc(w)}</p>${cx?`<div class="ctx"><b>Context:</b> ${esc(cx)}</div>`:''}<div class="meta">${k?`<span class="k">${esc(k)}</span>`:''}${when?`<span>${esc(when)}</span>`:''}${/^https:\/\//.test(String(u||''))?`<a class="src-btn" href="${esc(u)}" target="_blank" rel="noopener">Read source ↗<span class="sr-only"> for ${esc(n)}</span></a>`:''}</div></div></li>`).join('')}</ul></div>`).join(''):`<div class="state">${esc(E.sectors_note||'No stock-specific news met the bar this morning.')}</div>`;
+  $('sclist').innerHTML=secs.length?secs.map((g,i)=>`<div class="scard" id="grp${i}"><div class="shead"><div class="top"><h3>${esc(g.name)}</h3><span class="cnt">${esc(g.count||'')}</span></div>${g.cue?`<p class="gcue">${esc(g.cue)}</p>`:''}</div><ul class="stk">${arr(g.stocks).map(([n,sy,ref,k,w,when,u,cx])=>`<li><div class="nm">${esc(n)}<span class="sy">${esc(sy)}</span></div><div class="nw"><p class="fact">${esc(w)}</p>${cx?`<div class="ctx"><b>Context:</b> ${esc(cx)}</div>`:''}<div class="meta">${k?`<span class="k">${esc(k)}</span>`:''}${when?`<span>${esc(when)}</span>`:''}${/^https:\/\//.test(String(u||''))?`<a class="src-btn" href="${esc(u)}" target="_blank" rel="noopener">Read source ↗<span class="sr-only"> for ${esc(n)}</span></a>`:''}</div></div></li>`).join('')}</ul></div>`).join(''):`<div class="state">${esc(E.sectors_note||'No stock-specific news met the bar this morning.')}</div>`;
   const R=E.refs;
   if(R&&arr(R.rows).length){$('refWrap').hidden=false;$('refs').innerHTML=arr(R.rows).map(([l,v,s])=>`<div class="rf"><span>${esc(l)}</span><b>${esc(v)}</b>${s?`<small>${esc(s)}</small>`:''}</div>`).join('');$('refNote').textContent=R.note||'';}else $('refWrap').hidden=true;
   $('tl').innerHTML=arr(E.timeline).map(([w,t,p])=>`<div class="te"><div class="when">${esc(w)}</div><h3>${esc(t)}</h3><p>${esc(p)}</p></div>`).join('');
   $('tips').innerHTML=arr(E.tips).map(t=>`<li>${esc(t)}</li>`).join('');
   const src=arr(E.sources).filter(([,u])=>/^https:\/\//.test(String(u)));
-  $('src').innerHTML='Sources: '+(src.length?src.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(', ')+'; ':'')+M.prices+'. Sources sometimes differ slightly on overnight figures.';
+  $('src').innerHTML='Sources: '+(src.length?src.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(', ')+'; ':'')+'Each item links to its source.';
   $('state').hidden=true;$('content').hidden=false;
 }
 

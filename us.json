@@ -23,21 +23,77 @@
  "last": {
   "label": "Last session · Tue 8 Dec",
   "rows": [
-   ["S&P 500", "7,257.08 · +0.48%", "up"],
-   ["Nasdaq Composite", "24,026.10 · +0.84%", "up"],
-   ["Dow Jones", "50,738.80 · +0.63%", "up"],
-   ["VIX (fear gauge)", "21.83 · Tue close", "dn"]
+   [
+    "S&P 500",
+    "7,257.08 · +0.48%",
+    "up"
+   ],
+   [
+    "Nasdaq Composite",
+    "24,026.10 · +0.84%",
+    "up"
+   ],
+   [
+    "Dow Jones",
+    "50,738.80 · +0.63%",
+    "up"
+   ],
+   [
+    "VIX (fear gauge)",
+    "21.83 · Tue close",
+    "dn"
+   ]
   ]
  },
  "cues": [
-  ["dn", "S&P 500 futures", "Lower at 8:19 AM ET ahead of the Fed decision", "-0.3%"],
-  ["dn", "Nasdaq 100 futures", "Leading the dip as chip-equipment shares fell overseas on a draft US export-rule bill", "-0.5%"],
-  ["dn", "Dow futures", "Small loss before the open", "-0.3%"],
-  ["dn", "US Treasury yields", "10-year slipped just under 5%; 2-year below 4.80%", "10Y <5.0%"],
-  ["fl", "Crude oil", "Brent about $90.9 and WTI about $82.3, little changed", "WTI ≈$82"],
-  ["up", "Gold", "Near $3,800 an ounce in futures; spot up about 0.5%", "≈$3,800"],
-  ["up", "Bitcoin", "Up about 3.9% to around $49,300", "≈$49.3K"],
-  ["fl", "Global markets", "Nikkei -1.10% and Hang Seng -0.49%; DAX +0.53% and FTSE 100 +0.24% in Europe", "Mixed"]
+  [
+   "dn",
+   "S&P 500 futures",
+   "Lower at 8:19 AM ET ahead of the Fed decision",
+   "-0.3%"
+  ],
+  [
+   "dn",
+   "Nasdaq 100 futures",
+   "Leading the dip as chip-equipment shares fell overseas on a draft US export-rule bill",
+   "-0.5%"
+  ],
+  [
+   "dn",
+   "Dow futures",
+   "Small loss before the open",
+   "-0.3%"
+  ],
+  [
+   "dn",
+   "US Treasury yields",
+   "10-year slipped just under 5%; 2-year below 4.80%",
+   "10Y <5.0%"
+  ],
+  [
+   "fl",
+   "Crude oil",
+   "Brent about $90.9 and WTI about $82.3, little changed",
+   "WTI ≈$82"
+  ],
+  [
+   "up",
+   "Gold",
+   "Near $3,800 an ounce in futures; spot up about 0.5%",
+   "≈$3,800"
+  ],
+  [
+   "up",
+   "Bitcoin",
+   "Up about 3.9% to around $49,300",
+   "≈$49.3K"
+  ],
+  [
+   "fl",
+   "Global markets",
+   "Nikkei -1.10% and Hang Seng -0.49%; DAX +0.53% and FTSE 100 +0.24% in Europe",
+   "Mixed"
+  ]
  ],
  "sectors": [
   {
@@ -45,14 +101,86 @@
    "count": "8 companies",
    "cue": "Results released after Tuesday's close and before today's open.",
    "stocks": [
-    ["Synopsys", "SNPS", 419.81, "SEC filing", "Fiscal Q4 revenue $2.612B vs $2.255B a year earlier; non-GAAP EPS $4.42 vs $2.90; backlog about $14B, up more than $3B in the quarter.", "After close", "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm", "FY2027 outlook: revenue $11.1–11.2B and non-GAAP EPS $19.04–19.12."],
-    ["Lululemon Athletica", "LULU", 96.12, "SEC filing", "Q3 revenue $2.3B, down 9%; comparable sales down 13%; diluted EPS $1.74 vs $2.59 a year earlier.", "After close", "https://www.sec.gov/Archives/edgar/data/0001397187/000139718726000149/lulu-20261101xex991.htm", "Full-year revenue outlook $10.26–10.36B (down 7–8%); will stop selling footwear in the first half of 2027, with about $30–35M of Q4 charges."],
-    ["AeroVironment", "AVAV", 104.64, "SEC filing", "Fiscal Q2 revenue $549.5M, up 16%; adjusted EPS $0.89 vs $0.44; funded backlog $2.0B.", "After close", "https://www.sec.gov/Archives/edgar/data/0001368622/000110465926135575/avav-ex99d1.htm", "Raised FY2027 outlook on all measures: revenue now $2.175–2.275B and non-GAAP EPS $3.50–3.82."],
-    ["Chewy", "CHWY", 20.57, "SEC filing", "Q3 net sales $3.38B, up 8.3%; adjusted EPS $0.39, up $0.07; adjusted EBITDA $229.8M, up 27%.", "Pre-market", "https://www.sec.gov/Archives/edgar/data/0001766502/000162828026078019/chwyq32026exhibit991.htm", "Board added $1.25B to the share buyback, on top of about $150M left as of 1 Nov."],
-    ["Navan", "NAVN", 28.75, "SEC filing", "Fiscal Q3 revenue $273.5M, up 40%; gross booking volume $3.8B, up 46%; GAAP net loss $9.5M vs $225.4M a year earlier.", "After close", "https://www.sec.gov/Archives/edgar/data/0001639723/000162828026077939/exhibit991-q327earningspre.htm", "Raised FY2027 revenue outlook to $963–965M; Navan runs a corporate travel and expense platform."],
-    ["GameStop", "GME", 25.41, "SEC filing", "Q3 net sales $746.0M, down 9.1% from $821.0M; GAAP diluted EPS $0.06 vs $0.13; adjusted diluted EPS $0.30 vs $0.24.", "After close", "https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000074/a991-fy26q3earningsrelease.htm", "Held $5.2B in cash and short-term securities plus $5.3B of eBay shares at 31 Oct."],
-    ["Casey's General Stores", "CASY", 720.5, "Company release", "Fiscal Q2 diluted EPS $5.95, up 7.6%; inside same-store sales up 4.0%; same-store fuel gallons down 1.4%.", "After close", "https://www.stocktitan.net/news/CASY/casey-s-announces-second-quarter-bnf6dvzjzbth.html", "Raised FY2027 EBITDA growth outlook to 10–12%."],
-    ["Photronics", "PLAB", 25.3, "SEC filing", "Fiscal Q4 revenue $220.3M, up 2.1%; non-GAAP EPS $0.55 vs $0.60 a year earlier.", "Pre-market", "https://www.sec.gov/Archives/edgar/data/0000810136/000114036126047453/ef20087395_ex99-1.htm", "Q1 FY2027 outlook: revenue $203–223M and non-GAAP EPS $0.26–0.39. Photronics makes photomasks used in chipmaking."]
+    [
+     "Synopsys",
+     "SNPS",
+     null,
+     "SEC filing",
+     "Fiscal Q4 revenue $2.612B vs $2.255B a year earlier; non-GAAP EPS $4.42 vs $2.90; backlog about $14B, up more than $3B in the quarter.",
+     "After close",
+     "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm",
+     "FY2027 outlook: revenue $11.1–11.2B and non-GAAP EPS $19.04–19.12."
+    ],
+    [
+     "Lululemon Athletica",
+     "LULU",
+     null,
+     "SEC filing",
+     "Q3 revenue $2.3B, down 9%; comparable sales down 13%; diluted EPS $1.74 vs $2.59 a year earlier.",
+     "After close",
+     "https://www.sec.gov/Archives/edgar/data/0001397187/000139718726000149/lulu-20261101xex991.htm",
+     "Full-year revenue outlook $10.26–10.36B (down 7–8%); will stop selling footwear in the first half of 2027, with about $30–35M of Q4 charges."
+    ],
+    [
+     "AeroVironment",
+     "AVAV",
+     null,
+     "SEC filing",
+     "Fiscal Q2 revenue $549.5M, up 16%; adjusted EPS $0.89 vs $0.44; funded backlog $2.0B.",
+     "After close",
+     "https://www.sec.gov/Archives/edgar/data/0001368622/000110465926135575/avav-ex99d1.htm",
+     "Raised FY2027 outlook on all measures: revenue now $2.175–2.275B and non-GAAP EPS $3.50–3.82."
+    ],
+    [
+     "Chewy",
+     "CHWY",
+     null,
+     "SEC filing",
+     "Q3 net sales $3.38B, up 8.3%; adjusted EPS $0.39, up $0.07; adjusted EBITDA $229.8M, up 27%.",
+     "Pre-market",
+     "https://www.sec.gov/Archives/edgar/data/0001766502/000162828026078019/chwyq32026exhibit991.htm",
+     "Board added $1.25B to the share buyback, on top of about $150M left as of 1 Nov."
+    ],
+    [
+     "Navan",
+     "NAVN",
+     null,
+     "SEC filing",
+     "Fiscal Q3 revenue $273.5M, up 40%; gross booking volume $3.8B, up 46%; GAAP net loss $9.5M vs $225.4M a year earlier.",
+     "After close",
+     "https://www.sec.gov/Archives/edgar/data/0001639723/000162828026077939/exhibit991-q327earningspre.htm",
+     "Raised FY2027 revenue outlook to $963–965M; Navan runs a corporate travel and expense platform."
+    ],
+    [
+     "GameStop",
+     "GME",
+     null,
+     "SEC filing",
+     "Q3 net sales $746.0M, down 9.1% from $821.0M; GAAP diluted EPS $0.06 vs $0.13; adjusted diluted EPS $0.30 vs $0.24.",
+     "After close",
+     "https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000074/a991-fy26q3earningsrelease.htm",
+     "Held $5.2B in cash and short-term securities plus $5.3B of eBay shares at 31 Oct."
+    ],
+    [
+     "Casey's General Stores",
+     "CASY",
+     null,
+     "Company release",
+     "Fiscal Q2 diluted EPS $5.95, up 7.6%; inside same-store sales up 4.0%; same-store fuel gallons down 1.4%.",
+     "After close",
+     "https://www.stocktitan.net/news/CASY/casey-s-announces-second-quarter-bnf6dvzjzbth.html",
+     "Raised FY2027 EBITDA growth outlook to 10–12%."
+    ],
+    [
+     "Photronics",
+     "PLAB",
+     null,
+     "SEC filing",
+     "Fiscal Q4 revenue $220.3M, up 2.1%; non-GAAP EPS $0.55 vs $0.60 a year earlier.",
+     "Pre-market",
+     "https://www.sec.gov/Archives/edgar/data/0000810136/000114036126047453/ef20087395_ex99-1.htm",
+     "Q1 FY2027 outlook: revenue $203–223M and non-GAAP EPS $0.26–0.39. Photronics makes photomasks used in chipmaking."
+    ]
    ]
   },
   {
@@ -60,7 +188,16 @@
    "count": "1 company",
    "cue": "An all-cash takeover by a foreign buyer, announced after Tuesday's close.",
    "stocks": [
-    ["Modexus Solutions", "MOD", 204.57, "Company release", "Samsung agreed to buy Modexus for $267.35 a share in cash, an equity value of about $14.5B; both boards approved.", "After close", "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html", "Price is about 31% above Tuesday's close; needs two-thirds shareholder approval, US antitrust and CFIUS clearance; closing expected mid-2027."]
+    [
+     "Modexus Solutions",
+     "MOD",
+     null,
+     "Company release",
+     "Samsung agreed to buy Modexus for $267.35 a share in cash, an equity value of about $14.5B; both boards approved.",
+     "After close",
+     "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html",
+     "Price is about 31% above Tuesday's close; needs two-thirds shareholder approval, US antitrust and CFIUS clearance; closing expected mid-2027."
+    ]
    ]
   },
   {
@@ -68,7 +205,16 @@
    "count": "1 company",
    "cue": "Mid-stage drug trial data released before the open.",
    "stocks": [
-    ["Dianthus Therapeutics", "DNTH", 81.09, "Company release", "Phase 2 MoMeNtum trial of claseprubart in multifocal motor neuropathy met its grip-strength goal at both doses (P<0.0001) vs placebo.", "Pre-market", "https://globenewswire.com/news-release/2026/12/09/3418091/0/en/dianthus-therapeutics-announces-positive-data-for-claseprubart-from-the-phase-2-momentum-trial-in-multifocal-motor-neuropathy-with-statistically-significant-improvements-in-grip-st.html", "Clinical deterioration: 9 of 15 on placebo vs 0 of 15 and 1 of 16 on the two doses; a Phase 3 trial is planned for 2027."]
+    [
+     "Dianthus Therapeutics",
+     "DNTH",
+     null,
+     "Company release",
+     "Phase 2 MoMeNtum trial of claseprubart in multifocal motor neuropathy met its grip-strength goal at both doses (P<0.0001) vs placebo.",
+     "Pre-market",
+     "https://globenewswire.com/news-release/2026/12/09/3418091/0/en/dianthus-therapeutics-announces-positive-data-for-claseprubart-from-the-phase-2-momentum-trial-in-multifocal-motor-neuropathy-with-statistically-significant-improvements-in-grip-st.html",
+     "Clinical deterioration: 9 of 15 on placebo vs 0 of 15 and 1 of 16 on the two doses; a Phase 3 trial is planned for 2027."
+    ]
    ]
   }
  ],
@@ -77,11 +223,31 @@
   "text": "The Committee on Foreign Investment in the United States is a US government panel that reviews purchases of American companies by foreign buyers for national-security risks. It can approve a deal, ask for changes, or recommend that the President block it, so cross-border takeovers such as Samsung's purchase of Modexus usually list CFIUS clearance as a closing condition."
  },
  "timeline": [
-  ["9:30 AM ET (8:00 PM IST)", "US market opens", "Regular NYSE and Nasdaq session begins on Fed decision day."],
-  ["2:00 PM ET (12:30 AM IST Thu)", "Fed rate decision", "Policy statement and new economic projections; CME futures pricing shows about 95% odds of a 0.25-point hike."],
-  ["2:30 PM ET (1:00 AM IST Thu)", "Fed press conference", "The Fed Chair explains the decision and the rate outlook."],
-  ["4:05 PM ET (2:35 AM IST Thu)", "Earnings after the close: Broadcom, Adobe, Vail Resorts", "Broadcom and Adobe release times per company notices; Vail Resorts also reports after the close."],
-  ["5:30 PM ET (4:00 AM IST Thu)", "Nvidia quarterly filing deadline", "Nvidia's delayed 10-Q for the quarter ended 25 Oct is due today after a five-day extension; 5:30 PM ET is when the SEC filing day ends."]
+  [
+   "9:30 AM ET (8:00 PM IST)",
+   "US market opens",
+   "Regular NYSE and Nasdaq session begins on Fed decision day."
+  ],
+  [
+   "2:00 PM ET (12:30 AM IST Thu)",
+   "Fed rate decision",
+   "Policy statement and new economic projections; CME futures pricing shows about 95% odds of a 0.25-point hike."
+  ],
+  [
+   "2:30 PM ET (1:00 AM IST Thu)",
+   "Fed press conference",
+   "The Fed Chair explains the decision and the rate outlook."
+  ],
+  [
+   "4:05 PM ET (2:35 AM IST Thu)",
+   "Earnings after the close: Broadcom, Adobe, Vail Resorts",
+   "Broadcom and Adobe release times per company notices; Vail Resorts also reports after the close."
+  ],
+  [
+   "5:30 PM ET (4:00 AM IST Thu)",
+   "Nvidia quarterly filing deadline",
+   "Nvidia's delayed 10-Q for the quarter ended 25 Oct is due today after a five-day extension; 5:30 PM ET is when the SEC filing day ends."
+  ]
  ],
  "tips": [
   "On Fed decision days, prices often move little before 2:00 PM ET and then swing sharply in the minutes after the statement and during the press conference, as traders react to the rate path in the projections.",
@@ -89,25 +255,81 @@
   "For Indian investors, returns on US stocks are also affected by the rupee-dollar rate: if the rupee weakens against the dollar, the rupee value of US holdings rises even when the share price is unchanged, and the reverse also holds."
  ],
  "sources": [
-  ["SEC EDGAR – Synopsys Q4 FY2026 release", "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm"],
-  ["SEC EDGAR – Lululemon Q3 FY2026 release", "https://www.sec.gov/Archives/edgar/data/0001397187/000139718726000149/lulu-20261101xex991.htm"],
-  ["SEC EDGAR – AeroVironment Q2 FY2027 release", "https://www.sec.gov/Archives/edgar/data/0001368622/000110465926135575/avav-ex99d1.htm"],
-  ["SEC EDGAR – Chewy Q3 release", "https://www.sec.gov/Archives/edgar/data/0001766502/000162828026078019/chwyq32026exhibit991.htm"],
-  ["SEC EDGAR – Chewy 8-K (buyback increase)", "https://www.sec.gov/Archives/edgar/data/0001766502/000162828026078019/chwy-20261208.htm"],
-  ["SEC EDGAR – Navan Q3 FY2027 release", "https://www.sec.gov/Archives/edgar/data/0001639723/000162828026077939/exhibit991-q327earningspre.htm"],
-  ["SEC EDGAR – GameStop Q3 release", "https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000074/a991-fy26q3earningsrelease.htm"],
-  ["Stock Titan – Casey's Q2 release", "https://www.stocktitan.net/news/CASY/casey-s-announces-second-quarter-bnf6dvzjzbth.html"],
-  ["SEC EDGAR – Photronics Q4 FY2026 release", "https://www.sec.gov/Archives/edgar/data/0000810136/000114036126047453/ef20087395_ex99-1.htm"],
-  ["PR Newswire – Modexus and Samsung agreement", "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html"],
-  ["GlobeNewswire – Dianthus Phase 2 MoMeNtum data", "https://globenewswire.com/news-release/2026/12/09/3418091/0/en/dianthus-therapeutics-announces-positive-data-for-claseprubart-from-the-phase-2-momentum-trial-in-multifocal-motor-neuropathy-with-statistically-significant-improvements-in-grip-st.html"],
-  ["MarketScreener (Dow Jones) – Futures at 8:19 AM ET", "https://www.marketscreener.com/news/stock-futures-slide-with-nvidia-filing-fed-in-focus-update-ce7850dbd980f624"],
-  ["Yahoo Finance – Stock market today, 9 Dec", "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"],
-  ["TipRanks – Futures and global markets, 9 Dec", "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"],
-  ["La Nacion (AP) – How major US indexes fared, 8 Dec", "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1282026-nid08122026/"],
-  ["EconoTimes – Europe roundup, 9 Dec", "https://econotimes.com/Euorpe-Roundup-Euro-gains-against-dollar-ahead-of-Fed-rate-decision-European-shares-rise-Gold-rises-Oil-little-changed-Dec-9th-2026-1784886"],
-  ["Yahoo Finance (Investing.com) – Nvidia 10-Q deadline", "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html"],
-  ["Unusual Whales – Broadcom and Adobe report times", "https://unusualwhales.com/news/premarket-brief-stocks-synopsys-caseys-2026-12-09"],
-  ["Earnings Watcher – Earnings calendar 8–9 Dec", "https://earnings-watcher.com/earnings-after-hours"],
-  ["INDmoney – US prices", "https://www.indmoney.com/us-stocks"]
+  [
+   "SEC EDGAR – Synopsys Q4 FY2026 release",
+   "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm"
+  ],
+  [
+   "SEC EDGAR – Lululemon Q3 FY2026 release",
+   "https://www.sec.gov/Archives/edgar/data/0001397187/000139718726000149/lulu-20261101xex991.htm"
+  ],
+  [
+   "SEC EDGAR – AeroVironment Q2 FY2027 release",
+   "https://www.sec.gov/Archives/edgar/data/0001368622/000110465926135575/avav-ex99d1.htm"
+  ],
+  [
+   "SEC EDGAR – Chewy Q3 release",
+   "https://www.sec.gov/Archives/edgar/data/0001766502/000162828026078019/chwyq32026exhibit991.htm"
+  ],
+  [
+   "SEC EDGAR – Chewy 8-K (buyback increase)",
+   "https://www.sec.gov/Archives/edgar/data/0001766502/000162828026078019/chwy-20261208.htm"
+  ],
+  [
+   "SEC EDGAR – Navan Q3 FY2027 release",
+   "https://www.sec.gov/Archives/edgar/data/0001639723/000162828026077939/exhibit991-q327earningspre.htm"
+  ],
+  [
+   "SEC EDGAR – GameStop Q3 release",
+   "https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000074/a991-fy26q3earningsrelease.htm"
+  ],
+  [
+   "Stock Titan – Casey's Q2 release",
+   "https://www.stocktitan.net/news/CASY/casey-s-announces-second-quarter-bnf6dvzjzbth.html"
+  ],
+  [
+   "SEC EDGAR – Photronics Q4 FY2026 release",
+   "https://www.sec.gov/Archives/edgar/data/0000810136/000114036126047453/ef20087395_ex99-1.htm"
+  ],
+  [
+   "PR Newswire – Modexus and Samsung agreement",
+   "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html"
+  ],
+  [
+   "GlobeNewswire – Dianthus Phase 2 MoMeNtum data",
+   "https://globenewswire.com/news-release/2026/12/09/3418091/0/en/dianthus-therapeutics-announces-positive-data-for-claseprubart-from-the-phase-2-momentum-trial-in-multifocal-motor-neuropathy-with-statistically-significant-improvements-in-grip-st.html"
+  ],
+  [
+   "MarketScreener (Dow Jones) – Futures at 8:19 AM ET",
+   "https://www.marketscreener.com/news/stock-futures-slide-with-nvidia-filing-fed-in-focus-update-ce7850dbd980f624"
+  ],
+  [
+   "Yahoo Finance – Stock market today, 9 Dec",
+   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+  ],
+  [
+   "TipRanks – Futures and global markets, 9 Dec",
+   "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"
+  ],
+  [
+   "La Nacion (AP) – How major US indexes fared, 8 Dec",
+   "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1282026-nid08122026/"
+  ],
+  [
+   "EconoTimes – Europe roundup, 9 Dec",
+   "https://econotimes.com/Euorpe-Roundup-Euro-gains-against-dollar-ahead-of-Fed-rate-decision-European-shares-rise-Gold-rises-Oil-little-changed-Dec-9th-2026-1784886"
+  ],
+  [
+   "Yahoo Finance (Investing.com) – Nvidia 10-Q deadline",
+   "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html"
+  ],
+  [
+   "Unusual Whales – Broadcom and Adobe report times",
+   "https://unusualwhales.com/news/premarket-brief-stocks-synopsys-caseys-2026-12-09"
+  ],
+  [
+   "Earnings Watcher – Earnings calendar 8–9 Dec",
+   "https://earnings-watcher.com/earnings-after-hours"
+  ]
  ]
 }
