@@ -7,35 +7,35 @@
  "headline": "GIFT Nifty points higher as markets await the US Fed decision",
  "lede": "GIFT Nifty traded about 130 points above Tuesday's Nifty close after Wall Street rose overnight, with the US Fed's rate decision due early Thursday IST. Company news is led by GQG's ₹10,153 cr bulk sale of Adani Power shares and the schedule for Tata Steel's ₹16,756 cr open offer for APL Apollo Tubes.",
  "glance": [
-  "GIFT Nifty was at 26,065 at 7:40 AM, about 130 points above Tuesday's Nifty close of 25,935.35.",
-  "Wall Street rose on Tuesday: Nasdaq +0.84%, S&P 500 +0.48%; FIIs sold a net ₹10,230 cr in Indian shares while DIIs bought ₹14,879 cr.",
-  "GQG-linked funds sold 2.91% of Adani Power for ₹10,153 cr in bulk deals at ₹181.12 a share, NSE data show.",
-  "Tata Steel's open offer for up to 26% of APL Apollo Tubes at ₹2,301.40 a share will run from 15 to 29 Jan 2027.",
+  "GIFT Nifty was about 130 points above Tuesday's Nifty close at 7:40 AM.",
+  "Wall Street rose on Tuesday: Nasdaq +0.84%, S&P 500 +0.48%; FIIs sold a net ₹10,230 cr in Indian shares while DIIs bought ₹14,879 cr (NSE provisional).",
+  "GQG-linked funds sold 2.91% of Adani Power for ₹10,153 cr in bulk deals, NSE data show.",
+  "Tata Steel's ₹16,756 cr open offer for up to 26% of APL Apollo Tubes will run from 15 to 29 Jan 2027.",
   "Today: InCred Holdings and Veritas Finance IPOs open; the US Fed decision is due around 12:30 AM IST Thursday."
  ],
  "signal": {
   "label": "GIFT Nifty · 7:40 AM IST",
-  "value": "26,065",
-  "change": "+130 pts vs Nifty's Tue close",
+  "value": "+130 pts",
+  "change": "vs Nifty's Tuesday close",
   "dir": "up",
-  "note": "GIFT Nifty trades before India opens; a gap of about 130 points is an indicator of the opening level, not a forecast for the day. Upstox showed 26,087.5 at 6:51 AM."
+  "note": "GIFT Nifty trades before India opens; a gap of about 130 points is an indicator of the opening level, not a forecast for the day. As reported by DSIJ."
  },
  "last": {
   "label": "Last session · Tue 8 Dec",
   "rows": [
    [
     "Nifty 50",
-    "25,935.35 · +0.05%",
+    "+0.05%",
     "up"
    ],
    [
     "Sensex",
-    "84,406.94 · −0.08%",
+    "−0.08%",
     "dn"
    ],
    [
     "India VIX",
-    "14.43 · −3.54%",
+    "−3.54%",
     "dn"
    ]
   ]
@@ -44,19 +44,19 @@
   [
    "up",
    "US stocks (Tue)",
-   "Dow +0.63% to 50,738.80; S&P 500 +0.48% to 7,257.08",
+   "Dow +0.63% and S&P 500 +0.48% on Tuesday",
    "S&P +0.48%"
   ],
   [
    "up",
    "Nasdaq",
-   "Nasdaq Composite closed at 24,026.10",
+   "Nasdaq Composite led Tuesday's gains",
    "+0.84%"
   ],
   [
    "dn",
    "Asia this morning",
-   "Nikkei down about 0.9% in early trade; other Asian markets mixed",
+   "Nikkei down in early trade; other Asian markets mixed",
    "Nikkei −0.91%"
   ],
   [
@@ -74,20 +74,20 @@
   [
    "fl",
    "Brent crude",
-   "Near $91 at 7:02 AM, up 0.2%",
-   "$90.93"
+   "Little changed at 7:02 AM",
+   "+0.2%"
   ],
   [
    "fl",
    "Rupee and US yield",
-   "Rupee unchanged near 92.53/$; US 10-year yield 5.01%",
-   "₹92.53/$"
+   "Rupee unchanged against the dollar; US 10-year yield near 5%",
+   "Flat"
   ],
   [
    "dn",
    "Gold and silver",
-   "Gold −0.2% near $3,752; silver −1.1% to $44.59 at 7:02 AM",
-   "$3,752"
+   "Gold −0.2% and silver −1.1% at 7:02 AM",
+   "Gold −0.2%"
   ]
  ],
  "sectors": [
@@ -101,17 +101,17 @@
      "ADANIPOWER",
      null,
      "Exchange filing",
-     "GQG-linked funds sold 56.06 cr shares (2.91%) for ₹10,153 cr in NSE bulk deals at an average ₹181.12 a share.",
+     "GQG-linked funds sold 56.06 cr shares (2.91%) for ₹10,153 cr in NSE bulk deals.",
      "After close",
-     "https://upstox.com/news/market-news/stocks/stocks-to-watch-dec-9-swiggy-eternal-adani-power-hudco-spice-jet-coforge-vedanta-aluminium-bharat-forge/article-204697/",
-     "The deals were done during Tuesday's session, when the stock closed 5.47% lower; the seller names came in NSE bulk-deal data after the close."
+     "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/",
+     "The deals were done during Tuesday's session; the seller names came in NSE bulk-deal data after the close."
     ],
     [
      "Shilpa Medicare",
      "SHILPAMED",
      null,
      "Media report",
-     "HDFC Mutual Fund, Abu Dhabi Investment Authority and SBI Life bought 1.47% for about ₹258 cr in block deals at ₹896 a share.",
+     "HDFC Mutual Fund, Abu Dhabi Investment Authority and SBI Life bought 1.47% for about ₹258 cr in block deals.",
      "After close",
      "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-rises-130-points-to-26065-fed-decision-foreign-flows-and-crude-oil-in-focus-60863",
      "Four existing shareholders sold 28.85 lakh shares; the deals were done during Tuesday's session."
@@ -121,10 +121,10 @@
      "APLAPOLLO",
      null,
      "Media report",
-     "Tata Steel's open offer for up to 26% of the company, about 7.28 cr shares at ₹2,301.40 each, will run from 15 Jan to 29 Jan 2027.",
+     "Tata Steel's open offer for up to 26% of the company, about 7.28 cr shares, will run from 15 Jan to 29 Jan 2027.",
      "After close",
      "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-rises-130-points-to-26065-fed-decision-foreign-flows-and-crude-oil-in-focus-60863",
-     "An open offer lets existing shareholders sell to the acquirer at the stated price; Tuesday's close was ₹1,568.20."
+     "An open offer lets existing shareholders sell to the acquirer at the price fixed in the offer document; acceptance can be partial."
     ],
     [
      "Tata Steel",
@@ -150,7 +150,7 @@
      "Media report",
      "Will lend ₹5,000 cr to Adani Urban Developers for Phase I of the Dharavi redevelopment project in Mumbai.",
      "Overnight",
-     "https://upstox.com/news/market-news/stocks/stocks-to-watch-dec-9-swiggy-eternal-adani-power-hudco-spice-jet-coforge-vedanta-aluminium-bharat-forge/article-204697/",
+     "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/",
      "Announced on Tuesday; the loan will be disbursed in phases."
     ],
     [
@@ -160,7 +160,7 @@
      "Company release",
      "Signed an MoU with the Telangana government for four housing projects with ₹10,000 cr of investment.",
      "After close",
-     "https://upstox.com/news/market-news/stocks/stocks-to-watch-dec-9-swiggy-eternal-adani-power-hudco-spice-jet-coforge-vedanta-aluminium-bharat-forge/article-204697/",
+     "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/",
      "₹2,500 cr of the total is already invested; the projects are spread over about six years."
     ]
    ]
@@ -175,37 +175,10 @@
      "SKYGOLD",
      null,
      "Media report",
-     "Closed its QIP, raising about ₹1,701 cr by issuing 2.01 cr shares at ₹846 each; buyers included Motilal Oswal AMC, Edelweiss, Oxbow Master Fund and Sundaram MF.",
+     "Closed its QIP, raising about ₹1,701 cr by issuing 2.01 cr shares; buyers included Motilal Oswal AMC, Edelweiss, Oxbow Master Fund and Sundaram MF.",
      "After close",
      "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-30-pts-adani-power-hudco-swara-baby-monomark-trident-among-top-stocks-in-focus-572035-2026-12-09",
-     "The issue price is about 7% below Tuesday's close of ₹911.70; the amount raised equals about 12% of the company's market value of about ₹14,120 cr."
-    ]
-   ]
-  },
-  {
-   "name": "Legal and business updates",
-   "count": "2 companies",
-   "cue": "A foreign court claim and a reported pullback from some cities.",
-   "stocks": [
-    [
-     "Punjab Chemicals & Crop Protection",
-     "PUNJABCHEM",
-     null,
-     "Exchange filing",
-     "Adama Agricultural Solutions has sued it in the High Court in London for €25.09 mn (about ₹252 cr) over allegedly contaminated batches; the company denies the claims.",
-     "After close",
-     "https://upstox.com/news/market-news/stocks/stocks-to-watch-dec-9-swiggy-eternal-adani-power-hudco-spice-jet-coforge-vedanta-aluminium-bharat-forge/article-204697/",
-     "The claim equals about 24% of the company's market value of about ₹1,049 cr; it says there is no financial impact for now."
-    ],
-    [
-     "Swiggy",
-     "SWIGGY",
-     null,
-     "Media report",
-     "Its quick-commerce arm Instamart plans to shut operations in about 10 mostly Tier-II and Tier-III cities, reports say.",
-     "Overnight",
-     "https://upstox.com/news/market-news/stocks/stocks-to-watch-dec-9-swiggy-eternal-adani-power-hudco-spice-jet-coforge-vedanta-aluminium-bharat-forge/article-204697/",
-     "Not confirmed by the company; Instamart cut 340 jobs in late November."
+     "A QIP sells new shares only to qualified institutional buyers such as mutual funds and insurers."
     ]
    ]
   },
@@ -245,17 +218,17 @@
   [
    "10:00 AM",
    "IPO opens: InCred Holdings",
-   "₹1,494 cr issue at ₹123–130 a share; closes 11 Dec. It raised ₹445 cr from anchor investors."
+   "₹1,494 cr issue; closes 11 Dec. It raised ₹445 cr from anchor investors."
   ],
   [
    "10:00 AM",
    "IPO listings: Swara Baby Products, Monomark Engineering",
-   "Swara Baby raised ₹631.69 cr at ₹111 a share; Monomark raised ₹175.50 cr at ₹65 a share and was subscribed about 140 times."
+   "Swara Baby raised ₹631.69 cr and Monomark raised ₹175.50 cr; Monomark's issue was subscribed about 140 times."
   ],
   [
    "10:00 AM",
    "IPO opens: Veritas Finance",
-   "₹1,183.57 cr issue at ₹333–351 a share; closes 11 Dec."
+   "₹1,183.57 cr issue; closes 11 Dec."
   ],
   [
    "Thu ~12:30 AM",
@@ -265,18 +238,10 @@
  ],
  "tips": [
   "GIFT Nifty quotes move overnight; check the time beside the number, because the gap can change before 9:15 AM.",
-  "Bulk and block deals show who bought and who sold, and at what price, as reported in exchange data.",
+  "Bulk and block deals show who bought and who sold, and how many shares, as reported in exchange data.",
   "In an open offer, the offer price and dates are fixed in the filing; only shares tendered in the window are bought, and acceptance can be partial."
  ],
  "sources": [
-  [
-   "Upstox – Stocks in news, 9 Dec",
-   "https://upstox.com/news/market-news/stocks/stocks-to-watch-dec-9-swiggy-eternal-adani-power-hudco-spice-jet-coforge-vedanta-aluminium-bharat-forge/article-204697/"
-  ],
-  [
-   "Upstox – GIFT Nifty and global cues, 9 Dec",
-   "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-positive-open-on-dec-9-amid-cautious-global-cues-key-things-that-could-move-markets-today/article-204691/"
-  ],
   [
    "Business Upturn – Stocks in news, 9 Dec",
    "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/"

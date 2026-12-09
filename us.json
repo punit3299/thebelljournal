@@ -8,7 +8,7 @@
  "lede": "US stock futures were lower at about 8:20 AM ET, with Nasdaq futures down the most, as the Federal Reserve ends its two-day meeting with a quarter-point rate hike widely expected at 2:00 PM ET. Overnight company news was led by Samsung's cash deal for Modexus Solutions and results from Synopsys, Lululemon, AeroVironment, Chewy and Navan.",
  "glance": [
   "S&P 500 futures -0.3%, Nasdaq -0.5%, Dow -0.3% at 8:19 AM ET (Dow Jones).",
-  "Samsung agreed to buy Modexus Solutions for $267.35 a share in cash, about $14.5B in equity value.",
+  "Samsung agreed to buy Modexus Solutions in an all-cash deal worth about $14.5B in equity value.",
   "Lululemon: Q3 revenue $2.3B, down 9%; exiting footwear in the first half of 2027.",
   "Synopsys: Q4 revenue $2.612B, up about 16%; backlog about $14B; FY2027 revenue outlook $11.1–11.2B.",
   "Fed decision 2:00 PM ET (12:30 AM IST Thu); Broadcom and Adobe report after the close."
@@ -16,7 +16,7 @@
  "signal": {
   "label": "S&P 500 futures · 8:19 AM ET",
   "value": "-0.3%",
-  "change": "-0.3% vs the last close",
+  "change": "vs Tuesday's close",
   "dir": "dn",
   "note": "Futures point to a slightly lower start after Tuesday's 0.48% gain; Nasdaq futures were weaker at -0.5% as chip stocks fell in Europe and Asia. Futures are an indicator of early mood, not a forecast."
  },
@@ -25,23 +25,18 @@
   "rows": [
    [
     "S&P 500",
-    "7,257.08 · +0.48%",
+    "+0.48%",
     "up"
    ],
    [
     "Nasdaq Composite",
-    "24,026.10 · +0.84%",
+    "+0.84%",
     "up"
    ],
    [
     "Dow Jones",
-    "50,738.80 · +0.63%",
+    "+0.63%",
     "up"
-   ],
-   [
-    "VIX (fear gauge)",
-    "21.83 · Tue close",
-    "dn"
    ]
   ]
  },
@@ -68,25 +63,25 @@
    "dn",
    "US Treasury yields",
    "10-year slipped just under 5%; 2-year below 4.80%",
-   "10Y <5.0%"
+   "Lower"
   ],
   [
    "fl",
    "Crude oil",
-   "Brent about $90.9 and WTI about $82.3, little changed",
-   "WTI ≈$82"
+   "Brent and WTI little changed",
+   "Flat"
   ],
   [
    "up",
    "Gold",
-   "Near $3,800 an ounce in futures; spot up about 0.5%",
-   "≈$3,800"
+   "Spot gold up about 0.5% before the Fed decision",
+   "+0.5%"
   ],
   [
    "up",
    "Bitcoin",
-   "Up about 3.9% to around $49,300",
-   "≈$49.3K"
+   "Up about 3.9% overnight",
+   "+3.9%"
   ],
   [
    "fl",
@@ -193,10 +188,10 @@
      "MOD",
      null,
      "Company release",
-     "Samsung agreed to buy Modexus for $267.35 a share in cash, an equity value of about $14.5B; both boards approved.",
+     "Samsung agreed to buy Modexus in an all-cash deal with an equity value of about $14.5B; both boards approved.",
      "After close",
      "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html",
-     "Price is about 31% above Tuesday's close; needs two-thirds shareholder approval, US antitrust and CFIUS clearance; closing expected mid-2027."
+     "Needs two-thirds shareholder approval, US antitrust and CFIUS clearance; closing expected mid-2027."
     ]
    ]
   },
@@ -251,7 +246,7 @@
  ],
  "tips": [
   "On Fed decision days, prices often move little before 2:00 PM ET and then swing sharply in the minutes after the statement and during the press conference, as traders react to the rate path in the projections.",
-  "In an all-cash takeover, shareholders receive the agreed price only if the deal closes; approvals such as shareholder votes, antitrust and foreign-investment reviews can take months, which is why the share price usually trades below the offer until then.",
+  "In an all-cash takeover, shareholders receive the agreed price only if the deal closes; approvals such as shareholder votes, antitrust and foreign-investment reviews can take months.",
   "For Indian investors, returns on US stocks are also affected by the rupee-dollar rate: if the rupee weakens against the dollar, the rupee value of US holdings rises even when the share price is unchanged, and the reverse also holds."
  ],
  "sources": [
