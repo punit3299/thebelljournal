@@ -1,0 +1,163 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"NSD";src:url("nsd400.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"NSD";src:url("nsd700.woff2") format("woff2");font-weight:700}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0d12}
+body{font-family:"Inter","NSD",sans-serif;color:#f3f5f8;position:relative}
+.bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 80% 10%,#16224a 0%,transparent 60%),radial-gradient(900px 900px at 0% 100%,#0f2a1e 0%,transparent 55%),#0b0d12}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:90px 90px}
+.top{position:absolute;left:80px;right:80px;top:150px;display:flex;justify-content:space-between;align-items:center}
+.logo{font:900 44px "Inter Display";letter-spacing:.04em}
+.logo span{color:#7ea0ff}
+.date{font:600 30px "Inter";color:#9aa3b2;letter-spacing:.06em}
+.bars{position:absolute;left:80px;right:80px;top:110px;display:flex;gap:10px}
+.bars i{flex:1;height:8px;border-radius:4px;background:#ffffff22;overflow:hidden;position:relative}
+.bars i b{position:absolute;inset:0;width:0;background:#fff}
+.disc{position:absolute;left:80px;top:225px;font:600 26px "Inter";color:#c9ced8;background:#ffffff14;border:1px solid #ffffff22;padding:8px 18px;border-radius:999px}
+.scene{position:absolute;left:80px;right:80px;top:330px;bottom:560px;display:none;flex-direction:column;justify-content:center}
+.kick{font:800 34px "Inter";letter-spacing:.18em;color:#7ea0ff;text-transform:uppercase;margin-bottom:24px}
+.huge{font:900 128px/0.98 "Inter Display";letter-spacing:-.02em;text-transform:uppercase}
+.num{font:900 170px/1 "Inter Display";letter-spacing:-.03em;color:#35e08f}
+.num.red{color:#ff6b62}
+.sub{font:600 44px/1.25 "Inter";color:#d7dce5;margin-top:22px}
+.up{color:#35e08f}.dn{color:#ff6b62}
+.row{display:flex;justify-content:space-between;align-items:baseline;padding:26px 0;border-bottom:2px solid #ffffff18}
+.row .l{font:800 52px "Inter Display"}
+.row .l small{display:block;font:500 30px "Inter";color:#9aa3b2;margin-top:8px}
+.row .r{font:900 76px "Inter Display";letter-spacing:-.02em}
+.card{background:#151924;border:2px solid #ffffff1c;border-radius:36px;padding:48px 48px;position:absolute;left:0;right:0;top:0}
+.card .badge{display:inline-block;font:800 26px "Inter";letter-spacing:.1em;text-transform:uppercase;padding:10px 20px;border-radius:12px;background:#1d2a55;color:#a9bcff;margin-bottom:26px}
+.card .co{font:900 84px/1 "Inter Display";letter-spacing:-.02em;text-transform:uppercase}
+.card .what{font:600 44px/1.3 "Inter";color:#e3e7ee;margin-top:24px}
+.card .amt{font:900 104px/1 "Inter Display";letter-spacing:-.03em;color:#35e08f;margin-top:22px}
+.cnt{font:700 30px "Inter";color:#9aa3b2;margin-bottom:20px}
+.flow{display:flex;gap:24px;margin-top:10px}
+.flow div{flex:1;border-radius:28px;padding:34px 30px;background:#151924;border:2px solid #ffffff1c}
+.flow b{display:block;font:800 30px "Inter";letter-spacing:.1em;text-transform:uppercase;color:#9aa3b2}
+.flow span{display:block;font:900 84px "Inter Display";letter-spacing:-.03em;margin-top:10px}
+.flow small{display:block;font:600 30px "Inter";margin-top:6px}
+.box{margin-top:28px;border-radius:28px;padding:32px 30px;background:#151924;border:2px solid #ffffff1c}
+.box b{font:800 30px "Inter";letter-spacing:.1em;color:#7ea0ff;text-transform:uppercase}
+.box p{font:700 50px/1.25 "Inter Display";margin-top:10px}
+.cta{font:900 128px/0.98 "Inter Display";letter-spacing:-.02em;text-transform:uppercase}
+.cta span{color:#7ea0ff}
+.pill{display:inline-block;margin-top:44px;font:800 50px "Inter Display";background:#f3f5f8;color:#0b0d12;padding:24px 44px;border-radius:999px}
+/* presenter + caption */
+#host{position:absolute;left:30px;bottom:40px;width:380px;height:470px}
+#cap{position:absolute;left:400px;right:50px;bottom:190px;min-height:170px;background:#f3f5f8;color:#0b0d12;border-radius:40px;padding:30px 36px;font:800 44px/1.22 "Inter Display";letter-spacing:-.01em;box-shadow:0 14px 40px #0008}
+#cap:before{content:"";position:absolute;left:-30px;bottom:44px;border-top:22px solid transparent;border-bottom:22px solid transparent;border-right:34px solid #f3f5f8}
+#cap .w{opacity:.16}
+#cap .w.on{opacity:1}
+#cap .w.hi{color:#2346d8}
+
+.rows .row{padding:18px 0}
+.rows .row .l{font-size:46px}
+.rows .row .l small{font-size:27px}
+.rows .row .r{font-size:64px}
+.flow span{font-size:66px;white-space:nowrap}
+.deal{background:#151924;border:2px solid #ffffff1c;border-radius:28px;padding:26px 32px;margin-top:22px}
+.deal .h{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.deal .n{font:900 52px/1.05 "Inter Display";text-transform:uppercase}
+.deal .v{font:900 54px "Inter Display";color:#f3f5f8;white-space:nowrap}
+.deal p{font:600 32px/1.3 "Inter";color:#c9ced8;margin-top:10px}
+.deal .tag{display:inline-block;font:800 22px "Inter";letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:10px;background:#1d2a55;color:#a9bcff;margin-bottom:12px}
+.cnt2{font:700 30px "Inter";color:#9aa3b2;margin-bottom:18px}
+.cta{font-size:118px}
+.follow{font:600 38px "Inter";color:#9aa3b2;margin-top:26px}
+</style></head><body>
+<div class="bg"></div><div class="grid"></div>
+<div class="bars" id="bars"></div>
+<div class="top"><div class="logo">THE BELL <span>JOURNAL</span></div><div class="date">__DATE__</div></div>
+<div class="disc">News only · Not investment advice</div>
+
+__SCENES__
+<!-- presenter -->
+<svg id="host" viewBox="0 0 380 470">
+  <g id="hostBody">
+    <!-- body / blazer -->
+    <path d="M60 470 Q60 330 190 318 Q320 330 320 470 Z" fill="#2346d8"/>
+    <path d="M150 322 L190 400 L230 322 Z" fill="#f3f5f8"/>
+    <path d="M178 338 L190 352 L202 338 L196 410 L190 418 L184 410 Z" fill="#ff6b62"/>
+    <!-- neck -->
+    <rect x="166" y="280" width="48" height="48" rx="14" fill="#d9a27a"/>
+    <!-- waving arm -->
+    <g id="arm" style="transform-origin:300px 380px">
+      <path d="M296 372 Q350 320 352 250" stroke="#2346d8" stroke-width="40" stroke-linecap="round" fill="none"/>
+      <circle cx="352" cy="238" r="26" fill="#d9a27a"/>
+    </g>
+    <g id="head" style="transform-origin:190px 280px">
+      <!-- head -->
+      <ellipse cx="190" cy="190" rx="104" ry="112" fill="#e8b48c"/>
+      <!-- ears -->
+      <ellipse cx="88" cy="200" rx="16" ry="24" fill="#d9a27a"/><ellipse cx="292" cy="200" rx="16" ry="24" fill="#d9a27a"/>
+      <!-- hair -->
+      <path d="M86 176 Q80 70 190 64 Q300 66 296 176 Q284 116 236 108 Q190 132 132 110 Q96 124 86 176 Z" fill="#1d1b22"/>
+      <!-- glasses -->
+      <g stroke="#1d1b22" stroke-width="7" fill="#ffffff22">
+        <rect x="116" y="168" width="62" height="48" rx="16"/><rect x="202" y="168" width="62" height="48" rx="16"/>
+        <path d="M178 186 L202 186" fill="none"/>
+      </g>
+      <!-- eyes -->
+      <g id="eyes" style="transform-origin:190px 192px">
+        <circle cx="147" cy="192" r="9" fill="#1d1b22"/><circle cx="233" cy="192" r="9" fill="#1d1b22"/>
+      </g>
+      <!-- brows -->
+      <g id="brows" stroke="#1d1b22" stroke-width="7" stroke-linecap="round">
+        <path d="M122 152 L170 148"/><path d="M210 148 L258 152"/>
+      </g>
+      <!-- cheeks -->
+      <ellipse cx="124" cy="238" rx="16" ry="9" fill="#ff8a7a55"/><ellipse cx="256" cy="238" rx="16" ry="9" fill="#ff8a7a55"/>
+      <!-- mouth -->
+      <ellipse id="mouth" cx="190" cy="252" rx="28" ry="6" fill="#6b1f24"/>
+      <path id="smile" d="M162 248 Q190 270 218 248" stroke="#6b1f24" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
+<div id="cap"></div>
+
+<script>
+__SEG__
+/* what the presenter says: [start, end, line] */
+__LINES__
+__ENV__
+document.getElementById('bars').innerHTML=SEG.map(()=>'<i><b></b></i>').join('');
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-x,3);
+const cap=document.getElementById('cap');let curLine=-1;
+function render(t){
+  [...document.querySelectorAll('#bars b')].forEach((b,i)=>{const[s,e]=SEG[i];b.style.width=(cl((t-s)/(e-s))*100)+'%'});
+  for(const sc of document.querySelectorAll('.scene')){
+    const s=+sc.dataset.s,e=+sc.dataset.e,on=t>=s&&t<e;sc.style.display=on?'flex':'none';if(!on)continue;
+    const lt=t-s;
+    for(const a of sc.querySelectorAll('.a')){const p=eo(cl((lt-+a.dataset.in)/.35));a.style.opacity=p;a.style.transform=`translateY(${(1-p)*60}px)`}
+    for(const c of sc.querySelectorAll('.c')){const p=eo(cl((lt-+c.dataset.t0)/(+c.dataset.t1-+c.dataset.t0)));const v=Math.round(+c.dataset.to*p);c.textContent=c.dataset.comma?v.toLocaleString('en-IN'):v}
+    for(const k of sc.querySelectorAll('.k')){const k0=+k.dataset.k0,k1=+k.dataset.k1;const vis=lt>=k0&&lt<k1;k.style.display=vis?'block':'none';if(vis){const p=eo(cl((lt-k0)/.3));k.style.opacity=p;k.style.transform=`translateX(${(1-p)*120}px) scale(${.96+.04*p})`}}
+  }
+  /* caption: words light up as they are "spoken" */
+  let li=LINES.findIndex(([a,b])=>t>=a&&t<b);
+  const fi_=Math.min(ENV.length-1,Math.max(0,Math.round(t*30)));
+  let open=0;
+  if(li<0){cap.style.opacity=0}else{
+    const [a,b,txt,ws]=LINES[li];const words=txt.split(' ');
+    if(li!==curLine){cap.innerHTML=words.map(w=>`<span class="w">${w}</span>`).join(' ');curLine=li}
+    let cur=-1;
+    [...cap.children].forEach((w,i)=>{const on=t>=ws[i][0];w.classList.toggle('on',on);const sp=t>=ws[i][0]&&t<ws[i][1]+0.04;if(sp)cur=i;w.classList.toggle('hi',sp)});
+    /* mouth opens only while a word is being spoken, by how loud the voice is */
+    if(cur>=0){const e=ENV[fi_];open=e<0.12?0.15:Math.min(1,e)}
+    const fi=eo(cl((t-a)/.2));cap.style.opacity=fi;cap.style.transform=`translateY(${(1-fi)*20}px)`;
+  }
+  const talking=open>0;
+  const m=document.getElementById('mouth'),sm=document.getElementById('smile');
+  if(talking){m.setAttribute('ry',(3+open*22).toFixed(1));m.setAttribute('rx',(20+open*10).toFixed(1));m.style.opacity=1;sm.style.opacity=0}
+  else{m.style.opacity=0;sm.style.opacity=1}
+  const bl=(t%3.2)<0.12?0.1:1;document.getElementById('eyes').style.transform=`scaleY(${bl})`;
+  document.getElementById('head').style.transform=`rotate(${Math.sin(t*2.1)*3}deg)`;
+  document.getElementById('hostBody').style.transform=`translateY(${Math.sin(t*3)*4}px)`;
+  const wave=(t<2.6||t>__WAVE__)?Math.sin(t*9)*14:95;
+  document.getElementById('arm').style.transform=`rotate(${wave}deg)`;
+  document.getElementById('brows').style.transform=`translateY(${talking?Math.sin(t*5)*-3:0}px)`;
+}
+render(0);
+</script></body></html>
