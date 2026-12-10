@@ -1,270 +1,119 @@
 {
  "format": "news",
  "market": "in",
- "date": "2026-12-09",
- "session_label": "Wed 9 Dec session",
+ "date": "2026-12-10",
+ "session_label": "Thu 10 Dec session",
  "prepared": "8:45 AM IST",
- "headline": "GIFT Nifty points higher as markets await the US Fed decision",
- "lede": "GIFT Nifty traded about 130 points above Tuesday's Nifty close after Wall Street rose overnight, with the US Fed's rate decision due early Thursday IST. Company news is led by GQG's ₹10,153 cr bulk sale of Adani Power shares and the schedule for Tata Steel's ₹16,756 cr open offer for APL Apollo Tubes.",
+ "headline": "Fed hikes rates; Asia firm, US futures slip before India opens",
+ "lede": "The US Federal Reserve raised its policy rate by a quarter point to 4.00–4.25% and projected further increases, while Wall Street ended Wednesday roughly flat and US stock futures fell early on Thursday. Company news is led by an ₹8,000 cr solar project award for Coal India, block deals in Mphasis and Paytm, the government's SAIL stake sale and a ₹700 cr preferential issue by DCB Bank.",
  "glance": [
-  "GIFT Nifty was about 130 points above Tuesday's Nifty close at 7:40 AM.",
-  "Wall Street rose on Tuesday: Nasdaq +0.84%, S&P 500 +0.48%; FIIs sold a net ₹10,230 cr in Indian shares while DIIs bought ₹14,879 cr (NSE provisional).",
-  "GQG-linked funds sold 2.91% of Adani Power for ₹10,153 cr in bulk deals, NSE data show.",
-  "Tata Steel's ₹16,756 cr open offer for up to 26% of APL Apollo Tubes will run from 15 to 29 Jan 2027.",
-  "Today: InCred Holdings and Veritas Finance IPOs open; the US Fed decision is due around 12:30 AM IST Thursday."
+  "The US Fed raised its rate by 0.25 percentage point to 4.00–4.25% and projected more increases; Wall Street ended Wednesday nearly flat, and Nasdaq 100 futures were down 1.13% at about 8:09 AM IST.",
+  "Nifty 50 rose 0.11% and Sensex 0.13% on Wednesday; Nikkei and Kospi were higher on Thursday morning.",
+  "Coal India received a letter of award for a 975 MW solar project with 2,540 MWh battery storage in Bikaner, with estimated investment of ₹8,000 cr.",
+  "Blackstone plans to sell about 9.5% of Mphasis (about ₹4,159 cr) in a block deal today; about 1.83% of Paytm changed hands for about ₹2,000 cr on Wednesday.",
+  "Today: Social Worth Technologies (Fibe, ₹1,418 cr) and Lalbaba Engineering (₹967 cr) IPOs open; non-retail bidding in the SAIL offer for sale; US November CPI at 7:00 PM IST."
  ],
  "signal": {
-  "label": "GIFT Nifty · 7:40 AM IST",
-  "value": "+130 pts",
-  "change": "vs Nifty's Tuesday close",
+  "label": "GIFT Nifty · 7:01 AM IST",
+  "value": "+44 pts",
+  "change": "vs Nifty's Wednesday close",
   "dir": "up",
-  "note": "GIFT Nifty trades before India opens; a gap of about 130 points is an indicator of the opening level, not a forecast for the day. As reported by DSIJ."
+  "note": "As reported by DSIJ at 7:01 AM IST. Business Standard's live blog later reported GIFT Nifty lower around 8 AM as US stock futures fell. GIFT Nifty trades before India opens and is an indicator of the opening level, not a forecast for the day."
  },
  "last": {
-  "label": "Last session · Tue 8 Dec",
+  "label": "Last session · Wed 9 Dec",
   "rows": [
-   [
-    "Nifty 50",
-    "+0.05%",
-    "up"
-   ],
-   [
-    "Sensex",
-    "−0.08%",
-    "dn"
-   ],
-   [
-    "India VIX",
-    "−3.54%",
-    "dn"
-   ]
+   ["Nifty 50", "+0.11%", "up"],
+   ["Sensex", "+0.13%", "up"],
+   ["India VIX", "+0.14%", "up"]
   ]
  },
  "cues": [
-  [
-   "up",
-   "US stocks (Tue)",
-   "Dow +0.63% and S&P 500 +0.48% on Tuesday",
-   "S&P +0.48%"
-  ],
-  [
-   "up",
-   "Nasdaq",
-   "Nasdaq Composite led Tuesday's gains",
-   "+0.84%"
-  ],
-  [
-   "dn",
-   "Asia this morning",
-   "Nikkei down in early trade; other Asian markets mixed",
-   "Nikkei −0.91%"
-  ],
-  [
-   "dn",
-   "FIIs (foreign investors)",
-   "Net sellers in Indian cash shares on Tuesday, largest one-day sale in two months (NSE provisional)",
-   "−₹10,230 cr"
-  ],
-  [
-   "up",
-   "DIIs (domestic funds)",
-   "Net buyers in Indian cash shares on Tuesday (NSE provisional)",
-   "+₹14,879 cr"
-  ],
-  [
-   "fl",
-   "Brent crude",
-   "Little changed at 7:02 AM",
-   "+0.2%"
-  ],
-  [
-   "fl",
-   "Rupee and US yield",
-   "Rupee unchanged against the dollar; US 10-year yield near 5%",
-   "Flat"
-  ],
-  [
-   "dn",
-   "Gold and silver",
-   "Gold −0.2% and silver −1.1% at 7:02 AM",
-   "Gold −0.2%"
-  ]
+  ["dn", "US Fed decision", "Rate raised 25 bp to 4.00–4.25%, with more increases projected (Business Standard, Reuters)", "+25 bp"],
+  ["fl", "US stocks (Wed)", "S&P 500 +0.01%, Nasdaq +0.16%, Dow −0.01% after recovering from post-decision losses (Business Standard)", "S&P +0.01%"],
+  ["dn", "US stock futures", "Nasdaq 100 futures −1.13%, S&P 500 futures −0.67% at about 8:09 AM IST (Business Standard)", "−0.67%"],
+  ["up", "Asia (Thu morning)", "Nikkei +0.48%, Kospi +1.78% (Business Standard)", "Kospi +1.78%"],
+  ["dn", "Brent crude", "February futures lower in Asian trade (Business Standard)", "−0.33%"],
+  ["dn", "Gold and silver", "Gold futures −0.37%, silver futures −1.67% (Business Standard)", "−0.37%"],
+  ["fl", "US 10-year yield", "Near 5%, little changed after the Fed decision (DSIJ)", "Flat"]
  ],
  "sectors": [
   {
-   "name": "Deals and stake sales",
-   "count": "4 companies",
-   "cue": "Two large bulk and block deals from Tuesday, and the schedule for a large open offer.",
+   "name": "Orders and projects",
+   "count": "3 companies",
+   "cue": "A large solar-plus-storage award, a government-allotted transmission scheme and an order worth nearly half a small company's yearly revenue.",
    "stocks": [
-    [
-     "Adani Power",
-     "ADANIPOWER",
-     null,
-     "Exchange filing",
-     "GQG-linked funds sold 56.06 cr shares (2.91%) for ₹10,153 cr in NSE bulk deals.",
-     "After close",
-     "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/",
-     "The deals were done during Tuesday's session; the seller names came in NSE bulk-deal data after the close."
-    ],
-    [
-     "Shilpa Medicare",
-     "SHILPAMED",
-     null,
-     "Media report",
-     "HDFC Mutual Fund, Abu Dhabi Investment Authority and SBI Life bought 1.47% for about ₹258 cr in block deals.",
-     "After close",
-     "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-rises-130-points-to-26065-fed-decision-foreign-flows-and-crude-oil-in-focus-60863",
-     "Four existing shareholders sold 28.85 lakh shares; the deals were done during Tuesday's session."
-    ],
-    [
-     "APL Apollo Tubes",
-     "APLAPOLLO",
-     null,
-     "Media report",
-     "Tata Steel's open offer for up to 26% of the company, about 7.28 cr shares, will run from 15 Jan to 29 Jan 2027.",
-     "After close",
-     "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-rises-130-points-to-26065-fed-decision-foreign-flows-and-crude-oil-in-focus-60863",
-     "An open offer lets existing shareholders sell to the acquirer at the price fixed in the offer document; acceptance can be partial."
-    ],
-    [
-     "Tata Steel",
-     "TATASTEEL",
-     null,
-     "Media report",
-     "Set 15–29 Jan 2027 as the window for its ₹16,756 cr open offer for up to 26% of APL Apollo Tubes.",
-     "After close",
-     "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-rises-130-points-to-26065-fed-decision-foreign-flows-and-crude-oil-in-focus-60863",
-     "Tata Steel revised the deal on 1 Dec, dropping the sale of its tubes and colour-coated businesses to APL Apollo."
-    ]
+    ["Coal India", "COALINDIA", null, "Media report", "Received a letter of award for a 975 MW solar project with 2,540 MWh battery storage at Pugal, Bikaner, with estimated investment of ₹8,000 cr.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "Awarded by Rajasthan Solar Park Development; to be completed within 24 months of signing the power purchase agreement."],
+    ["Power Grid Corporation of India", "POWERGRID", null, "Media report", "Allotted a ₹31,427.54 cr inter-state transmission scheme to carry 7.5 GW of renewable power from Leh, Ladakh, after Ministry of Power approval.", "After close", "https://indianmasterminds.com/news/powergrid-rs-31427-crore-leh-renewable-energy-transmission-project-256876/", "Allotted under the Regulated Tariff Mechanism, where the tariff is set by regulation rather than bidding."],
+    ["Network People Services Technologies", "NPST", null, "Media report", "Received a ₹109.26 cr purchase order from Sahakar Sarathi for a central payment switching platform.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "Business Standard reports the order equals about 46% of the company's annual revenue."]
    ]
   },
   {
-   "name": "Loans and investment plans",
-   "count": "2 companies",
-   "cue": "A large project loan and a state investment pact announced on Tuesday.",
+   "name": "Deals and stake sales",
+   "count": "5 companies",
+   "cue": "Large block deals, a government offer for sale, a restructuring with share issuance and an overseas acquisition.",
    "stocks": [
-    [
-     "Housing & Urban Development Corp",
-     "HUDCO",
-     null,
-     "Media report",
-     "Will lend ₹5,000 cr to Adani Urban Developers for Phase I of the Dharavi redevelopment project in Mumbai.",
-     "Overnight",
-     "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/",
-     "Announced on Tuesday; the loan will be disbursed in phases."
-    ],
-    [
-     "Godrej Properties",
-     "GODREJPROP",
-     null,
-     "Company release",
-     "Signed an MoU with the Telangana government for four housing projects with ₹10,000 cr of investment.",
-     "After close",
-     "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/",
-     "₹2,500 cr of the total is already invested; the projects are spread over about six years."
-    ]
+    ["Mphasis", "MPHASIS", null, "Media report", "Reports say Blackstone plans to sell up to 1.74 cr shares, about 9.5%, worth about ₹4,159 cr, in a block deal today; not confirmed by the company.", "Overnight", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "Blackstone held 30.53% at 30 Sep and would keep over 20% after the sale, per the reported term sheet."],
+    ["One 97 Communications (Paytm)", "PAYTM", null, "Media report", "About 1.83% of equity, worth about ₹2,000 cr, changed hands in block deals on Wednesday as SAIF and Elevation sold shares.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "Reported buyers include Morgan Stanley, Societe Generale, BNP Paribas, mutual funds and Norges Bank."],
+    ["Steel Authority of India", "SAIL", null, "Media report", "The government's offer for sale of 3.5% plus a 3.5% green-shoe option (up to about ₹4,279 cr in total) opens for non-retail investors today and for retail investors on 11 Dec.", "Pre-market", "https://psuwatch.com/newsupdates/govt-to-divest-35-stake-in-sail-through-ofs-may-raise-up-to-rs-4279-crore", "If the full 7% is sold, the government's holding falls to 58% from 65%; 10% of the offer is reserved for retail investors."],
+    ["UPL", "UPL", null, "Media report", "Revised group plan drops the separate listing of the crop protection business; Upswing (TPG and ADIA) will swap its holdings for a 7.91% post-issue stake in UPL, and UPL will buy Upswing's remaining 5.52% of UPL Crop Protection for $150 million in cash.", "After close", "https://www.business-standard.com/markets/news/upl-s-revised-proposals-ease-investor-concerns-simplify-group-structure-126120901030_1.html", "Replaces the February 2026 scheme; Business Standard reports the plan clears the way for an Advanta IPO expected by the end of FY27."],
+    ["Aditya Infotech (CP Plus)", "AITL", null, "Media report", "Will acquire a 30.66% stake in Taiwan-based ThroughTek for up to NT$459.72 million.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "ThroughTek runs the Kalay IoT cloud platform."]
    ]
   },
   {
    "name": "Fund raising",
    "count": "1 company",
-   "cue": "One share sale to institutions was completed.",
+   "cue": "A private bank raised capital from insurance companies.",
    "stocks": [
-    [
-     "Sky Gold & Diamonds",
-     "SKYGOLD",
-     null,
-     "Media report",
-     "Closed its QIP, raising about ₹1,701 cr by issuing 2.01 cr shares; buyers included Motilal Oswal AMC, Edelweiss, Oxbow Master Fund and Sundaram MF.",
-     "After close",
-     "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-30-pts-adani-power-hudco-swara-baby-monomark-trident-among-top-stocks-in-focus-572035-2026-12-09",
-     "A QIP sells new shares only to qualified institutional buyers such as mutual funds and insurers."
-    ]
+    ["DCB Bank", "DCBBANK", null, "Media report", "Raising ₹700 cr through a preferential issue of 3.17 cr shares to five insurers.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "Allocation: Aditya Birla Sun Life ₹250 cr, Axis Max Life ₹200 cr, HDFC Life ₹100 cr, PNB MetLife ₹100 cr, ICICI Lombard ₹50 cr."]
    ]
   },
   {
-   "name": "Management changes",
+   "name": "Company announcements",
    "count": "1 company",
-   "cue": "A senior executive exit at a large private bank.",
+   "cue": "A licensing deal for a biosimilar in North America.",
    "stocks": [
-    [
-     "HDFC Bank",
-     "HDFCBANK",
-     null,
-     "Media report",
-     "Rakesh Singh, group head of private banking, international banking, financial institutions and BaaS, has resigned after about 15 years.",
-     "After close",
-     "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/",
-     "No successor or effective date was given in the reports."
-    ]
+    ["Zydus Lifesciences", "ZYDUSLIFE", null, "Media report", "Signed an exclusive licensing agreement with Polpharma Biologics for a proposed guselkumab biosimilar, covering supply and sale in the US and Canada.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "A biosimilar is a near-copy of an approved biologic medicine that can be sold after the original's patents lapse."]
+   ]
+  },
+  {
+   "name": "IPOs today",
+   "count": "2 companies",
+   "cue": "Two IPOs open for subscription today.",
+   "stocks": [
+    ["Social Worth Technologies (Fibe)", "IPO", null, "Media report", "IPO of ₹1,418.81 cr opens today: a ₹750 cr fresh issue plus an offer for sale; closes 14 Dec.", "Pre-market", "https://www.freepressjournal.in/business/fibe-parent-joins-december-ipo-rush-with-1418-crore-issue-subscription-opens-on-december-10", "Listing is scheduled for 17 Dec."],
+    ["Lalbaba Engineering", "IPO", null, "Media report", "IPO of ₹967 cr opens today: ₹680 cr of new shares and a ₹287 cr offer for sale; bidding runs to 14 Dec.", "Pre-market", "https://insights.dsij.in/dsijarticledetail/lalbaba-engineering-ipo-what-is-the-market-really-paying-for-60880", "The shares will list on BSE and NSE after the issue closes."]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a bulk deal?",
-  "text": "A bulk deal is any trade in which one buyer or seller deals in more than 0.5% of a listed company's shares in a single day. The exchanges publish the names, quantities and prices after the market closes. A block deal is different: a single large trade of at least ₹10 cr done in a special window."
+  "term": "What is a preferential issue?",
+  "text": "A preferential issue is when a listed company sells new shares directly to a chosen group of investors, such as insurers or funds, instead of to the public. It needs shareholder approval and follows SEBI pricing rules. Because new shares are created, the company receives the money and existing holders' percentage stakes shrink slightly."
  },
  "timeline": [
-  [
-   "9:00 AM",
-   "Pre-open session",
-   "Opening prices are discovered between 9:00 and 9:08 AM."
-  ],
-  [
-   "9:15 AM",
-   "Market opens",
-   "Normal trading begins on NSE and BSE."
-  ],
-  [
-   "10:00 AM",
-   "IPO opens: InCred Holdings",
-   "₹1,494 cr issue; closes 11 Dec. It raised ₹445 cr from anchor investors."
-  ],
-  [
-   "10:00 AM",
-   "IPO listings: Swara Baby Products, Monomark Engineering",
-   "Swara Baby raised ₹631.69 cr and Monomark raised ₹175.50 cr; Monomark's issue was subscribed about 140 times."
-  ],
-  [
-   "10:00 AM",
-   "IPO opens: Veritas Finance",
-   "₹1,183.57 cr issue; closes 11 Dec."
-  ],
-  [
-   "Thu ~12:30 AM",
-   "US Fed decision",
-   "A 25 bp rate rise is widely expected; Chair Kevin Warsh's press conference follows around 1:00 AM IST."
-  ]
+  ["9:00 AM", "Pre-open session", "Opening prices are discovered between 9:00 and 9:08 AM."],
+  ["9:15 AM", "Market opens; SAIL offer for sale", "Normal trading begins; the SAIL offer for sale is open to non-retail investors today and retail investors on 11 Dec."],
+  ["10:00 AM", "IPOs open: Social Worth Technologies (Fibe) and Lalbaba Engineering", "₹1,418.81 cr and ₹967 cr issues; both close 14 Dec."],
+  ["All day", "Record date: S.P. Apparels 1:5 stock split", "Face value changes from ₹10 to ₹2."],
+  ["All day", "IPO bidding continues", "InCred Holdings and Veritas Finance enter day two; Mehta Hitech, Milestone Gears and Mother Agri Food close today."],
+  ["7:00 PM", "US November CPI and jobless claims", "US consumer price data and weekly jobless claims are released."]
  ],
  "tips": [
-  "GIFT Nifty quotes move overnight; check the time beside the number, because the gap can change before 9:15 AM.",
-  "Bulk and block deals show who bought and who sold, and how many shares, as reported in exchange data.",
-  "In an open offer, the offer price and dates are fixed in the filing; only shares tendered in the window are bought, and acceptance can be partial."
+  "When a central bank raises rates, read its projections too: guidance on future moves can matter as much as the decision itself.",
+  "In a block deal or offer for sale, money goes to the selling shareholder; in a preferential issue, new shares are created and the company gets the money.",
+  "A letter of award is an early step: the final contract, financing and timelines usually follow later, so completion dates matter."
  ],
  "sources": [
-  [
-   "Business Upturn – Stocks in news, 9 Dec",
-   "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/"
-  ],
-  [
-   "Business Today – Stocks in focus, 9 Dec",
-   "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-30-pts-adani-power-hudco-swara-baby-monomark-trident-among-top-stocks-in-focus-572035-2026-12-09"
-  ],
-  [
-   "DSIJ – Pre-market update, 9 Dec",
-   "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-rises-130-points-to-26065-fed-decision-foreign-flows-and-crude-oil-in-focus-60863"
-  ],
-  [
-   "DSIJ – Tata Steel revises APL Apollo deal",
-   "https://insights.dsij.in/dsijarticledetail/tata-steel-shares-dip-126-on-revised-apl-apollo-deal-16756-crore-open-offer-retained-key-investor-takeaways"
-  ],
-  [
-   "Free Press Journal – InCred Holdings IPO",
-   "https://www.freepressjournal.in/business/incred-holdings-1494-crore-ipo-opens-on-dec-9-price-band-fixed-at-123-130-per-share"
-  ],
-  [
-   "IPOji – Veritas Finance and InCred IPOs",
-   "https://www.ipoji.com/blog/veritas-finance-incred-holdings-ipo/"
-  ]
+  ["Business Standard – Stocks in news, 10 Dec", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html"],
+  ["Business Standard – Stock market live, 10 Dec", "https://business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"],
+  ["Business Standard – UPL's revised proposals", "https://www.business-standard.com/markets/news/upl-s-revised-proposals-ease-investor-concerns-simplify-group-structure-126120901030_1.html"],
+  ["DSIJ – Pre-market update, 10 Dec", "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-fed-rate-hike-us-inflation-data-in-focus-60885"],
+  ["DT Next (PTI) – Sensex, Nifty close, 9 Dec", "https://www.dtnext.in/news/business/sensex-gains-105-points-nifty-ends-above-25950-amid-caution-ahead-of-us-fed-decision"],
+  ["Business Recorder (Reuters) – Fed raises rates", "https://www.brecorder.com/news/40452839/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-next-year"],
+  ["Indian Masterminds – Power Grid Leh transmission scheme", "https://indianmasterminds.com/news/powergrid-rs-31427-crore-leh-renewable-energy-transmission-project-256876/"],
+  ["PSU Watch – SAIL offer for sale", "https://psuwatch.com/newsupdates/govt-to-divest-35-stake-in-sail-through-ofs-may-raise-up-to-rs-4279-crore"],
+  ["Free Press Journal – Fibe parent IPO", "https://www.freepressjournal.in/business/fibe-parent-joins-december-ipo-rush-with-1418-crore-issue-subscription-opens-on-december-10"],
+  ["DSIJ – Lalbaba Engineering IPO", "https://insights.dsij.in/dsijarticledetail/lalbaba-engineering-ipo-what-is-the-market-really-paying-for-60880"],
+  ["Goodreturns – Corporate actions, 7–11 Dec", "https://www.goodreturns.in/news/upcoming-stock-split-dividends-buybacks-next-week-december-7-11-patanjali-foods-milkfood-sp-apparels-1551751.html"]
  ]
 }
