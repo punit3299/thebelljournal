@@ -5,7 +5,7 @@ You are a scheduled run. Produce 2 public YouTube Shorts (English + Hindi) for O
 ## 0. Inputs and gates
 - Market `in`: https://raw.githubusercontent.com/punit3299/thebelljournal/main/edition.json  (site anchor `#india`, post time target below)
 - Market `us`: https://raw.githubusercontent.com/punit3299/thebelljournal/main/us.json  (site anchor `#us`)
-- `date` in the JSON must equal today's date (India date via Asia/Kolkata for `in`, New York date for `us`). If it is not today, poll every 2 minutes (Bash `sleep 120`, max 40 minutes) because the edition task may still be publishing. If still stale (or the market was a holiday/format is not "news"), STOP and say "No reels today: <reason>". Never publish stale content.
+- `date` in the JSON must equal today's date (India date via Asia/Kolkata for `in`, New York date for `us`). If it is not today, poll every 2 minutes (Bash `sleep 120`, max 40 minutes; the reel task starts a little BEFORE the edition is expected, so polling is normal; build the EN reel first and the HI reel concurrently when cores allow) because the edition task may still be publishing. If still stale (or the market was a holiday/format is not "news"), STOP and say "No reels today: <reason>". Never publish stale content.
 - Time zones: compute with Python zoneinfo. IST = ET + 10:30 in US winter, ET + 9:30 in US summer.
 
 ## 1. Work dirs
@@ -47,7 +47,7 @@ Raw URLs: `https://raw.githubusercontent.com/punit3299/thebelljournal/reels-medi
 
 ## 6. Publish (Uplika; ToolSearch "select:mcp__Uplika_MCP__media_from_url,mcp__Uplika_MCP__publish,mcp__Uplika_MCP__get_post,mcp__Uplika_MCP__reply,mcp__Uplika_MCP__list_posts")
 Account `conn_4b0a8d278331d27b` (YouTube "The Bell Journal"). Per video: `publish` with `accountIds`, `mediaIds` [video], `content` = description, `scheduledAt` (ISO with +05:30), and options.youtube {title (<=100 chars), privacyStatus "public", containsSyntheticMedia true, defaultLanguage, tags (<=500 chars total), thumbnailMediaId}. Leave madeForKids unset.
-- Timing targets (IST): India EN 08:30, India HI +5 min; US EN 19:30, US HI +5 min. scheduledAt must be >= 11 minutes from now: publish time = max(target, now + 11 min); the HI video is always EN time + 5 min. Late runs are normal (the edition lands ~8:30 AM IST / ~7:40 PM IST in US winter): say the actual times in the final message.
+- Timing targets (IST): India EN 08:30, India HI 08:35; US EN = 30 minutes before the NYSE open (9:30 AM ET converted with zoneinfo: 19:30 IST in US winter, 18:30 IST in US summer), US HI +5 min. The task prompt's targets override this line. PUBLISH RULE (no 11-minute lag): when a video is ready, if now is before its target, `sleep` in Bash until the target time (wait in chunks of at most 5 minutes), then call `publish` with NO scheduledAt and privacyStatus public (wait true) so it goes live immediately at the target. If already past the target, publish immediately. HI is published 5 minutes after EN goes live. Say the actual live times in the final message.
 - Thumbnails: YouTube only takes custom thumbnails on a verified channel. If a publish/update result warns the thumbnail did not go up, report "channel not verified: https://www.youtube.com/verify" (do not retry/republish; never publish the same video twice).
 - Each publish must return a post id; record id + permalink. Duplicate guard: same text+file within 10 min returns 409 duplicate_post: do not retry blindly.
 
