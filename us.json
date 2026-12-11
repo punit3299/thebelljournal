@@ -1,100 +1,102 @@
 {
  "format": "news",
  "market": "us",
- "date": "2026-12-10",
- "session_label": "Thu 10 Dec session",
- "prepared": "9:10 AM ET (7:40 PM IST)",
- "headline": "Futures fall after Fed hike and in-line CPI; Broadcom, Adobe report",
- "lede": "US stock futures were down about 1% at 8:44 AM ET, a day after the Federal Reserve raised rates by a quarter point and pencilled in more hikes for 2027, while November consumer prices came in line with forecasts. Overnight company news was led by results from Broadcom, Adobe and Ciena, and Nvidia's delayed quarterly filing.",
+ "date": "2026-12-11",
+ "session_label": "Fri 11 Dec session",
+ "prepared": "8:20 AM ET (6:50 PM IST)",
+ "headline": "Futures steady after Thursday's 3% rout; oil falls about 5%",
+ "lede": "US stock futures were slightly higher early on Friday after all three main indexes fell about 3% on Thursday on worries about AI spending and further Federal Reserve rate hikes. Overnight company news was led by results from Costco, RH and Planet Labs, a large GameStop share-sale filing and a court order in the Western Union–Intermex merger dispute.",
  "glance": [
-  "S&P 500 futures -0.84%, Nasdaq 100 -1.04%, Dow -1.08% at 8:44 AM ET.",
-  "November CPI: headline -0.1% on the month and 3.7% on the year; core 2.9% on the year.",
-  "Broadcom: Q4 revenue $35.4B, up 97%; AI chip revenue $22.3B; new $20B buyback.",
-  "Adobe: Q4 revenue $6.87B, up 11%; FY2027 revenue outlook $27.9–28.1B.",
-  "Jensen Huang closed-door House hearing 2:00 PM ET (12:30 AM IST Fri); Costco reports after the close."
+  "S&P 500 futures +0.27%, Nasdaq 100 +0.49%, Dow +0.17% at 6:49 AM ET, after Thursday's fall of about 3%.",
+  "Oil fell about 5% (WTI −4.8%, Brent −4.6%) after the US House narrowly approved a resolution on military action against Iran.",
+  "Costco: Q1 net sales $74.36B, up 12.7%; EPS $5.66 vs $4.50 a year earlier.",
+  "RH cut its full-year outlook; Planet Labs gave a Q4 revenue outlook of $113–118M; GameStop filed to sell up to 600 million shares.",
+  "No major US data today; Fed's Goolsbee speaks 9:40 AM ET (8:10 PM IST), Waller 2:00 PM ET (12:30 AM IST Sat)."
  ],
  "signal": {
-  "label": "S&P 500 futures · 8:44 AM ET",
-  "value": "−0.84%",
-  "change": "vs Wednesday's close",
-  "dir": "dn",
-  "note": "Futures point to a weaker start after Wednesday's flat close, with Nasdaq 100 and Dow futures down about 1%. Futures are an indicator of early mood, not a forecast."
+  "label": "S&P 500 futures · 6:49 AM ET",
+  "value": "+0.27%",
+  "change": "vs Thursday's close",
+  "dir": "up",
+  "note": "Futures turned slightly higher after trading lower earlier in the night, following Thursday's broad sell-off. Futures are an indicator of early mood, not a forecast."
  },
  "last": {
-  "label": "Last session · Wed 9 Dec",
+  "label": "Last session · Thu 10 Dec",
   "rows": [
-   ["S&P 500", "+0.01%", "up"],
-   ["Nasdaq Composite", "+0.16%", "up"],
-   ["Dow Jones", "−0.01%", "dn"]
+   ["S&P 500", "−2.91%", "dn"],
+   ["Nasdaq Composite", "−3.03%", "dn"],
+   ["Dow Jones", "−3.13%", "dn"]
   ]
  },
  "cues": [
-  ["dn", "S&P 500 futures", "Lower at 8:44 AM ET after the CPI report", "−0.84%"],
-  ["dn", "Nasdaq 100 futures", "Tech-heavy futures down the most among the three", "−1.04%"],
-  ["dn", "Dow futures", "Lower before the open", "−1.08%"],
-  ["fl", "November CPI", "Prices -0.1% on the month; 3.7% on the year, in line with forecasts; core 2.9%", "3.7% y/y"],
-  ["fl", "Fed decision", "Rate raised 0.25 point to 4.00–4.25% in a 12-0 vote; projections show more hikes in 2027", "+0.25 pt"],
-  ["dn", "US 10-year Treasury yield", "Fell about 7 basis points on Wednesday despite the hike, to about 4.94%", "4.94%"],
-  ["up", "Crude oil", "Brent +0.98% and WTI +1.05% as attacks on shipping near the Strait of Hormuz offset a US stockpile build", "+1.0%"],
-  ["fl", "Global markets", "Nikkei +0.77% at close; Kospi +2% and Shanghai +1.1% in Asian trade; STOXX 600 -0.27% in early Europe", "Mixed"]
+  ["up", "S&P 500 futures", "Slightly higher at 6:49 AM ET after Thursday's sell-off", "+0.27%"],
+  ["up", "Nasdaq 100 futures", "Tech-heavy futures up the most of the three at 6:49 AM ET", "+0.49%"],
+  ["up", "Dow futures", "Little changed to slightly higher before the open", "+0.17%"],
+  ["dn", "Crude oil", "WTI −4.8% and Brent −4.6% on hopes of easing Middle East tensions", "−4.8%"],
+  ["fl", "US Treasury yields", "10-year about 4.89% and 2-year about 4.71% early Friday; investors weigh more Fed hikes in 2027", "4.89%"],
+  ["dn", "US dollar index", "Lower early Friday", "−0.61%"],
+  ["dn", "Bitcoin", "Down over the past 24 hours", "−2%"],
+  ["dn", "Asia", "South Korea's Kospi, Nikkei, Hang Seng and Australia also fell; India's Nifty rose", "Mostly lower"]
  ],
  "sectors": [
   {
    "name": "Earnings",
-   "count": "8 companies",
-   "cue": "Results released after Wednesday's close and before today's open.",
+   "count": "6 companies",
+   "cue": "Results released after Thursday's close.",
    "stocks": [
-    ["Broadcom", "AVGO", null, "SEC filing", "Fiscal Q4 revenue $35.4B vs $18.0B a year earlier (up 97%); AI semiconductor revenue $22.3B, up 245%; non-GAAP EPS $3.91 vs $1.95.", "After close", "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm", "Q1 FY2027 revenue outlook about $38.7B, incl. $26.0B AI chip revenue; new $20B buyback through 2027; quarterly dividend raised 11%."],
-    ["Adobe", "ADBE", null, "SEC filing", "Fiscal Q4 revenue $6.87B, up 11%; GAAP EPS $4.80 and non-GAAP EPS $6.38.", "After close", "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm", "FY2027 outlook: revenue $27.90–28.10B, non-GAAP EPS $28.00–28.20, ending ARR growth about 3%, Creativity subscription revenue relatively flat."],
-    ["Ciena", "CIEN", null, "SEC filing", "Fiscal Q4 revenue $1.80B, up 33%; adjusted EPS $1.89 vs $0.91 a year earlier; FY2026 revenue $6.47B, up about 36%.", "Pre-market", "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm", "Raised FY2027 revenue outlook to $8.6B (±$200M); Q1 outlook $1.85B (±$50M); new $5.0B buyback authorised. Ciena makes optical networking gear."],
-    ["Birkenstock", "BIRK", null, "SEC filing", "Fiscal Q4 revenue €610M, up 16%; FY2026 revenue €2.35B, up 12% (15% in constant currency); FY2026 adjusted EPS €2.02, up 9%.", "Pre-market", "https://www.sec.gov/Archives/edgar/data/0001977102/000119312526492602/birk-ex99_1.htm", "FY2027 outlook: constant-currency revenue growth 5–6% and adjusted EPS €2.15–2.30; plans up to $200M of buybacks."],
-    ["Oxford Industries", "OXM", null, "SEC filing", "Q3 net sales $294M, down 4.4%; adjusted EPS of −$1.47 vs −$0.92 a year earlier.", "After close", "https://www.sec.gov/Archives/edgar/data/0000075288/000007528826000106/oxm-12092026xexx991.htm", "Lowered full-year adjusted EPS outlook to $0.80–1.00; full-year sales now $1.42–1.44B. Oxford owns Tommy Bahama and Lilly Pulitzer."],
-    ["Vail Resorts", "MTN", null, "SEC filing", "Fiscal Q1 revenue $275.9M, up about 1.8%; net loss $208.0M vs $186.8M a year earlier.", "After close", "https://www.sec.gov/Archives/edgar/data/0000812011/000081201126000180/a20261031pressrelease.htm", "Season pass sales to 7 Dec: units down about 12%, dollars down about 5%; FY2027 Resort Reported EBITDA outlook of $805–865M reaffirmed."],
-    ["Frequency Electronics", "FEIM", null, "SEC filing", "Fiscal Q2 revenue $23.1M, up 35%; diluted EPS $0.46 vs $0.18; record gross margin of 56%.", "After close", "https://www.sec.gov/Archives/edgar/data/0000039020/000118518526005898/feimex99-1.htm", "Funded backlog about $123M, up 50% from a year earlier. The company makes precision timing products for space and defence."],
-    ["Nvidia", "NVDA", null, "Media report", "Filed its delayed quarterly 10-Q after Wednesday's close; said previously identified control weaknesses did not cause financial misstatements.", "After close", "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html", "Board cut CEO Jensen Huang's base salary to $1 through fiscal 2028; he forfeited $189M in stock awards. The filing lists investigations, lawsuits and export-control risks."]
+    ["Costco", "COST", null, "SEC filing", "Q1 FY2027 net sales $74.36B, up 12.7%; total revenue $75.77B; net income $2.51B; EPS $5.66 vs $4.50 a year earlier.", "After close", "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000181/costex9918-k121026.htm", "Comparable sales up 11.0%, or 7.7% excluding gasoline prices and currency; membership fee income $1.41B, up from $1.33B."],
+    ["RH", "RH", null, "Media report", "Q3 revenue $909.1M, up 2.9%, below the midpoint of its own guidance; net loss $7.8M.", "After close", "https://homenewsnow.com/blog/2026/12/11/rh-reports-revenue-miss-lowers-full-year-outlook-amid-housing-slump/", "Lowered full-year outlook: revenue growth now 2.7–3.2% and adjusted EBITDA margin 12.7–13.2%. RH sells high-end home furnishings."],
+    ["Planet Labs", "PL", null, "Media report", "Fiscal Q3 revenue $107.1M, up 32%, and EPS $0.01, both above estimates.", "After close", "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html", "Q4 revenue outlook $113–118M, below analyst expectations; full-year sales outlook narrowed. Planet operates Earth-imaging satellites."],
+    ["Stitch Fix", "SFIX", null, "SEC filing", "Fiscal Q1 revenue $329.4M, down 3.7%; net loss $4.2M; active clients 2.27M, down 1.6% from a year earlier.", "After close", "https://www.sec.gov/Archives/edgar/data/0001576942/000162828026078398/exhibit991-q127.htm", "Q2 revenue outlook $340–345M; FY2027 revenue outlook $1.31–1.36B."],
+    ["Quanex Building Products", "NX", null, "SEC filing", "Fiscal Q4 net sales $512.5M, up 4.6%; adjusted EPS $0.82 vs $0.83 a year earlier.", "After close", "https://www.sec.gov/Archives/edgar/data/0001423221/000117184326007993/exh_991.htm", "No FY2027 guidance yet; the company plans to revisit it with first-quarter results. Quanex makes window and door components."],
+    ["National Beverage", "FIZZ", null, "Media report", "Fiscal Q2 EPS $0.36 on revenue of $310.9M, a mixed result against estimates.", "After close", "https://www.benzinga.com/markets/equities/26/12/64066206/stock-market-today-dow-jones-sp-500-futures-fall-as-trumps-council-hails-fantastic-november-inflation-numbers-gme-cost-pl-in-focus", "National Beverage makes LaCroix sparkling water."]
+   ]
+  },
+  {
+   "name": "Deals and mergers",
+   "count": "1 company",
+   "cue": "A court order in a merger dispute, announced after Thursday's close.",
+   "stocks": [
+    ["International Money Express", "IMXI", null, "Company release", "Delaware Court of Chancery granted Intermex a temporary restraining order barring Western Union from terminating their August 2025 merger agreement.", "After close", "https://www.globenewswire.com/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html", "Western Union also may not withdraw pending regulatory applications; trial set for the week of 29 March 2027. Intermex says the order is not a decision on the merits."]
    ]
   },
   {
    "name": "Company announcements",
    "count": "1 company",
-   "cue": "A licensing and supply deal disclosed in a filing after Wednesday's close.",
+   "cue": "A share-sale filing made after Thursday's close.",
    "stocks": [
-    ["SEALSQ", "LAES", null, "SEC filing", "Signed purchase, technology licence and development agreements with Texas Instruments covering its post-quantum security chips and TPM technology.", "After close", "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026128070/ea0314731-6k_sealsq.htm", "SEALSQ estimates up to about $50M of revenue over seven years; TI has no minimum purchase commitment."]
+    ["GameStop", "GME", null, "Media report", "Filed a prospectus supplement to sell up to 600 million Class A shares through an at-the-market program with Jefferies as agent.", "After close", "https://www.streetinsider.com/Corporate+News/GameStop+files+prospectus+for+600M+share+at-the-market+offering/27463073.html", "GameStop has already sold 140 million shares under the same agreement for about $3.5B; proceeds may help fund its proposed, non-binding eBay acquisition."]
    ]
   }
  ],
  "explainer": {
-  "term": "What is the Fed's 'dot plot'?",
-  "text": "Four times a year, each Federal Reserve policymaker marks a dot showing where they think the interest rate should be at the end of the next few years. The middle of those dots gives a rough picture of the Fed's expected rate path. Wednesday's dot plot showed at least two more rate hikes in 2027, which is why markets reacted even though the hike itself was expected."
+  "term": "What is an at-the-market (ATM) offering?",
+  "text": "In an at-the-market offering, a company sells new shares gradually into the open market through a bank, at whatever the market price is at the time, instead of selling a big block on one day. It lets a company raise money flexibly, but it adds to the number of shares outstanding, which spreads each shareholder's ownership more thinly."
  },
  "timeline": [
-  ["8:30 AM ET (7:00 PM IST)", "November CPI released", "Headline CPI -0.1% on the month and 3.7% on the year; core 0.2% and 2.9%, per BLS."],
-  ["9:30 AM ET (8:00 PM IST)", "US market opens", "Regular NYSE and Nasdaq session begins, the first full session after the Fed's rate hike."],
-  ["2:00 PM ET (12:30 AM IST Fri)", "Jensen Huang House hearing", "Nvidia's CEO appears at a closed-door session of the House Intelligence Committee."],
-  ["4:00 PM ET (2:30 AM IST Fri)", "Earnings after the close: Costco, RH, Planet Labs, Stitch Fix, Mitek", "Results due after the closing bell; exact times vary by company."]
+  ["9:30 AM ET (8:00 PM IST)", "US market opens", "Regular NYSE and Nasdaq session begins after Thursday's fall of about 3% in all three main indexes."],
+  ["9:40 AM ET (8:10 PM IST)", "Fed's Goolsbee speaks", "Chicago Fed President Austan Goolsbee speaks, two days after the Fed's quarter-point rate hike."],
+  ["1:00 PM ET (11:30 PM IST)", "Baker Hughes rig count", "Weekly count of active US oil and gas rigs."],
+  ["2:00 PM ET (12:30 AM IST Sat)", "Fed's Waller speaks", "Fed Governor Christopher Waller speaks."],
+  ["2:15 PM ET (12:45 AM IST Sat)", "Fed Governor Cook testifies", "Fed Governor Lisa Cook appears before lawmakers."],
+  ["4:00 PM ET (2:30 AM IST Sat)", "Earnings after the close: none major", "No major company results are scheduled after Friday's close."]
  ],
  "tips": [
-  "A rate hike that is fully expected can still move markets, because traders react more to the outlook — such as the Fed's projections for next year — than to the decision itself.",
-  "A company's guidance for the coming year often matters as much as its latest quarter: strong past results with a softer outlook can be read very differently from the headline numbers.",
+  "A very large one-day fall in the index often brings sharp swings the next day in both directions; a single morning's futures reading can change quickly before the open.",
+  "When a company sells many new shares, each existing share represents a smaller slice of the company — this is called dilution, and the number of new shares compared with those already outstanding shows how big it is.",
   "For Indian investors, returns on US stocks are also affected by the rupee-dollar rate: if the rupee weakens against the dollar, the rupee value of US holdings rises even when the share price is unchanged, and the reverse also holds."
  ],
  "sources": [
-  ["SEC EDGAR – Broadcom Q4 FY2026 release", "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"],
-  ["SEC EDGAR – Adobe Q4 FY2026 release", "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"],
-  ["SEC EDGAR – Ciena Q4 FY2026 release", "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"],
-  ["SEC EDGAR – Birkenstock FY2026 release", "https://www.sec.gov/Archives/edgar/data/0001977102/000119312526492602/birk-ex99_1.htm"],
-  ["SEC EDGAR – Oxford Industries Q3 release", "https://www.sec.gov/Archives/edgar/data/0000075288/000007528826000106/oxm-12092026xexx991.htm"],
-  ["SEC EDGAR – Vail Resorts Q1 FY2027 release", "https://www.sec.gov/Archives/edgar/data/0000812011/000081201126000180/a20261031pressrelease.htm"],
-  ["SEC EDGAR – Frequency Electronics Q2 FY2027 release", "https://www.sec.gov/Archives/edgar/data/0000039020/000118518526005898/feimex99-1.htm"],
-  ["SEC EDGAR – SEALSQ 6-K (Texas Instruments agreements)", "https://www.sec.gov/Archives/edgar/data/0001951222/000121390026128070/ea0314731-6k_sealsq.htm"],
-  ["Yahoo Finance (Reuters) – European shares; Nvidia 10-Q details", "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html"],
-  ["Yahoo Finance – Stock market today, 10 Dec (Huang hearing)", "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"],
-  ["BLS – Consumer Price Index, November 2026", "https://www.bls.gov/news.release/cpi.nr0.htm"],
-  ["TipRanks News – Futures and CPI, 10 Dec", "https://www.tipranks.com/news/stock-futures-under-pressure-as-investors-digest-november-cpi-data"],
-  ["Xinhua – US stocks close mixed as Fed hikes rates", "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"],
-  ["Associated Press (via ClickOrlando) – Asian stocks after the Fed hike", "https://www.clickorlando.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"],
-  ["Business Recorder (Reuters) – Nikkei close", "https://brecorder.com/news/40452974/japans-nikkei-ends-higher-as-investors-look-past-fed-rate-hike"],
-  ["Business Recorder (Reuters) – European shares", "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs"],
-  ["TipRanks News – Earnings due 10 Dec", "https://www.tipranks.com/news/these-are-the-stocks-reporting-earnings-today-december-10-2026"]
+  ["SEC EDGAR – Costco Q1 FY2027 release", "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000181/costex9918-k121026.htm"],
+  ["SEC EDGAR – Stitch Fix Q1 FY2027 release", "https://www.sec.gov/Archives/edgar/data/0001576942/000162828026078398/exhibit991-q127.htm"],
+  ["SEC EDGAR – Quanex Q4 FY2026 release", "https://www.sec.gov/Archives/edgar/data/0001423221/000117184326007993/exh_991.htm"],
+  ["GlobeNewswire – Intermex granted temporary restraining order", "https://www.globenewswire.com/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html"],
+  ["StreetInsider – GameStop files prospectus for 600M-share ATM offering", "https://www.streetinsider.com/Corporate+News/GameStop+files+prospectus+for+600M+share+at-the-market+offering/27463073.html"],
+  ["Home News Now – RH results and outlook", "https://homenewsnow.com/blog/2026/12/11/rh-reports-revenue-miss-lowers-full-year-outlook-amid-housing-slump/"],
+  ["Yahoo Finance (Investing.com) – Premarket movers, 11 Dec", "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html"],
+  ["Benzinga – Stock market today, 11 Dec", "https://www.benzinga.com/markets/equities/26/12/64066206/stock-market-today-dow-jones-sp-500-futures-fall-as-trumps-council-hails-fantastic-november-inflation-numbers-gme-cost-pl-in-focus"],
+  ["Reuters (via KWSN) – Wall Street futures edge higher", "https://kwsn.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"],
+  ["Yahoo Finance (AP) – How major US stock indexes fared, 10 Dec", "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"],
+  ["Yahoo Finance – Stock market today, 11 Dec", "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"]
  ]
 }
