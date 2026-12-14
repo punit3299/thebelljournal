@@ -1,119 +1,85 @@
 {
  "format": "news",
  "market": "in",
- "date": "2026-12-10",
- "session_label": "Thu 10 Dec session",
- "prepared": "8:45 AM IST",
- "headline": "Fed hikes rates; Asia firm, US futures slip before India opens",
- "lede": "The US Federal Reserve raised its policy rate by a quarter point to 4.00–4.25% and projected further increases, while Wall Street ended Wednesday roughly flat and US stock futures fell early on Thursday. Company news is led by an ₹8,000 cr solar project award for Coal India, block deals in Mphasis and Paytm, the government's SAIL stake sale and a ₹700 cr preferential issue by DCB Bank.",
+ "date": "2026-12-14",
+ "session_label": "Mon 14 Dec session",
+ "prepared": "7:50 AM IST",
+ "headline": "Asia rebounds as oil eases; India's November inflation due today",
+ "lede": "Japanese and Korean shares rose about 2% on Monday morning after a volatile week, while Brent crude steadied near $85 a barrel following a 7.5% weekly fall. In India, the government releases November consumer inflation today, and Friday evening brought a US drug approval for Encube Ethicals and a three-company merger plan at Vedanta Iron and Steel.",
  "glance": [
-  "The US Fed raised its rate by 0.25 percentage point to 4.00–4.25% and projected more increases; Wall Street ended Wednesday nearly flat, and Nasdaq 100 futures were down 1.13% at about 8:09 AM IST.",
-  "Nifty 50 rose 0.11% and Sensex 0.13% on Wednesday; Nikkei and Kospi were higher on Thursday morning.",
-  "Coal India received a letter of award for a 975 MW solar project with 2,540 MWh battery storage in Bikaner, with estimated investment of ₹8,000 cr.",
-  "Blackstone plans to sell about 9.5% of Mphasis (about ₹4,159 cr) in a block deal today; about 1.83% of Paytm changed hands for about ₹2,000 cr on Wednesday.",
-  "Today: Social Worth Technologies (Fibe, ₹1,418 cr) and Lalbaba Engineering (₹967 cr) IPOs open; non-retail bidding in the SAIL offer for sale; US November CPI at 7:00 PM IST."
+  "Nifty 50 rose 0.79% and Sensex 0.91% on Friday; foreign investors sold a net ₹444.45 cr and domestic institutions bought ₹1,272.32 cr (provisional).",
+  "Nikkei up about 2.0% and Kospi up 1.9% on Monday morning; Brent up 0.3% at about $85 a barrel after a 7.5% weekly drop.",
+  "India and Canada concluded talks on a trade agreement (CEPA) on 12 Dec; the government allowed duty-free raw sugar imports under a new certificate route until 31 Jul 2027.",
+  "Encube Ethicals received USFDA approval for a generic progesterone gel; Vedanta Iron and Steel's board approved merging three companies into itself.",
+  "Today: India's November CPI inflation (economists polled expect about 6.3%, from 6.09% in October)."
  ],
  "signal": {
-  "label": "GIFT Nifty · 7:01 AM IST",
-  "value": "+44 pts",
-  "change": "vs Nifty's Wednesday close",
-  "dir": "up",
-  "note": "As reported by DSIJ at 7:01 AM IST. Business Standard's live blog later reported GIFT Nifty lower around 8 AM as US stock futures fell. GIFT Nifty trades before India opens and is an indicator of the opening level, not a forecast for the day."
+  "label": "GIFT Nifty · 7:30 AM IST",
+  "value": "—",
+  "change": "vs Nifty's Friday close",
+  "dir": "",
+  "note": "No reading from a news outlet or NSE IX after 7:30 AM IST was available when this edition was prepared. GIFT Nifty trades before India opens and is an indicator of the opening level, not a forecast for the day."
  },
  "last": {
-  "label": "Last session · Wed 9 Dec",
+  "label": "Last session · Fri 11 Dec",
   "rows": [
-   ["Nifty 50", "+0.11%", "up"],
-   ["Sensex", "+0.13%", "up"],
-   ["India VIX", "+0.14%", "up"]
+   ["Nifty 50", "+0.79%", "up"],
+   ["Sensex", "+0.91%", "up"]
   ]
  },
  "cues": [
-  ["dn", "US Fed decision", "Rate raised 25 bp to 4.00–4.25%, with more increases projected (Business Standard, Reuters)", "+25 bp"],
-  ["fl", "US stocks (Wed)", "S&P 500 +0.01%, Nasdaq +0.16%, Dow −0.01% after recovering from post-decision losses (Business Standard)", "S&P +0.01%"],
-  ["dn", "US stock futures", "Nasdaq 100 futures −1.13%, S&P 500 futures −0.67% at about 8:09 AM IST (Business Standard)", "−0.67%"],
-  ["up", "Asia (Thu morning)", "Nikkei +0.48%, Kospi +1.78% (Business Standard)", "Kospi +1.78%"],
-  ["dn", "Brent crude", "February futures lower in Asian trade (Business Standard)", "−0.33%"],
-  ["dn", "Gold and silver", "Gold futures −0.37%, silver futures −1.67% (Business Standard)", "−0.37%"],
-  ["fl", "US 10-year yield", "Near 5%, little changed after the Fed decision (DSIJ)", "Flat"]
+  ["up", "Asia (Mon morning)", "Nikkei 225 +2.0%, Kospi +1.9%, MSCI Asia-Pacific ex-Japan +0.5% (Inside AI News)", "Nikkei +2.0%"],
+  ["fl", "Brent crude", "Up 0.3% at $85.01 a barrel on Monday after a 7.5% fall last week; US crude $77.34 (Inside AI News)", "+0.3%"],
+  ["fl", "US stocks (Fri)", "Dow −0.31%, S&P 500 +0.28%, Nasdaq +1.09%; chip index +4.24% while energy shares fell (The Company Chronicle)", "Nasdaq +1.09%"],
+  ["dn", "US 10-year yield", "4.88% on Friday, from 4.93% on Thursday; gold futures up about 0.1% (The Company Chronicle)", "4.88%"],
+  ["dn", "Foreign investors (Fri)", "Net sellers of ₹444.45 cr in Indian shares, provisional (CNBC-TV18)", "−₹444 cr"],
+  ["up", "Domestic institutions (Fri)", "Net buyers of ₹1,272.32 cr, provisional (CNBC-TV18)", "+₹1,272 cr"],
+  ["up", "India–Canada trade talks", "Negotiations on a Comprehensive Economic Partnership Agreement concluded on 12 Dec; it aims to cut barriers on over 95% of trade once implemented (Prime Minister of Canada)", "95% of trade"],
+  ["fl", "Raw sugar imports", "Commerce ministry notification of 12 Dec allows duty-free raw sugar imports against DGFT certificates for bills of entry up to 31 Jul 2027 (The Tribune/ANI)", "Till Jul 2027"]
  ],
  "sectors": [
   {
-   "name": "Orders and projects",
-   "count": "3 companies",
-   "cue": "A large solar-plus-storage award, a government-allotted transmission scheme and an order worth nearly half a small company's yearly revenue.",
-   "stocks": [
-    ["Coal India", "COALINDIA", null, "Media report", "Received a letter of award for a 975 MW solar project with 2,540 MWh battery storage at Pugal, Bikaner, with estimated investment of ₹8,000 cr.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "Awarded by Rajasthan Solar Park Development; to be completed within 24 months of signing the power purchase agreement."],
-    ["Power Grid Corporation of India", "POWERGRID", null, "Media report", "Allotted a ₹31,427.54 cr inter-state transmission scheme to carry 7.5 GW of renewable power from Leh, Ladakh, after Ministry of Power approval.", "After close", "https://indianmasterminds.com/news/powergrid-rs-31427-crore-leh-renewable-energy-transmission-project-256876/", "Allotted under the Regulated Tariff Mechanism, where the tariff is set by regulation rather than bidding."],
-    ["Network People Services Technologies", "NPST", null, "Media report", "Received a ₹109.26 cr purchase order from Sahakar Sarathi for a central payment switching platform.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "Business Standard reports the order equals about 46% of the company's annual revenue."]
-   ]
-  },
-  {
-   "name": "Deals and stake sales",
-   "count": "5 companies",
-   "cue": "Large block deals, a government offer for sale, a restructuring with share issuance and an overseas acquisition.",
-   "stocks": [
-    ["Mphasis", "MPHASIS", null, "Media report", "Reports say Blackstone plans to sell up to 1.74 cr shares, about 9.5%, worth about ₹4,159 cr, in a block deal today; not confirmed by the company.", "Overnight", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "Blackstone held 30.53% at 30 Sep and would keep over 20% after the sale, per the reported term sheet."],
-    ["One 97 Communications (Paytm)", "PAYTM", null, "Media report", "About 1.83% of equity, worth about ₹2,000 cr, changed hands in block deals on Wednesday as SAIF and Elevation sold shares.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "Reported buyers include Morgan Stanley, Societe Generale, BNP Paribas, mutual funds and Norges Bank."],
-    ["Steel Authority of India", "SAIL", null, "Media report", "The government's offer for sale of 3.5% plus a 3.5% green-shoe option (up to about ₹4,279 cr in total) opens for non-retail investors today and for retail investors on 11 Dec.", "Pre-market", "https://psuwatch.com/newsupdates/govt-to-divest-35-stake-in-sail-through-ofs-may-raise-up-to-rs-4279-crore", "If the full 7% is sold, the government's holding falls to 58% from 65%; 10% of the offer is reserved for retail investors."],
-    ["UPL", "UPL", null, "Media report", "Revised group plan drops the separate listing of the crop protection business; Upswing (TPG and ADIA) will swap its holdings for a 7.91% post-issue stake in UPL, and UPL will buy Upswing's remaining 5.52% of UPL Crop Protection for $150 million in cash.", "After close", "https://www.business-standard.com/markets/news/upl-s-revised-proposals-ease-investor-concerns-simplify-group-structure-126120901030_1.html", "Replaces the February 2026 scheme; Business Standard reports the plan clears the way for an Advanta IPO expected by the end of FY27."],
-    ["Aditya Infotech (CP Plus)", "AITL", null, "Media report", "Will acquire a 30.66% stake in Taiwan-based ThroughTek for up to NT$459.72 million.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "ThroughTek runs the Kalay IoT cloud platform."]
-   ]
-  },
-  {
-   "name": "Fund raising",
-   "count": "1 company",
-   "cue": "A private bank raised capital from insurance companies.",
-   "stocks": [
-    ["DCB Bank", "DCBBANK", null, "Media report", "Raising ₹700 cr through a preferential issue of 3.17 cr shares to five insurers.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "Allocation: Aditya Birla Sun Life ₹250 cr, Axis Max Life ₹200 cr, HDFC Life ₹100 cr, PNB MetLife ₹100 cr, ICICI Lombard ₹50 cr."]
-   ]
-  },
-  {
    "name": "Company announcements",
-   "count": "1 company",
-   "cue": "A licensing deal for a biosimilar in North America.",
+   "count": "5 companies",
+   "cue": "Regulatory approvals, a group restructuring and business updates filed after Friday's close.",
    "stocks": [
-    ["Zydus Lifesciences", "ZYDUSLIFE", null, "Media report", "Signed an exclusive licensing agreement with Polpharma Biologics for a proposed guselkumab biosimilar, covering supply and sale in the US and Canada.", "After close", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html", "A biosimilar is a near-copy of an approved biologic medicine that can be sold after the original's patents lapse."]
-   ]
-  },
-  {
-   "name": "IPOs today",
-   "count": "2 companies",
-   "cue": "Two IPOs open for subscription today.",
-   "stocks": [
-    ["Social Worth Technologies (Fibe)", "IPO", null, "Media report", "IPO of ₹1,418.81 cr opens today: a ₹750 cr fresh issue plus an offer for sale; closes 14 Dec.", "Pre-market", "https://www.freepressjournal.in/business/fibe-parent-joins-december-ipo-rush-with-1418-crore-issue-subscription-opens-on-december-10", "Listing is scheduled for 17 Dec."],
-    ["Lalbaba Engineering", "IPO", null, "Media report", "IPO of ₹967 cr opens today: ₹680 cr of new shares and a ₹287 cr offer for sale; bidding runs to 14 Dec.", "Pre-market", "https://insights.dsij.in/dsijarticledetail/lalbaba-engineering-ipo-what-is-the-market-really-paying-for-60880", "The shares will list on BSE and NSE after the issue closes."]
+    ["Encube Ethicals", "ENCUBE", null, "Media report", "Received USFDA approval for generic progesterone gel 8% (equivalent of AbbVie's Crinone 8%), designated a Competitive Generic Therapy and eligible for 180 days of exclusivity from first marketing.", "After close", "https://www.equitybulls.com/news/380523/encube-receives-usfda-approval-progesterone-gel-8-eligible", "Crinone 8% had US sales of about $25.2 million in the 12 months to June 2026 (IQVIA), per the company."],
+    ["Vedanta Iron and Steel", "VISL", null, "Media report", "Board approved a scheme to merge ESL Steel, Sesa Resources and Sesa Mining Corporation into the company; ESL shareholders would get 107 VISL shares for every 196 ESL shares.", "After close", "https://www.equitybulls.com/news/380531/vedanta-iron-steel-ltd-embarks-strategic-consolidation", "Sesa Resources and Sesa Mining are wholly owned, so no new shares are issued for them; completion is expected in about 10–12 months, subject to NCLT, exchange and shareholder approvals."],
+    ["Concord Biotech", "CONCORDBIO", null, "Media report", "Japan's drug regulator PMDA completed an inspection of its Unit-I API plant at Dholka, Gujarat, held 8–11 Dec, according to an exchange filing.", "After close", "https://businessupturn.com/business/concord-biotech-successfully-completes-japan-regulatory-inspection-at-dholka-facility/", ""],
+    ["Wipro", "WIPRO", null, "Media report", "Expanded its Designit unit into its global Marketing and Experience business, bringing marketing and digital-experience work under one brand.", "After close", "https://www.afaqs.com/news/mktg/wipro-expands-designit-into-global-marketing-experience-business-12899748", "No financial figures were given."],
+    ["Fineotex Chemical", "FCL", null, "Media report", "Its US group company CrudeChem Technologies is extending its business with Baker Hughes into more specialty chemical product segments.", "After close", "https://www.equitybulls.com/news/380521", "The expansion involves new reactors, automation and logistics improvements; no order value was disclosed."]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a preferential issue?",
-  "text": "A preferential issue is when a listed company sells new shares directly to a chosen group of investors, such as insurers or funds, instead of to the public. It needs shareholder approval and follows SEBI pricing rules. Because new shares are created, the company receives the money and existing holders' percentage stakes shrink slightly."
+  "term": "What is Competitive Generic Therapy (CGT) exclusivity?",
+  "text": "The US Food and Drug Administration can designate a generic medicine as a Competitive Generic Therapy when there is little or no generic competition for the original drug. The first approved CGT applicant can get 180 days in which the FDA does not approve rival generics, counted from when it first starts selling the product."
  },
  "timeline": [
   ["9:00 AM", "Pre-open session", "Opening prices are discovered between 9:00 and 9:08 AM."],
-  ["9:15 AM", "Market opens; SAIL offer for sale", "Normal trading begins; the SAIL offer for sale is open to non-retail investors today and retail investors on 11 Dec."],
-  ["10:00 AM", "IPOs open: Social Worth Technologies (Fibe) and Lalbaba Engineering", "₹1,418.81 cr and ₹967 cr issues; both close 14 Dec."],
-  ["All day", "Record date: S.P. Apparels 1:5 stock split", "Face value changes from ₹10 to ₹2."],
-  ["All day", "IPO bidding continues", "InCred Holdings and Veritas Finance enter day two; Mehta Hitech, Milestone Gears and Mother Agri Food close today."],
-  ["7:00 PM", "US November CPI and jobless claims", "US consumer price data and weekly jobless claims are released."]
+  ["9:15 AM", "Market opens", "Regular trading runs until 3:30 PM."],
+  ["Today", "India CPI inflation, November", "Released by the statistics ministry; Reuters and Informist polls put the median near 6.3%, against 6.09% in October."],
+  ["3:30 PM", "Market close", "Closing auction runs 3:30–3:40 PM."],
+  ["16 Dec", "IPO opens: Svatantra Microfin", "Issue of about ₹2,115 cr; Carlsberg India's offer for sale of 8.64 cr shares opens 17 Dec."]
  ],
  "tips": [
-  "When a central bank raises rates, read its projections too: guidance on future moves can matter as much as the decision itself.",
-  "In a block deal or offer for sale, money goes to the selling shareholder; in a preferential issue, new shares are created and the company gets the money.",
-  "A letter of award is an early step: the final contract, financing and timelines usually follow later, so completion dates matter."
+  "A USFDA approval lets a company market a product in the US, but actual sales depend on launch timing, pricing and competition.",
+  "In a merger with an exchange ratio, shareholders of the merged company receive shares of the surviving company instead of cash.",
+  "Inflation data released after market hours is reflected in prices only from the next session."
  ],
  "sources": [
-  ["Business Standard – Stocks in news, 10 Dec", "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html"],
-  ["Business Standard – Stock market live, 10 Dec", "https://business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"],
-  ["Business Standard – UPL's revised proposals", "https://www.business-standard.com/markets/news/upl-s-revised-proposals-ease-investor-concerns-simplify-group-structure-126120901030_1.html"],
-  ["DSIJ – Pre-market update, 10 Dec", "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-fed-rate-hike-us-inflation-data-in-focus-60885"],
-  ["DT Next (PTI) – Sensex, Nifty close, 9 Dec", "https://www.dtnext.in/news/business/sensex-gains-105-points-nifty-ends-above-25950-amid-caution-ahead-of-us-fed-decision"],
-  ["Business Recorder (Reuters) – Fed raises rates", "https://www.brecorder.com/news/40452839/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-next-year"],
-  ["Indian Masterminds – Power Grid Leh transmission scheme", "https://indianmasterminds.com/news/powergrid-rs-31427-crore-leh-renewable-energy-transmission-project-256876/"],
-  ["PSU Watch – SAIL offer for sale", "https://psuwatch.com/newsupdates/govt-to-divest-35-stake-in-sail-through-ofs-may-raise-up-to-rs-4279-crore"],
-  ["Free Press Journal – Fibe parent IPO", "https://www.freepressjournal.in/business/fibe-parent-joins-december-ipo-rush-with-1418-crore-issue-subscription-opens-on-december-10"],
-  ["DSIJ – Lalbaba Engineering IPO", "https://insights.dsij.in/dsijarticledetail/lalbaba-engineering-ipo-what-is-the-market-really-paying-for-60880"],
-  ["Goodreturns – Corporate actions, 7–11 Dec", "https://www.goodreturns.in/news/upcoming-stock-split-dividends-buybacks-next-week-december-7-11-patanjali-foods-milkfood-sp-apparels-1551751.html"]
+  ["The Hawk (IANS) – Sensex, Nifty close, 11 Dec", "https://www.thehawk.in/share-market-today/2026-12-11"],
+  ["CNBC-TV18 via TradingView – FII/DII flows, 11 Dec", "https://www.tradingview.com/news/cnbctv:b49fe2f34094b:0/"],
+  ["The Company Chronicle – US close, 11 Dec", "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"],
+  ["Inside AI News – Asia stocks, oil, 14 Dec", "https://insideai.news/news/ai-hardware-infrastructure/nvidia-stock-ai-selloff-central-banks/17055/"],
+  ["Business Today – November CPI preview", "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13"],
+  ["Prime Minister of Canada – India partnership release", "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"],
+  ["The Tribune (ANI) – Duty-free raw sugar imports", "https://www.tribuneindia.com/news/dgft-registration-certificate/govt-allows-duty-free-raw-sugar-imports-without-quantity-cap-under-dgft-certificate-route-until-july-31-2027"],
+  ["Equitybulls – Encube USFDA approval", "https://www.equitybulls.com/news/380523/encube-receives-usfda-approval-progesterone-gel-8-eligible"],
+  ["Equitybulls – Vedanta Iron and Steel scheme", "https://www.equitybulls.com/news/380531/vedanta-iron-steel-ltd-embarks-strategic-consolidation"],
+  ["Business Upturn – Concord Biotech PMDA inspection", "https://businessupturn.com/business/concord-biotech-successfully-completes-japan-regulatory-inspection-at-dholka-facility/"],
+  ["afaqs! – Wipro Designit", "https://www.afaqs.com/news/mktg/wipro-expands-designit-into-global-marketing-experience-business-12899748"],
+  ["Equitybulls – Fineotex CrudeChem", "https://www.equitybulls.com/news/380521"],
+  ["Millennium Post – IPOs this week", "https://www.millenniumpost.in/business/carlsberg-india-svatantra-microfin-among-eight-ipos-to-hit-primary-market-next-week-686834"]
  ]
 }
