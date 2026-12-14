@@ -1,102 +1,267 @@
 {
  "format": "news",
  "market": "us",
- "date": "2026-12-11",
- "session_label": "Fri 11 Dec session",
- "prepared": "8:20 AM ET (6:50 PM IST)",
- "headline": "Futures steady after Thursday's 3% rout; oil falls about 5%",
- "lede": "US stock futures were slightly higher early on Friday after all three main indexes fell about 3% on Thursday on worries about AI spending and further Federal Reserve rate hikes. Overnight company news was led by results from Costco, RH and Planet Labs, a large GameStop share-sale filing and a court order in the Western Union–Intermex merger dispute.",
+ "date": "2026-12-14",
+ "session_label": "Mon 14 Dec session",
+ "prepared": "8:26 AM ET (6:56 PM IST)",
+ "headline": "Futures edge higher after weekly loss; Oracle reports after the bell",
+ "lede": "US stock futures were modestly higher early on Monday after the S&P 500 fell 3.2% last week on worries about how AI spending is financed and a Federal Reserve rate hike. Overnight company news was led by a failed Bristol Myers Squibb–Johnson & Johnson stroke trial, a $3.5 billion Baker Hughes–Expro deal and an FDA rejection for Vanda.",
  "glance": [
-  "S&P 500 futures +0.27%, Nasdaq 100 +0.49%, Dow +0.17% at 6:49 AM ET, after Thursday's fall of about 3%.",
-  "Oil fell about 5% (WTI −4.8%, Brent −4.6%) after the US House narrowly approved a resolution on military action against Iran.",
-  "Costco: Q1 net sales $74.36B, up 12.7%; EPS $5.66 vs $4.50 a year earlier.",
-  "RH cut its full-year outlook; Planet Labs gave a Q4 revenue outlook of $113–118M; GameStop filed to sell up to 600 million shares.",
-  "No major US data today; Fed's Goolsbee speaks 9:40 AM ET (8:10 PM IST), Waller 2:00 PM ET (12:30 AM IST Sat)."
+  "S&P 500 futures +0.53%, Dow +0.58%, Nasdaq 100 +0.34% at 5:12 AM ET, after a weekly fall of 3.2% for the S&P 500.",
+  "Bristol Myers Squibb and J&J said their blood thinner milvexian missed its main goal in a late-stage repeat-stroke trial.",
+  "Baker Hughes agreed to sell a business to Expro for $3.5B; reports say AstraZeneca is near a deal of over $10.5B for Rhythm Pharmaceuticals.",
+  "No major US data today; PPI and the Empire State survey come Tuesday 8:30 AM ET (7:00 PM IST).",
+  "Oracle reports results after the close, 4:00 PM ET (2:30 AM IST Tue)."
  ],
  "signal": {
-  "label": "S&P 500 futures · 6:49 AM ET",
-  "value": "+0.27%",
-  "change": "vs Thursday's close",
+  "label": "S&P 500 futures · 5:12 AM ET",
+  "value": "+0.53%",
+  "change": "vs Friday's close",
   "dir": "up",
-  "note": "Futures turned slightly higher after trading lower earlier in the night, following Thursday's broad sell-off. Futures are an indicator of early mood, not a forecast."
+  "note": "Futures were modestly higher in early trade after last week's losses. Futures are an indicator of early mood, not a forecast."
  },
  "last": {
-  "label": "Last session · Thu 10 Dec",
+  "label": "Last session · Fri 11 Dec",
   "rows": [
-   ["S&P 500", "−2.91%", "dn"],
-   ["Nasdaq Composite", "−3.03%", "dn"],
-   ["Dow Jones", "−3.13%", "dn"]
+   [
+    "S&P 500",
+    "+0.3%",
+    "up"
+   ],
+   [
+    "Nasdaq Composite",
+    "+1.1%",
+    "up"
+   ],
+   [
+    "Dow Jones",
+    "−0.3%",
+    "dn"
+   ]
   ]
  },
  "cues": [
-  ["up", "S&P 500 futures", "Slightly higher at 6:49 AM ET after Thursday's sell-off", "+0.27%"],
-  ["up", "Nasdaq 100 futures", "Tech-heavy futures up the most of the three at 6:49 AM ET", "+0.49%"],
-  ["up", "Dow futures", "Little changed to slightly higher before the open", "+0.17%"],
-  ["dn", "Crude oil", "WTI −4.8% and Brent −4.6% on hopes of easing Middle East tensions", "−4.8%"],
-  ["fl", "US Treasury yields", "10-year about 4.89% and 2-year about 4.71% early Friday; investors weigh more Fed hikes in 2027", "4.89%"],
-  ["dn", "US dollar index", "Lower early Friday", "−0.61%"],
-  ["dn", "Bitcoin", "Down over the past 24 hours", "−2%"],
-  ["dn", "Asia", "South Korea's Kospi, Nikkei, Hang Seng and Australia also fell; India's Nifty rose", "Mostly lower"]
+  [
+   "up",
+   "S&P 500 futures",
+   "Modestly higher early Monday",
+   "+0.53%"
+  ],
+  [
+   "up",
+   "Nasdaq 100 futures",
+   "Tech-heavy futures up less than the Dow",
+   "+0.34%"
+  ],
+  [
+   "up",
+   "Dow futures",
+   "Higher before the open",
+   "+0.58%"
+  ],
+  [
+   "up",
+   "Crude oil",
+   "WTI and Brent up about 1% after comments from President Trump on Iran",
+   "+1.0%"
+  ],
+  [
+   "fl",
+   "US Treasury yields",
+   "10-year about 4.90% and 2-year about 4.77% early Monday after last week's Fed rate hike",
+   "4.90%"
+  ],
+  [
+   "up",
+   "US dollar index",
+   "Slightly higher early Monday",
+   "+0.21%"
+  ],
+  [
+   "dn",
+   "Gold",
+   "Lower early Monday",
+   "−1.2%"
+  ],
+  [
+   "dn",
+   "Bitcoin",
+   "Down over the past 24 hours",
+   "−2.1%"
+  ]
  ],
  "sectors": [
   {
-   "name": "Earnings",
-   "count": "6 companies",
-   "cue": "Results released after Thursday's close.",
-   "stocks": [
-    ["Costco", "COST", null, "SEC filing", "Q1 FY2027 net sales $74.36B, up 12.7%; total revenue $75.77B; net income $2.51B; EPS $5.66 vs $4.50 a year earlier.", "After close", "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000181/costex9918-k121026.htm", "Comparable sales up 11.0%, or 7.7% excluding gasoline prices and currency; membership fee income $1.41B, up from $1.33B."],
-    ["RH", "RH", null, "Media report", "Q3 revenue $909.1M, up 2.9%, below the midpoint of its own guidance; net loss $7.8M.", "After close", "https://homenewsnow.com/blog/2026/12/11/rh-reports-revenue-miss-lowers-full-year-outlook-amid-housing-slump/", "Lowered full-year outlook: revenue growth now 2.7–3.2% and adjusted EBITDA margin 12.7–13.2%. RH sells high-end home furnishings."],
-    ["Planet Labs", "PL", null, "Media report", "Fiscal Q3 revenue $107.1M, up 32%, and EPS $0.01, both above estimates.", "After close", "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html", "Q4 revenue outlook $113–118M, below analyst expectations; full-year sales outlook narrowed. Planet operates Earth-imaging satellites."],
-    ["Stitch Fix", "SFIX", null, "SEC filing", "Fiscal Q1 revenue $329.4M, down 3.7%; net loss $4.2M; active clients 2.27M, down 1.6% from a year earlier.", "After close", "https://www.sec.gov/Archives/edgar/data/0001576942/000162828026078398/exhibit991-q127.htm", "Q2 revenue outlook $340–345M; FY2027 revenue outlook $1.31–1.36B."],
-    ["Quanex Building Products", "NX", null, "SEC filing", "Fiscal Q4 net sales $512.5M, up 4.6%; adjusted EPS $0.82 vs $0.83 a year earlier.", "After close", "https://www.sec.gov/Archives/edgar/data/0001423221/000117184326007993/exh_991.htm", "No FY2027 guidance yet; the company plans to revisit it with first-quarter results. Quanex makes window and door components."],
-    ["National Beverage", "FIZZ", null, "Media report", "Fiscal Q2 EPS $0.36 on revenue of $310.9M, a mixed result against estimates.", "After close", "https://www.benzinga.com/markets/equities/26/12/64066206/stock-market-today-dow-jones-sp-500-futures-fall-as-trumps-council-hails-fantastic-november-inflation-numbers-gme-cost-pl-in-focus", "National Beverage makes LaCroix sparkling water."]
-   ]
-  },
-  {
    "name": "Deals and mergers",
-   "count": "1 company",
-   "cue": "A court order in a merger dispute, announced after Thursday's close.",
+   "count": "4 companies",
+   "cue": "Energy-services and pharma deals led overnight; one report is not yet confirmed by the companies.",
    "stocks": [
-    ["International Money Express", "IMXI", null, "Company release", "Delaware Court of Chancery granted Intermex a temporary restraining order barring Western Union from terminating their August 2025 merger agreement.", "After close", "https://www.globenewswire.com/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html", "Western Union also may not withdraw pending regulatory applications; trial set for the week of 29 March 2027. Intermex says the order is not a decision on the merits."]
+    [
+     "Expro Group",
+     "XPRO",
+     null,
+     "Media report",
+     "Agreed to buy a Baker Hughes business in a $3.5B deal; Baker Hughes can nominate up to three of Expro's seven board members.",
+     "Overnight",
+     "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus",
+     "Baker Hughes (BKR) is the seller."
+    ],
+    [
+     "Rhythm Pharmaceuticals",
+     "RYTM",
+     null,
+     "Media report",
+     "Reports say AstraZeneca is near a deal worth over $10.5B in cash plus a milestone-based payment; not confirmed by the companies.",
+     "Overnight",
+     "https://www.newsquawk.com/headlines/european-equity-pre-market-summary---14th-december-2026-european-bourses-essentially-flat-while-us-equity-futures-gain",
+     "Not confirmed."
+    ],
+    [
+     "BP",
+     "BP",
+     null,
+     "Media report",
+     "Agreed to sell its UK North Sea business to Serica Energy for up to $3.6B.",
+     "Overnight",
+     "https://www.newsquawk.com/headlines/european-equity-pre-market-summary---14th-december-2026-european-bourses-essentially-flat-while-us-equity-futures-gain",
+     "US-listed ADR."
+    ],
+    [
+     "Rio Tinto",
+     "RIO",
+     null,
+     "Media report",
+     "Agreed to sell a 60% stake in its borates business at a $1.7B enterprise value; at its investor day it said it expects to beat its 2026 cost-savings target and add $1B more savings in 2027.",
+     "Overnight",
+     "https://www.newsquawk.com/headlines/european-equity-pre-market-summary---14th-december-2026-european-bourses-essentially-flat-while-us-equity-futures-gain",
+     "US-listed ADR."
+    ]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "1 company",
-   "cue": "A share-sale filing made after Thursday's close.",
+   "count": "3 companies",
+   "cue": "A late-stage drug trial result and an oilfield contract.",
    "stocks": [
-    ["GameStop", "GME", null, "Media report", "Filed a prospectus supplement to sell up to 600 million Class A shares through an at-the-market program with Jefferies as agent.", "After close", "https://www.streetinsider.com/Corporate+News/GameStop+files+prospectus+for+600M+share+at-the-market+offering/27463073.html", "GameStop has already sold 140 million shares under the same agreement for about $3.5B; proceeds may help fund its proposed, non-binding eBay acquisition."]
+    [
+     "Bristol Myers Squibb",
+     "BMY",
+     null,
+     "Media report",
+     "Its experimental blood thinner milvexian, developed with J&J, missed the main goal of preventing repeat strokes in a late-stage trial.",
+     "Pre-market",
+     "https://www.bnnbloomberg.ca/business/international/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/",
+     "Results announced Monday morning."
+    ],
+    [
+     "Johnson & Johnson",
+     "JNJ",
+     null,
+     "Media report",
+     "Partner on the milvexian stroke trial that missed its main goal.",
+     "Pre-market",
+     "https://www.bnnbloomberg.ca/business/international/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/",
+     ""
+    ],
+    [
+     "Weatherford International",
+     "WFRD",
+     null,
+     "Company release",
+     "Won a multi-year well intervention and workover contract from Primavera for oil and gas fields in Venezuela; value not disclosed.",
+     "Pre-market",
+     "https://www.globenewswire.com/news-release/2026/12/14/3420637/0/en/weatherford-awarded-integrated-services-contract-from-primavera-for-major-multi-year-well-intervention-program-in-venezuela.html",
+     "Released 8:00 AM ET."
+    ]
+   ]
+  },
+  {
+   "name": "Regulation and policy",
+   "count": "1 company",
+   "cue": "An FDA rejection for a rare skin-disease drug.",
+   "stocks": [
+    [
+     "Vanda Pharmaceuticals",
+     "VNDA",
+     null,
+     "Media report",
+     "The FDA issued a complete response letter for QUIMILZA, citing two manufacturing issues; the board also rejected an unsolicited cash takeover offer from Bausch Health.",
+     "Overnight",
+     "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus",
+     "A complete response letter means the drug is not approved for now."
+    ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is an at-the-market (ATM) offering?",
-  "text": "In an at-the-market offering, a company sells new shares gradually into the open market through a bank, at whatever the market price is at the time, instead of selling a big block on one day. It lets a company raise money flexibly, but it adds to the number of shares outstanding, which spreads each shareholder's ownership more thinly."
+  "term": "What is a complete response letter?",
+  "text": "When the US Food and Drug Administration reviews a new drug and decides it cannot approve it yet, it sends the company a complete response letter. The letter lists the problems, such as missing data or factory (manufacturing) issues. The company can fix them and apply again, which usually takes months."
  },
  "timeline": [
-  ["9:30 AM ET (8:00 PM IST)", "US market opens", "Regular NYSE and Nasdaq session begins after Thursday's fall of about 3% in all three main indexes."],
-  ["9:40 AM ET (8:10 PM IST)", "Fed's Goolsbee speaks", "Chicago Fed President Austan Goolsbee speaks, two days after the Fed's quarter-point rate hike."],
-  ["1:00 PM ET (11:30 PM IST)", "Baker Hughes rig count", "Weekly count of active US oil and gas rigs."],
-  ["2:00 PM ET (12:30 AM IST Sat)", "Fed's Waller speaks", "Fed Governor Christopher Waller speaks."],
-  ["2:15 PM ET (12:45 AM IST Sat)", "Fed Governor Cook testifies", "Fed Governor Lisa Cook appears before lawmakers."],
-  ["4:00 PM ET (2:30 AM IST Sat)", "Earnings after the close: none major", "No major company results are scheduled after Friday's close."]
+  [
+   "9:30 AM ET (8:00 PM IST)",
+   "NYSE and Nasdaq open",
+   "First regular session of the week."
+  ],
+  [
+   "11:30 AM ET (10:00 PM IST)",
+   "Treasury bill auctions",
+   "13-week and 26-week bills."
+  ],
+  [
+   "4:00 PM ET (2:30 AM IST Tue)",
+   "Earnings after the close: Oracle",
+   "Fiscal second-quarter results; cloud demand and data-centre spending in focus."
+  ],
+  [
+   "All day",
+   "G20 summit in Miami",
+   "Runs 14–15 Dec; US and Chinese leaders attend."
+  ],
+  [
+   "Later Monday",
+   "Fed's Musalem speaks",
+   "St. Louis Fed President Alberto Musalem."
+  ],
+  [
+   "8:30 AM ET Tue (7:00 PM IST Tue)",
+   "PPI and Empire State survey",
+   "Producer prices for November and New York factory survey."
+  ]
  ],
  "tips": [
-  "A very large one-day fall in the index often brings sharp swings the next day in both directions; a single morning's futures reading can change quickly before the open.",
-  "When a company sells many new shares, each existing share represents a smaller slice of the company — this is called dilution, and the number of new shares compared with those already outstanding shows how big it is.",
-  "For Indian investors, returns on US stocks are also affected by the rupee-dollar rate: if the rupee weakens against the dollar, the rupee value of US holdings rises even when the share price is unchanged, and the reverse also holds."
+  "A drug trial 'missing its main goal' means the result was not strong enough to prove the drug works better than the comparison; partners in a drug share both the costs and the risk.",
+  "Reports of a deal from newspapers are not the same as an announcement: until the companies confirm, terms can change or the deal can fall apart.",
+  "For Indian investors in US stocks, returns in rupees also depend on the dollar: if the rupee weakens against the dollar, rupee returns rise even when the stock price is unchanged."
  ],
  "sources": [
-  ["SEC EDGAR – Costco Q1 FY2027 release", "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000181/costex9918-k121026.htm"],
-  ["SEC EDGAR – Stitch Fix Q1 FY2027 release", "https://www.sec.gov/Archives/edgar/data/0001576942/000162828026078398/exhibit991-q127.htm"],
-  ["SEC EDGAR – Quanex Q4 FY2026 release", "https://www.sec.gov/Archives/edgar/data/0001423221/000117184326007993/exh_991.htm"],
-  ["GlobeNewswire – Intermex granted temporary restraining order", "https://www.globenewswire.com/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html"],
-  ["StreetInsider – GameStop files prospectus for 600M-share ATM offering", "https://www.streetinsider.com/Corporate+News/GameStop+files+prospectus+for+600M+share+at-the-market+offering/27463073.html"],
-  ["Home News Now – RH results and outlook", "https://homenewsnow.com/blog/2026/12/11/rh-reports-revenue-miss-lowers-full-year-outlook-amid-housing-slump/"],
-  ["Yahoo Finance (Investing.com) – Premarket movers, 11 Dec", "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html"],
-  ["Benzinga – Stock market today, 11 Dec", "https://www.benzinga.com/markets/equities/26/12/64066206/stock-market-today-dow-jones-sp-500-futures-fall-as-trumps-council-hails-fantastic-november-inflation-numbers-gme-cost-pl-in-focus"],
-  ["Reuters (via KWSN) – Wall Street futures edge higher", "https://kwsn.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"],
-  ["Yahoo Finance (AP) – How major US stock indexes fared, 10 Dec", "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"],
-  ["Yahoo Finance – Stock market today, 11 Dec", "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"]
+  [
+   "Reuters via WNCY: US stock futures muted as AI stocks steady",
+   "https://wncy.com/2026/12/14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff/"
+  ],
+  [
+   "Reuters via BNN Bloomberg: Bristol Myers, J&J stroke trial",
+   "https://www.bnnbloomberg.ca/business/international/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/"
+  ],
+  [
+   "Benzinga: Stock market today, 14 Dec",
+   "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
+  ],
+  [
+   "Newsquawk: European pre-market summary, 14 Dec",
+   "https://www.newsquawk.com/headlines/european-equity-pre-market-summary---14th-december-2026-european-bourses-essentially-flat-while-us-equity-futures-gain"
+  ],
+  [
+   "GlobeNewswire: Weatherford contract",
+   "https://www.globenewswire.com/news-release/2026/12/14/3420637/0/en/weatherford-awarded-integrated-services-contract-from-primavera-for-major-multi-year-well-intervention-program-in-venezuela.html"
+  ],
+  [
+   "Yahoo Finance: Stock market today, 14 Dec",
+   "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
+  ],
+  [
+   "AP via La Nacion: How major US stock indexes fared Friday",
+   "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+  ]
  ]
 }
