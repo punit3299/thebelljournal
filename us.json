@@ -1,267 +1,281 @@
 {
  "format": "news",
  "market": "us",
- "date": "2026-12-14",
- "session_label": "Mon 14 Dec session",
- "prepared": "8:15 AM ET (6:45 PM IST)",
- "headline": "Futures edge higher after weekly loss; Oracle reports after the bell",
- "lede": "US stock futures were modestly higher early on Monday after the S&P 500 fell 3.2% last week on worries about how AI spending is financed and a Federal Reserve rate hike. Overnight company news was led by a failed Bristol Myers Squibb–Johnson & Johnson stroke trial, a $3.5 billion Baker Hughes–Expro deal and an FDA rejection for Vanda.",
+ "date": "2026-12-17",
+ "session_label": "Thu 17 Dec session",
+ "prepared": "8:35 AM ET (7:05 PM IST)",
+ "headline": "Chip rally lifts futures; Bank of England holds, Micron reports tonight",
+ "lede": "US stock futures were higher on Thursday, led by chipmakers, after the S&P 500 had its best day in weeks on Wednesday. Accenture, General Mills and FactSet reported before the open, Moderna and Merck shared bladder cancer vaccine trial news, and Micron and Nike report after the close.",
  "glance": [
-  "S&P 500 futures +0.53%, Dow +0.58%, Nasdaq 100 +0.34% at 5:12 AM ET, after a weekly fall of 3.2% for the S&P 500.",
-  "Bristol Myers Squibb and J&J said their blood thinner milvexian missed its main goal in a late-stage repeat-stroke trial.",
-  "Baker Hughes agreed to sell a business to Expro for $3.5B; reports say AstraZeneca is near a deal of over $10.5B for Rhythm Pharmaceuticals.",
-  "No major US data today; PPI and the Empire State survey come Tuesday 8:30 AM ET (7:00 PM IST).",
-  "Oracle reports results after the close, 4:00 PM ET (2:30 AM IST Tue)."
+  "S&P 500 futures +1.25%, Nasdaq 100 +1.73%, Dow +0.6% at 6:43 AM ET, after the S&P 500 rose 1.2% on Wednesday.",
+  "Accenture's quarterly revenue rose 4% to $19.44B; it lowered its full-year EPS outlook only for currency effects.",
+  "Lennar's fourth-quarter new orders fell 20% and deliveries fell 16%; it guided to about 15,500 deliveries this quarter.",
+  "Jobless claims (forecast 194,000), November housing starts (forecast 1.255M) and the Philadelphia Fed survey were due 8:30 AM ET (7:00 PM IST); results were not yet confirmed at publication.",
+  "Micron and Nike report after the close, 4:05 PM ET (2:35 AM IST Fri)."
  ],
  "signal": {
-  "label": "S&P 500 futures · 5:12 AM ET",
-  "value": "+0.53%",
-  "change": "vs Friday's close",
+  "label": "S&P 500 futures · 6:43 AM ET",
+  "value": "+1.25%",
+  "change": "vs Wednesday's close",
   "dir": "up",
-  "note": "Futures were modestly higher in early trade after last week's losses. Futures are an indicator of early mood, not a forecast."
+  "note": "Futures were higher before the open, with Nasdaq 100 futures up the most. Futures are an indicator of early mood, not a forecast."
  },
  "last": {
-  "label": "Last session · Fri 11 Dec",
+  "label": "Last session · Wed 16 Dec",
   "rows": [
    [
     "S&P 500",
-    "+0.3%",
+    "+1.2%",
     "up"
    ],
    [
     "Nasdaq Composite",
-    "+1.1%",
+    "+1.5%",
     "up"
    ],
    [
     "Dow Jones",
-    "−0.3%",
-    "dn"
+    "+0.4%",
+    "up"
    ]
   ]
  },
  "cues": [
   [
    "up",
-   "S&P 500 futures",
-   "Modestly higher early Monday",
-   "+0.53%"
-  ],
-  [
-   "up",
    "Nasdaq 100 futures",
-   "Tech-heavy futures up less than the Dow",
-   "+0.34%"
+   "Tech-heavy futures up the most, led by chip stocks",
+   "+1.73%"
   ],
   [
    "up",
-   "Dow futures",
-   "Higher before the open",
-   "+0.58%"
+   "Asia",
+   "Japan's Nikkei rose 3%, Taiwan's Taiex 3.8% and South Korea's Kospi 2.3% as chip stocks gained",
+   "+3.0% Nikkei"
+  ],
+  [
+   "up",
+   "Europe",
+   "Germany's DAX up 1.2% in early trade; Bank of England left its rate at 4% in a 5-4 vote",
+   "+1.2% DAX"
   ],
   [
    "up",
    "Crude oil",
-   "WTI and Brent up about 1% after comments from President Trump on Iran",
-   "+1.0%"
-  ],
-  [
-   "fl",
-   "US Treasury yields",
-   "10-year about 4.90% and 2-year about 4.77% early Monday after last week's Fed rate hike",
-   "4.90%"
+   "US crude up about 2% after a fall in US crude stockpiles",
+   "+2.1%"
   ],
   [
    "up",
-   "US dollar index",
-   "Slightly higher early Monday",
-   "+0.21%"
+   "10-year Treasury yield",
+   "Close to 4.9% as markets weigh more central bank rate rises",
+   "~4.9%"
   ],
   [
-   "dn",
-   "Gold",
-   "Lower early Monday",
-   "−1.2%"
+   "fl",
+   "Pound",
+   "Sterling slipped after the Bank of England's surprise hold",
+   "−0.2%"
   ],
   [
-   "dn",
-   "Bitcoin",
-   "Down over the past 24 hours",
-   "−2.1%"
+   "fl",
+   "8:30 AM ET data",
+   "Jobless claims, housing starts, import prices and Philly Fed survey; forecasts: claims 194,000, starts 1.255M, Philly Fed 12",
+   "8:30 AM"
   ]
  ],
  "sectors": [
   {
-   "name": "Deals and mergers",
-   "count": "4 companies",
-   "cue": "Energy-services and pharma deals led overnight; one report is not yet confirmed by the companies.",
+   "name": "Earnings",
+   "count": "5 companies",
+   "cue": "Results from a consulting firm, a homebuilder, a food maker, a data provider and an office-furniture maker.",
    "stocks": [
     [
-     "Expro Group",
-     "XPRO",
+     "Accenture",
+     "ACN",
      null,
-     "Media report",
-     "Agreed to buy a Baker Hughes business in a $3.5B deal; Baker Hughes can nominate up to three of Expro's seven board members.",
-     "Overnight",
-     "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus",
-     "Baker Hughes (BKR) is the seller."
+     "SEC filing",
+     "Q1 revenue rose 4% to $19.44B; new bookings $21.45B; full-year EPS outlook cut to $14.11–$14.53 only because of a stronger dollar; dividend raised 5%.",
+     "Pre-market",
+     "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+     "Local-currency revenue growth outlook of 3–6% for the year was kept."
     ],
     [
-     "Rhythm Pharmaceuticals",
-     "RYTM",
+     "Lennar",
+     "LEN",
      null,
-     "Media report",
-     "Reports say AstraZeneca is near a deal worth over $10.5B in cash plus a milestone-based payment; not confirmed by the companies.",
-     "Overnight",
-     "https://www.newsquawk.com/headlines/european-equity-pre-market-summary---14th-december-2026-european-bourses-essentially-flat-while-us-equity-futures-gain",
-     "Not confirmed."
+     "SEC filing",
+     "Q4 adjusted EPS $0.79 on $7.6B revenue; new orders down 20% and deliveries down 16%; Q1 guide: about 15,500 deliveries and an 11% home-sales gross margin.",
+     "After close",
+     "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm",
+     "Fourth-quarter gross margin on home sales was 12.2%."
     ],
     [
-     "BP",
-     "BP",
+     "General Mills",
+     "GIS",
      null,
-     "Media report",
-     "Agreed to sell its UK North Sea business to Serica Energy for up to $3.6B.",
-     "Overnight",
-     "https://www.newsquawk.com/headlines/european-equity-pre-market-summary---14th-december-2026-european-bourses-essentially-flat-while-us-equity-futures-gain",
-     "US-listed ADR."
+     "SEC filing",
+     "Q2 net sales fell 4% to $4.7B and adjusted EPS was $1.06; it kept its full-year outlook but expects the lower end because of higher input costs.",
+     "Pre-market",
+     "https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm",
+     "Organic net sales fell 2%."
     ],
     [
-     "Rio Tinto",
-     "RIO",
+     "FactSet",
+     "FDS",
      null,
-     "Media report",
-     "Agreed to sell a 60% stake in its borates business at a $1.7B enterprise value; at its investor day it said it expects to beat its 2026 cost-savings target and add $1B more savings in 2027.",
-     "Overnight",
-     "https://www.newsquawk.com/headlines/european-equity-pre-market-summary---14th-december-2026-european-bourses-essentially-flat-while-us-equity-futures-gain",
-     "US-listed ADR."
+     "Company release",
+     "Q1 revenue rose 5.9% to $643.8M and adjusted EPS rose 16% to $5.25; full-year outlook kept; board approved a new $1B buyback.",
+     "Pre-market",
+     "https://finance.yahoo.com/markets/stocks/articles/factset-reports-results-first-quarter-120000288.html",
+     "Organic annual subscription value grew 7.0%."
+    ],
+    [
+     "MillerKnoll",
+     "MLKN",
+     null,
+     "SEC filing",
+     "Q2 net sales fell 1.6% to $940.1M; it cut its full-year outlook to $3.76B–$3.86B in sales and $1.65–$1.85 in adjusted EPS.",
+     "After close",
+     "https://www.sec.gov/Archives/edgar/data/0000066382/000006638226000180/mlkn8k_11282026ex991.htm",
+     "Orders rose 0.4% to $976.5M."
     ]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "3 companies",
-   "cue": "A late-stage drug trial result and an oilfield contract.",
+   "count": "2 companies",
+   "cue": "A mid-stage cancer vaccine trial result from two drugmakers.",
    "stocks": [
     [
-     "Bristol Myers Squibb",
-     "BMY",
+     "Moderna",
+     "MRNA",
      null,
      "Media report",
-     "Its experimental blood thinner milvexian, developed with J&J, missed the main goal of preventing repeat strokes in a late-stage trial.",
+     "Said an early look at a mid-stage trial of its personalised mRNA cancer vaccine with Merck's Keytruda in muscle-invasive bladder cancer showed better disease-free survival; the programme will be expanded.",
      "Pre-market",
-     "https://www.bnnbloomberg.ca/business/international/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/",
-     "Results announced Monday morning."
+     "https://wtbx.com/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging/",
+     "The companies did not release the detailed data."
     ],
     [
-     "Johnson & Johnson",
-     "JNJ",
+     "Merck",
+     "MRK",
      null,
      "Media report",
-     "Partner on the milvexian stroke trial that missed its main goal.",
+     "Co-develops the bladder cancer vaccine with Moderna and supplies Keytruda for the combination.",
      "Pre-market",
-     "https://www.bnnbloomberg.ca/business/international/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/",
+     "https://wtbx.com/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging/",
      ""
-    ],
-    [
-     "Weatherford International",
-     "WFRD",
-     null,
-     "Company release",
-     "Won a multi-year well intervention and workover contract from Primavera for oil and gas fields in Venezuela; value not disclosed.",
-     "Pre-market",
-     "https://www.globenewswire.com/news-release/2026/12/14/3420637/0/en/weatherford-awarded-integrated-services-contract-from-primavera-for-major-multi-year-well-intervention-program-in-venezuela.html",
-     "Released 8:00 AM ET."
     ]
    ]
   },
   {
    "name": "Regulation and policy",
    "count": "1 company",
-   "cue": "An FDA rejection for a rare skin-disease drug.",
+   "cue": "US chip export policy toward China is in focus, with a Senate hearing today.",
    "stocks": [
     [
-     "Vanda Pharmaceuticals",
-     "VNDA",
+     "Nvidia",
+     "NVDA",
      null,
      "Media report",
-     "The FDA issued a complete response letter for QUIMILZA, citing two manufacturing issues; the board also rejected an unsolicited cash takeover offer from Bausch Health.",
+     "Reports say President Trump told China's Xi the US was willing to export more chips; Treasury Secretary Bessent said no AI chips more advanced than Nvidia's H200 would be sold to China.",
      "Overnight",
-     "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus",
-     "A complete response letter means the drug is not approved for now."
+     "https://whbl.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/",
+     "Commerce Secretary Lutnick is due to testify to the Senate Banking Committee on chip export enforcement."
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a complete response letter?",
-  "text": "When the US Food and Drug Administration reviews a new drug and decides it cannot approve it yet, it sends the company a complete response letter. The letter lists the problems, such as missing data or factory (manufacturing) issues. The company can fix them and apply again, which usually takes months."
+  "term": "What is new bookings?",
+  "text": "For a services company like Accenture, new bookings is the total value of contracts signed with clients during the quarter. The work, and the revenue from it, comes later, often over several years. A book-to-bill ratio of 1.1 means the company signed $1.10 of new work for every $1 of revenue it recorded in the quarter."
  },
  "timeline": [
   [
+   "8:30 AM ET (7:00 PM IST)",
+   "Jobless claims, housing starts, import prices, Philly Fed",
+   "Weekly claims forecast at 194,000; November housing starts forecast at 1.255M; Philly Fed index forecast at 12."
+  ],
+  [
+   "9:00 AM ET (7:30 PM IST)",
+   "Senate hearing on export controls",
+   "Commerce Secretary Howard Lutnick testifies to the Senate Banking Committee."
+  ],
+  [
    "9:30 AM ET (8:00 PM IST)",
    "NYSE and Nasdaq open",
-   "First regular session of the week."
+   "Regular session."
   ],
   [
-   "11:30 AM ET (10:00 PM IST)",
-   "Treasury bill auctions",
-   "13-week and 26-week bills."
+   "10:00 AM ET (8:30 PM IST)",
+   "Pending home sales",
+   "November reading from the National Association of Realtors."
   ],
   [
-   "4:00 PM ET (2:30 AM IST Tue)",
-   "Earnings after the close: Oracle",
-   "Fiscal second-quarter results; cloud demand and data-centre spending in focus."
+   "12:00 PM ET (10:30 PM IST)",
+   "Mortgage rates",
+   "Freddie Mac weekly 30-year mortgage rate; last week 7.23%."
   ],
   [
-   "All day",
-   "G20 summit in Miami",
-   "Runs 14–15 Dec; US and Chinese leaders attend."
-  ],
-  [
-   "Later Monday",
-   "Fed's Musalem speaks",
-   "St. Louis Fed President Alberto Musalem."
-  ],
-  [
-   "8:30 AM ET Tue (7:00 PM IST Tue)",
-   "PPI and Empire State survey",
-   "Producer prices for November and New York factory survey."
+   "4:05 PM ET (2:35 AM IST Fri)",
+   "Earnings after the close: Micron, Nike",
+   "Micron's quarterly results and outlook; Nike's fiscal second-quarter results."
   ]
  ],
  "tips": [
-  "A drug trial 'missing its main goal' means the result was not strong enough to prove the drug works better than the comparison; partners in a drug share both the costs and the risk.",
-  "Reports of a deal from newspapers are not the same as an announcement: until the companies confirm, terms can change or the deal can fall apart.",
-  "For Indian investors in US stocks, returns in rupees also depend on the dollar: if the rupee weakens against the dollar, rupee returns rise even when the stock price is unchanged."
+  "When a company lowers its earnings outlook 'for currency', its business plan has not changed; a stronger dollar simply turns foreign sales into fewer dollars.",
+  "For homebuilders, new orders show future demand, while deliveries show homes handed over this quarter; both falling together points to a slower housing market.",
+  "For Indian readers, a US stock's return in rupees also depends on the rupee-dollar rate: if the rupee weakens, US holdings are worth more in rupees even when the share price is flat."
  ],
  "sources": [
   [
-   "Reuters via WNCY: US stock futures muted as AI stocks steady",
-   "https://wncy.com/2026/12/14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff/"
+   "Reuters via WHBL: Wall St futures rise as chips extend rally",
+   "https://whbl.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/"
   ],
   [
-   "Reuters via BNN Bloomberg: Bristol Myers, J&J stroke trial",
-   "https://www.bnnbloomberg.ca/business/international/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/"
+   "AP via CP24: Global shares advance and US futures gain",
+   "https://www.cp24.com/news/money/2026/12/17/global-shares-advance-and-us-futures-gain-after-wall-street-rallies-to-its-best-day-in-weeks/"
   ],
   [
-   "Benzinga: Stock market today, 14 Dec",
-   "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
+   "Reuters via WTBX: Moderna and Merck bladder cancer vaccine trial",
+   "https://wtbx.com/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging/"
   ],
   [
-   "Newsquawk: European pre-market summary, 14 Dec",
-   "https://www.newsquawk.com/headlines/european-equity-pre-market-summary---14th-december-2026-european-bourses-essentially-flat-while-us-equity-futures-gain"
+   "Reuters via Investing.com: Bank of England leaves rates on hold",
+   "https://www.investing.com/news/economy-news/bank-of-england-surprises-with-decision-to-leave-rates-on-hold-5092407"
   ],
   [
-   "GlobeNewswire: Weatherford contract",
-   "https://www.globenewswire.com/news-release/2026/12/14/3420637/0/en/weatherford-awarded-integrated-services-contract-from-primavera-for-major-multi-year-well-intervention-program-in-venezuela.html"
+   "Accenture Q1 FY27 results (SEC)",
+   "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
   ],
   [
-   "Yahoo Finance: Stock market today, 14 Dec",
-   "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
+   "Lennar Q4 2026 results (SEC)",
+   "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm"
   ],
   [
-   "AP via La Nacion: How major US stock indexes fared Friday",
-   "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+   "General Mills Q2 FY27 results (SEC)",
+   "https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm"
+  ],
+  [
+   "FactSet Q1 FY27 results (Yahoo Finance)",
+   "https://finance.yahoo.com/markets/stocks/articles/factset-reports-results-first-quarter-120000288.html"
+  ],
+  [
+   "MillerKnoll Q2 FY27 results (SEC)",
+   "https://www.sec.gov/Archives/edgar/data/0000066382/000006638226000180/mlkn8k_11282026ex991.htm"
+  ],
+  [
+   "Invezz: Nasdaq 100 futures jump, 5 things to know",
+   "https://invezz.com/news/2026/12/17/nasdaq-100-futures-jump-460-points-5-things-to-know-before-wall-street-opens/"
+  ],
+  [
+   "US Senate Banking Committee: Oversight of US export controls",
+   "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+  ],
+  [
+   "Trading Economics: US initial jobless claims",
+   "https://tradingeconomics.com/united-states/jobless-claims"
   ]
  ]
 }
