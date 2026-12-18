@@ -1,281 +1,306 @@
 {
  "format": "news",
  "market": "us",
- "date": "2026-12-17",
- "session_label": "Thu 17 Dec session",
- "prepared": "8:35 AM ET (7:05 PM IST)",
- "headline": "Chip rally lifts futures; Bank of England holds, Micron reports tonight",
- "lede": "US stock futures were higher on Thursday, led by chipmakers, after the S&P 500 had its best day in weeks on Wednesday. Accenture, General Mills and FactSet reported before the open, Moderna and Merck shared bladder cancer vaccine trial news, and Micron and Nike report after the close.",
+ "date": "2026-12-18",
+ "session_label": "Fri 18 Dec session",
+ "prepared": "8:31 AM ET (7:01 PM IST)",
+ "headline": "Futures ease after record chip rally as Micron, Nike report",
+ "lede": "US stock futures were lower on Friday after the S&P 500's second-biggest one-day gain of 2026, as investors weighed late results from Micron and Nike. Friday is also a quarterly 'triple witching' expiry day, and S&P index changes take effect at the close.",
  "glance": [
-  "S&P 500 futures +1.25%, Nasdaq 100 +1.73%, Dow +0.6% at 6:43 AM ET, after the S&P 500 rose 1.2% on Wednesday.",
-  "Accenture's quarterly revenue rose 4% to $19.44B; it lowered its full-year EPS outlook only for currency effects.",
-  "Lennar's fourth-quarter new orders fell 20% and deliveries fell 16%; it guided to about 15,500 deliveries this quarter.",
-  "Jobless claims (forecast 194,000), November housing starts (forecast 1.255M) and the Philadelphia Fed survey were due 8:30 AM ET (7:00 PM IST); results were not yet confirmed at publication.",
-  "Micron and Nike report after the close, 4:05 PM ET (2:35 AM IST Fri)."
+  "S&P 500 futures −0.2% at 5:26 AM ET; Nasdaq 100 futures were down more than the S&P, while Dow futures were near flat.",
+  "Micron reported record quarterly revenue of $63.61B and guided next quarter to about $68.0B; Nike's revenue fell 11% with Greater China down 29%.",
+  "Darden raised the low end of its full-year profit outlook; the FDA approved Novo Nordisk's Glemway weight-loss shot.",
+  "Quarterly options and futures expiry plus the S&P 500 rebalance (Cheniere and Roivant join) fall at today's 4:00 PM ET close (2:30 AM IST Saturday).",
+  "Final University of Michigan consumer sentiment comes at 10:00 AM ET (8:30 PM IST)."
  ],
  "signal": {
-  "label": "S&P 500 futures · 6:43 AM ET",
-  "value": "+1.25%",
-  "change": "vs Wednesday's close",
-  "dir": "up",
-  "note": "Futures were higher before the open, with Nasdaq 100 futures up the most. Futures are an indicator of early mood, not a forecast."
+  "label": "S&P 500 futures · 5:26 AM ET",
+  "value": "−0.2%",
+  "change": "vs Thursday's close",
+  "dir": "dn",
+  "note": "Futures eased after Thursday's broad rally, with tech-heavy Nasdaq 100 futures weaker. Futures are an indicator of early mood, not a forecast."
  },
  "last": {
-  "label": "Last session · Wed 16 Dec",
+  "label": "Last session · Thu 17 Dec",
   "rows": [
    [
     "S&P 500",
-    "+1.2%",
+    "+3.19%",
     "up"
    ],
    [
     "Nasdaq Composite",
-    "+1.5%",
+    "+4.14%",
     "up"
    ],
    [
     "Dow Jones",
-    "+0.4%",
+    "+2.21%",
     "up"
    ]
   ]
  },
  "cues": [
   [
-   "up",
+   "dn",
    "Nasdaq 100 futures",
-   "Tech-heavy futures up the most, led by chip stocks",
-   "+1.73%"
+   "Tech-heavy futures fell more than S&P and Dow futures early Friday",
+   "−0.5%"
   ],
   [
    "up",
    "Asia",
-   "Japan's Nikkei rose 3%, Taiwan's Taiex 3.8% and South Korea's Kospi 2.3% as chip stocks gained",
-   "+3.0% Nikkei"
+   "Japan's Nikkei rose 1.1% and Australia's ASX 200 0.7%; South Korea's Kospi slipped 0.2%",
+   "+1.1% Nikkei"
   ],
   [
    "up",
-   "Europe",
-   "Germany's DAX up 1.2% in early trade; Bank of England left its rate at 4% in a 5-4 vote",
-   "+1.2% DAX"
+   "Bank of Japan",
+   "The BoJ raised its benchmark rate to 1.5%, its third increase this year; the ECB raised rates on Thursday",
+   "1.5%"
   ],
   [
    "up",
+   "US 10-year yield",
+   "The 10-year Treasury yield stayed near 5% early Friday",
+   "4.97%"
+  ],
+  [
+   "dn",
    "Crude oil",
-   "US crude up about 2% after a fall in US crude stockpiles",
-   "+2.1%"
+   "Brent eased but was still on course for a weekly gain of more than 5% after attacks on tankers in the Gulf",
+   "−0.6% Brent"
   ],
   [
-   "up",
-   "10-year Treasury yield",
-   "Close to 4.9% as markets weigh more central bank rate rises",
-   "~4.9%"
+   "dn",
+   "Gold",
+   "Spot gold fell in early trading",
+   "−1.3%"
   ],
   [
-   "fl",
-   "Pound",
-   "Sterling slipped after the Bank of England's surprise hold",
-   "−0.2%"
-  ],
-  [
-   "fl",
-   "8:30 AM ET data",
-   "Jobless claims, housing starts, import prices and Philly Fed survey; forecasts: claims 194,000, starts 1.255M, Philly Fed 12",
-   "8:30 AM"
+   "dn",
+   "Bitcoin",
+   "Bitcoin slipped early Friday",
+   "−2%"
   ]
  ],
  "sectors": [
   {
    "name": "Earnings",
-   "count": "5 companies",
-   "cue": "Results from a consulting firm, a homebuilder, a food maker, a data provider and an office-furniture maker.",
+   "count": "4 companies",
+   "cue": "Two big reports came after Thursday's close, one before Friday's open, and Carnival is due before the bell.",
    "stocks": [
     [
-     "Accenture",
-     "ACN",
-     null,
-     "SEC filing",
-     "Q1 revenue rose 4% to $19.44B; new bookings $21.45B; full-year EPS outlook cut to $14.11–$14.53 only because of a stronger dollar; dividend raised 5%.",
-     "Pre-market",
-     "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
-     "Local-currency revenue growth outlook of 3–6% for the year was kept."
-    ],
-    [
-     "Lennar",
-     "LEN",
-     null,
-     "SEC filing",
-     "Q4 adjusted EPS $0.79 on $7.6B revenue; new orders down 20% and deliveries down 16%; Q1 guide: about 15,500 deliveries and an 11% home-sales gross margin.",
-     "After close",
-     "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm",
-     "Fourth-quarter gross margin on home sales was 12.2%."
-    ],
-    [
-     "General Mills",
-     "GIS",
-     null,
-     "SEC filing",
-     "Q2 net sales fell 4% to $4.7B and adjusted EPS was $1.06; it kept its full-year outlook but expects the lower end because of higher input costs.",
-     "Pre-market",
-     "https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm",
-     "Organic net sales fell 2%."
-    ],
-    [
-     "FactSet",
-     "FDS",
+     "Micron Technology",
+     "MU",
      null,
      "Company release",
-     "Q1 revenue rose 5.9% to $643.8M and adjusted EPS rose 16% to $5.25; full-year outlook kept; board approved a new $1B buyback.",
-     "Pre-market",
-     "https://finance.yahoo.com/markets/stocks/articles/factset-reports-results-first-quarter-120000288.html",
-     "Organic annual subscription value grew 7.0%."
-    ],
-    [
-     "MillerKnoll",
-     "MLKN",
-     null,
-     "SEC filing",
-     "Q2 net sales fell 1.6% to $940.1M; it cut its full-year outlook to $3.76B–$3.86B in sales and $1.65–$1.85 in adjusted EPS.",
+     "Fiscal Q1 revenue was a record $63.61B (vs $13.64B a year earlier); adjusted EPS $39.93. It guided Q2 revenue to $68.0B ± $1.5B and added $36B to its buyback plan.",
      "After close",
-     "https://www.sec.gov/Archives/edgar/data/0000066382/000006638226000180/mlkn8k_11282026ex991.htm",
-     "Orders rose 0.4% to $976.5M."
-    ]
-   ]
-  },
-  {
-   "name": "Company announcements",
-   "count": "2 companies",
-   "cue": "A mid-stage cancer vaccine trial result from two drugmakers.",
-   "stocks": [
-    [
-     "Moderna",
-     "MRNA",
-     null,
-     "Media report",
-     "Said an early look at a mid-stage trial of its personalised mRNA cancer vaccine with Merck's Keytruda in muscle-invasive bladder cancer showed better disease-free survival; the programme will be expanded.",
-     "Pre-market",
-     "https://wtbx.com/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging/",
-     "The companies did not release the detailed data."
+     "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+     "Reuters reported the company cited export controls, weak Chinese demand and data-center regulation as hurting demand for some memory chips."
     ],
     [
-     "Merck",
-     "MRK",
+     "Nike",
+     "NKE",
      null,
      "Media report",
-     "Co-develops the bladder cancer vaccine with Moderna and supplies Keytruda for the combination.",
+     "Fiscal Q2 revenue fell 11% to about $11B and missed estimates; Greater China revenue fell 29% and net income fell 31%. Nike kept its full-year outlook.",
+     "After close",
+     "https://qz.com/nike-revenue-falls-11-misses-estimates-china-sales-121726",
+     "Sales also fell in North America and in Europe, the Middle East and Africa."
+    ],
+    [
+     "Darden Restaurants",
+     "DRI",
+     null,
+     "Company release",
+     "Q2 sales rose 6.0% to $3.29B; same-restaurant sales up 3.0% (Olive Garden 3.7%). EPS $2.21. Full-year EPS outlook now $11.20–$11.35; quarterly dividend $1.62.",
      "Pre-market",
-     "https://wtbx.com/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging/",
+     "https://www.prnewswire.com/news-releases/darden-restaurants-reports-fiscal-2027-second-quarter-results-declares-quarterly-dividend-and-updates-fiscal-2027-outlook-302971276.html",
+     "Full-year sales outlook about $13.75B with same-restaurant sales growth of about 3.5%."
+    ],
+    [
+     "Carnival",
+     "CCL",
+     null,
+     "Company release",
+     "The cruise operator is scheduled to report fourth-quarter results today, with an analyst call at 10:00 AM ET (8:30 PM IST).",
+     "Pre-market",
+     "https://www.seatrade-cruise.com/finance-legal-regulatory/carnival-corp-to-report-q4-financial-results-dec-18",
      ""
     ]
    ]
   },
   {
-   "name": "Regulation and policy",
-   "count": "1 company",
-   "cue": "US chip export policy toward China is in focus, with a Senate hearing today.",
+   "name": "Company announcements",
+   "count": "3 companies",
+   "cue": "A drug approval, a sports-rights deal and a finance-chief change.",
    "stocks": [
     [
-     "Nvidia",
-     "NVDA",
+     "Novo Nordisk",
+     "NVO",
+     null,
+     "Company release",
+     "The FDA approved Glemway (CagriSema), a once-weekly shot combining semaglutide and cagrilintide, for weight loss; US availability is expected in early January 2027.",
+     "After close",
+     "https://www.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+     "In the REDEFINE 1 trial, patients lost 22.7% of body weight on average over 68 weeks."
+    ],
+    [
+     "Netflix",
+     "NFLX",
+     null,
+     "Company release",
+     "FIFA said Netflix won exclusive US English- and Spanish-language rights to all 104 matches of the 2030 and 2034 men's World Cups, on every subscription tier.",
+     "After close",
+     "https://inside.fifa.com/en/news/netflix-2030-and-2034-editions-of-the-fifa-world-cup",
+     "Netflix already holds US and Canada rights to the 2027 and 2031 Women's World Cups. No deal value was given."
+    ],
+    [
+     "Signet Jewelers",
+     "SIG",
      null,
      "Media report",
-     "Reports say President Trump told China's Xi the US was willing to export more chips; Treasury Secretary Bessent said no AI chips more advanced than Nvidia's H200 would be sold to China.",
-     "Overnight",
-     "https://whbl.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/",
-     "Commerce Secretary Lutnick is due to testify to the Senate Banking Committee on chip export enforcement."
+     "Chief operating and financial officer Joan Hilson will leave in March 2027; the company reaffirmed its fourth-quarter and full-year outlook.",
+     "Pre-market",
+     "https://ca.investing.com/news/stock-market-news/signet-jewelers-cfo-to-depart-in-march-2027-guidance-reaffirmed-93CH-5020990",
+     "A search firm has been hired to find a successor."
+    ]
+   ]
+  },
+  {
+   "name": "Regulation and policy",
+   "count": "4 companies",
+   "cue": "S&P Dow Jones Indices' quarterly changes take effect before Monday's open, so index funds adjust at Friday's close.",
+   "stocks": [
+    [
+     "Cheniere Energy",
+     "LNG",
+     null,
+     "Company release",
+     "Joins the S&P 500 before the open on Monday, 21 December, in the quarterly rebalance announced on 4 December.",
+     "Weekend",
+     "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+     ""
+    ],
+    [
+     "Roivant Sciences",
+     "ROIV",
+     null,
+     "Company release",
+     "Moves up to the S&P 500 from the S&P MidCap 400 in the same rebalance.",
+     "Weekend",
+     "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+     ""
+    ],
+    [
+     "Alexandria Real Estate Equities",
+     "ARE",
+     null,
+     "Company release",
+     "Leaves the S&P 500 and moves to the S&P SmallCap 600.",
+     "Weekend",
+     "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+     ""
+    ],
+    [
+     "Mosaic",
+     "MOS",
+     null,
+     "Company release",
+     "Leaves the S&P 500 and moves to the S&P SmallCap 600.",
+     "Weekend",
+     "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+     ""
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is new bookings?",
-  "text": "For a services company like Accenture, new bookings is the total value of contracts signed with clients during the quarter. The work, and the revenue from it, comes later, often over several years. A book-to-bill ratio of 1.1 means the company signed $1.10 of new work for every $1 of revenue it recorded in the quarter."
+  "term": "What is triple witching?",
+  "text": "Four times a year, on the third Friday of March, June, September and December, stock index futures, stock index options and single-stock options all expire on the same day. Traders close or roll over large positions, so trading volume often jumps, especially near the close. This December it falls on the same day index funds adjust for S&P's quarterly changes."
  },
  "timeline": [
   [
    "8:30 AM ET (7:00 PM IST)",
-   "Jobless claims, housing starts, import prices, Philly Fed",
-   "Weekly claims forecast at 194,000; November housing starts forecast at 1.255M; Philly Fed index forecast at 12."
-  ],
-  [
-   "9:00 AM ET (7:30 PM IST)",
-   "Senate hearing on export controls",
-   "Commerce Secretary Howard Lutnick testifies to the Senate Banking Committee."
-  ],
-  [
-   "9:30 AM ET (8:00 PM IST)",
-   "NYSE and Nasdaq open",
-   "Regular session."
+   "US current account, Q3",
+   "Quarterly report on the gap between what the US earns from and pays to the rest of the world, July–September; a minor market mover."
   ],
   [
    "10:00 AM ET (8:30 PM IST)",
-   "Pending home sales",
-   "November reading from the National Association of Realtors."
+   "Carnival conference call",
+   "Carnival discusses its fourth-quarter results, due before the call."
   ],
   [
-   "12:00 PM ET (10:30 PM IST)",
-   "Mortgage rates",
-   "Freddie Mac weekly 30-year mortgage rate; last week 7.23%."
+   "10:00 AM ET (8:30 PM IST)",
+   "Consumer sentiment (final, December)",
+   "University of Michigan's final reading of consumer mood and inflation expectations."
   ],
   [
-   "4:05 PM ET (2:35 AM IST Fri)",
-   "Earnings after the close: Micron, Nike",
-   "Micron's quarterly results and outlook; Nike's fiscal second-quarter results."
+   "4:00 PM ET (2:30 AM IST Sat)",
+   "Triple witching and S&P rebalance at the close",
+   "Quarterly options and futures expire; S&P index changes take effect before Monday's open."
+  ],
+  [
+   "After 4:00 PM ET (2:30 AM IST Sat)",
+   "Earnings after the close: none major",
+   "No large US companies are scheduled to report after Friday's close."
   ]
  ],
  "tips": [
-  "When a company lowers its earnings outlook 'for currency', its business plan has not changed; a stronger dollar simply turns foreign sales into fewer dollars.",
-  "For homebuilders, new orders show future demand, while deliveries show homes handed over this quarter; both falling together points to a slower housing market.",
+  "A company can beat estimates and still see its shares fall if investors expected even more, which is why the outlook for the next quarter often matters more than the last one.",
+  "When a stock joins the S&P 500, funds that track the index must add it, usually at the closing price on the day before the change takes effect.",
   "For Indian readers, a US stock's return in rupees also depends on the rupee-dollar rate: if the rupee weakens, US holdings are worth more in rupees even when the share price is flat."
  ],
  "sources": [
   [
-   "Reuters via WHBL: Wall St futures rise as chips extend rally",
-   "https://whbl.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/"
+   "Reuters via MarketScreener: US stock futures dip as chip rally pauses; Micron, Nike slide",
+   "https://www.marketscreener.com/news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-ce7850ddd08ef62d"
   ],
   [
-   "AP via CP24: Global shares advance and US futures gain",
-   "https://www.cp24.com/news/money/2026/12/17/global-shares-advance-and-us-futures-gain-after-wall-street-rallies-to-its-best-day-in-weeks/"
+   "AP via Click2Houston: Asian benchmarks mostly rise after AI stock rally",
+   "https://www.click2houston.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
   ],
   [
-   "Reuters via WTBX: Moderna and Merck bladder cancer vaccine trial",
-   "https://wtbx.com/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging/"
+   "Newsquawk: Daily US Opening News, 18 December 2026",
+   "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
   ],
   [
-   "Reuters via Investing.com: Bank of England leaves rates on hold",
-   "https://www.investing.com/news/economy-news/bank-of-england-surprises-with-decision-to-leave-rates-on-hold-5092407"
+   "Micron investor relations: fiscal Q1 2027 results",
+   "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
   ],
   [
-   "Accenture Q1 FY27 results (SEC)",
-   "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+   "Quartz: Nike fiscal Q2 2027 results",
+   "https://qz.com/nike-revenue-falls-11-misses-estimates-china-sales-121726"
   ],
   [
-   "Lennar Q4 2026 results (SEC)",
-   "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm"
+   "PR Newswire: Darden fiscal 2027 Q2 results",
+   "https://www.prnewswire.com/news-releases/darden-restaurants-reports-fiscal-2027-second-quarter-results-declares-quarterly-dividend-and-updates-fiscal-2027-outlook-302971276.html"
   ],
   [
-   "General Mills Q2 FY27 results (SEC)",
-   "https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm"
+   "GlobeNewswire: FDA approves Novo's Glemway",
+   "https://www.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
   ],
   [
-   "FactSet Q1 FY27 results (Yahoo Finance)",
-   "https://finance.yahoo.com/markets/stocks/articles/factset-reports-results-first-quarter-120000288.html"
+   "FIFA: Netflix secures US rights to 2030 and 2034 World Cups",
+   "https://inside.fifa.com/en/news/netflix-2030-and-2034-editions-of-the-fifa-world-cup"
   ],
   [
-   "MillerKnoll Q2 FY27 results (SEC)",
-   "https://www.sec.gov/Archives/edgar/data/0000066382/000006638226000180/mlkn8k_11282026ex991.htm"
+   "Investing.com: Signet CFO to depart",
+   "https://ca.investing.com/news/stock-market-news/signet-jewelers-cfo-to-depart-in-march-2027-guidance-reaffirmed-93CH-5020990"
   ],
   [
-   "Invezz: Nasdaq 100 futures jump, 5 things to know",
-   "https://invezz.com/news/2026/12/17/nasdaq-100-futures-jump-460-points-5-things-to-know-before-wall-street-opens/"
+   "S&P Dow Jones Indices: Cheniere and Roivant set to join S&P 500",
+   "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
   ],
   [
-   "US Senate Banking Committee: Oversight of US export controls",
-   "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+   "Seatrade Cruise News: Carnival to report Q4 results 18 Dec",
+   "https://www.seatrade-cruise.com/finance-legal-regulatory/carnival-corp-to-report-q4-financial-results-dec-18"
   ],
   [
-   "Trading Economics: US initial jobless claims",
-   "https://tradingeconomics.com/united-states/jobless-claims"
+   "BEA release schedule",
+   "https://www.bea.gov/news/schedule"
   ]
  ]
 }
