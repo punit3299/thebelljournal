@@ -1,97 +1,105 @@
 {
  "format": "news",
  "market": "in",
- "date": "2026-12-17",
- "session_label": "Thu 17 Dec session",
- "prepared": "9:08 AM IST",
- "headline": "GIFT Nifty slips as oil rises; Jio Credit stake sale cleared",
- "lede": "GIFT Nifty was about 93 points lower at 7:45 AM IST while Brent crude rose for a second day after attacks on tankers in West Asia, even as Wall Street rebounded overnight on chip stocks. Overnight, regulators cleared a Bank of America unit's investment of up to ₹18,268 crore in Jio Credit, Patanjali Foods approved a ₹965 crore buyback, and Hindalco signed a smelter joint-venture MoU with Rio Tinto.",
+ "date": "2026-12-18",
+ "session_label": "Fri 18 Dec session",
+ "prepared": "7:55 AM IST",
+ "headline": "Wall Street surges on AI rally as Brent jumps 4%",
+ "lede": "US stocks posted one of their best days of the year on Thursday, with the Nasdaq up 4.1% as Nvidia and other AI-linked shares rebounded, while Brent crude rose 4% and the US 10-year yield climbed near 5%. Overnight in India, KEC International reported ₹2,135 crore of new orders, National Fertilizers approved a ₹10,382 crore urea plant, and Reuters reported Adani Group talks with IndiGo co-founder Rakesh Gangwal on an airline venture.",
  "glance": [
-  "Sensex fell about 923 points on Wednesday; GIFT Nifty was down 93 points (0.36%) at 7:45 AM IST.",
-  "US stocks rose on Wednesday (S&P 500 +1.2%, Nasdaq +1.5%); Nikkei +2.6% and Kospi +2.0% on Thursday morning; Brent +0.6%.",
-  "CCI and RBI approved NB Holdings' investment of up to ₹18,268.22 cr for a 49.9% stake in Jio Credit, a Jio Financial Services unit.",
-  "Patanjali Foods approved an open-market buyback of up to ₹965 cr; Hindalco signed an MoU with Rio Tinto to explore a joint venture adding 3.75 lakh tonnes a year of aluminium smelting.",
-  "Today: Lalbaba Engineering (₹967 cr issue) and Social Worth Technologies, Fibe's parent (₹1,418 cr issue), list on the exchanges."
+  "Sensex rose 49 points (0.06%) and Nifty slipped 6 points (0.03%) on Thursday; Nifty Midcap 100 +0.39%, Smallcap 100 +0.92%.",
+  "US stocks jumped on Thursday (Dow +2.2%, S&P 500 +3.2%, Nasdaq +4.1%); Brent settled 4% higher and the US 10-year yield rose to 4.99%.",
+  "KEC International won orders worth ₹2,135 cr; Voltamp Transformers received a ₹341.46 cr letter of intent from GETCO.",
+  "National Fertilizers approved a ₹10,382 cr gas-based urea plant at Nangal; a court stayed a ₹703.66 cr GST demand on a Paytm joint venture.",
+  "Today: Friday session; BSE's revised transaction charges and Tata Motors PV price increases take effect from January 2027."
  ],
  "signal": {
-  "label": "GIFT Nifty · 7:45 AM IST",
-  "value": "−93 pts",
-  "change": "vs Nifty's Wednesday close",
-  "dir": "dn",
-  "note": "Reading reported by Business Standard (−0.36%); Business Today reported a fall of about 105 points closer to 8:30 AM. GIFT Nifty trades before India opens and is an indicator of the opening level, not a forecast for the day."
+  "label": "GIFT Nifty · before 7:30 AM IST",
+  "value": "—",
+  "change": "vs Nifty's Thursday close",
+  "dir": "",
+  "note": "No 7:30 AM IST reading could be confirmed from a news outlet before publishing; early-morning reports compiled at 7:20 AM IST cited Hindu BusinessLine and Livemint putting GIFT Nifty roughly 75–100 points higher. GIFT Nifty trades before India opens and is an indicator of the opening level, not a forecast for the day."
+ },
+ "last": {
+  "label": "Last session · 17 Dec",
+  "rows": [
+   ["Nifty 50", "−0.03%", "dn"],
+   ["Sensex", "+0.06%", "up"]
+  ]
  },
  "cues": [
-  ["up", "US stocks (Wed)", "Dow +0.4%, S&P 500 +1.2%, Nasdaq +1.5%, led by chipmakers; airline shares fell as oil rose (AP via Yahoo Finance)", "Nasdaq +1.5%"],
-  ["up", "Asia (Thu morning)", "Nikkei +2.6%, Kospi +1.97%, ASX 200 +0.3%, led by chip and AI shares (Business Standard)", "Nikkei +2.6%"],
-  ["up", "Brent crude", "Up 0.6% and WTI up 0.7% on Thursday, rising for a second day after attacks on tankers in West Asia (Business Standard)", "+0.6%"],
-  ["up", "US 10-year yield", "Treasury yields climbed on Wednesday, with the 10-year near 4.9% (AP via Yahoo Finance)", "≈4.9%"],
-  ["dn", "Indian shares (Wed)", "Sensex fell about 923 points on Wednesday (Business Standard)", "−923 pts"],
-  ["fl", "India–EU trade agreement", "The EU Council cleared the free trade agreement for a signing ceremony in Brussels on 16 Dec (Business Today)", "Signing 16 Dec"]
+  ["up", "US stocks (Thu)", "Dow +2.2%, S&P 500 +3.2%, Nasdaq +4.1%; Nvidia rose 11.9% as AI-linked shares rebounded (AP)", "Nasdaq +4.1%"],
+  ["up", "Brent crude", "Settled 4% higher on Thursday amid supply worries after tanker attacks in West Asia (AP)", "+4%"],
+  ["up", "US 10-year yield", "Rose to 4.99% on Thursday from 4.90% the day before (AP)", "4.99%"],
+  ["fl", "Indian shares (Thu)", "Sensex +49 points, Nifty −6 points after recovering from early losses; IT lagged, pharma gained (Business Today)", "Nifty −0.03%"],
+  ["up", "Broader market (Thu)", "Nifty Midcap 100 rose 0.39% and Smallcap 100 rose 0.92% (Business Today)", "Smallcap +0.92%"],
+  ["dn", "Rupee (Thu)", "Weakened 15 paise, about 0.16%, against the US dollar (ETV Bharat)", "−0.16%"],
+  ["up", "Foreign investors (Wed)", "FIIs bought equities worth ₹1,984 cr on Wednesday, a third straight day of buying (Business Today, ETV Bharat)", "+₹1,984 cr"]
  ],
  "sectors": [
   {
-   "name": "Deals and stake sales",
+   "name": "Order wins",
    "count": "4 companies",
-   "cue": "Regulatory approvals, acquisitions and a reported share sale disclosed since Wednesday's close.",
+   "cue": "New orders and letters of intent disclosed since Thursday's close.",
    "stocks": [
-    ["Jio Financial Services", "JIOFIN", null, "Media report", "CCI and RBI approved an investment of up to ₹18,268.22 cr by NB Holdings, USA, a Bank of America subsidiary, for a 49.9% stake in subsidiary Jio Credit.", "Overnight", "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-105-pts-honasa-grasim-lalbaba-hindalco-jio-fin-fibe-among-top-stocks-in-focus-573864-2026-12-17", "The stake is 49.9% of Jio Credit's post-issue equity."],
-    ["Apar Industries", "APARINDS", null, "Media report", "Subsidiary Petroleum Specialities, Singapore, will acquire 50% plus one share of Belgium's Lessius NV from Koramic Investments for €60 million (about ₹590 cr).", "Overnight", "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-105-pts-honasa-grasim-lalbaba-hindalco-jio-fin-fibe-among-top-stocks-in-focus-573864-2026-12-17", "Completion is expected in the fourth quarter of FY27."],
-    ["Kwality Wall's India", "KWIL", null, "Media report", "Signed definitive agreements to acquire a 63.7% stake in wellness ice-cream brand Go Zero.", "Overnight", "https://www.business-standard.com/markets/news/stocks-to-watch-december-17-kwality-walls-patanjali-dodla-dairy-hg-infra-more-126121700103_1.html", ""],
-    ["Honasa Consumer", "HONASA", null, "Media report", "Reports say Peak XV, Sequoia Capital and Redwood Trust may sell a 9.9% stake through a block deal worth about ₹1,600 cr; not confirmed by the company.", "Pre-market", "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-105-pts-honasa-grasim-lalbaba-hindalco-jio-fin-fibe-among-top-stocks-in-focus-573864-2026-12-17", "The reports cite unnamed sources."]
+    ["KEC International", "KEC", null, "Company release", "Won new orders worth ₹2,135 cr, including a 500 kV transmission line in Thailand, 220 kV lines in the UAE, tower and hardware supply in the Americas, a metals and mining civil order in India, and cables orders.", "Overnight", "https://www.equitybulls.com/news/380867/kec-international-wins-new-orders-rs-2-135", "The company says its order intake so far this financial year has crossed ₹17,000 cr."],
+    ["Voltamp Transformers", "VOLTAMP", null, "Media report", "Received a letter of intent from Gujarat Energy Transmission Corporation (GETCO) to supply power transformers worth about ₹341.46 cr, excluding GST.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", "A letter of intent comes before the final purchase order."],
+    ["Consolidated Construction Consortium", "CCCL", null, "Media report", "Received new orders worth ₹403 cr from domestic clients for building, factory and car-park construction projects, per a filing dated 17 Dec.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""],
+    ["TMC Transformers", "TMCTRANS", null, "Media report", "Received a letter of intent from GETCO worth ₹106.15 cr to supply 44 power transformers of 66 kV class, with a combined capacity of 740 MVA.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""]
    ]
   },
   {
    "name": "Board approvals and buybacks",
-   "count": "4 companies",
-   "cue": "A buyback approval and new investment plans announced since Wednesday's close.",
+   "count": "1 company",
+   "cue": "A large capacity investment approved since Thursday's close.",
    "stocks": [
-    ["Patanjali Foods", "PATANJALI", null, "Media report", "Board approved buying back up to 2.41 crore shares for up to ₹965 cr through the open market.", "Overnight", "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-105-pts-honasa-grasim-lalbaba-hindalco-jio-fin-fibe-among-top-stocks-in-focus-573864-2026-12-17", ""],
-    ["Hindalco Industries", "HINDALCO", null, "Media report", "Signed an MoU with Rio Tinto to explore a joint venture expanding smelting at its Mahan plant in Singrauli, Madhya Pradesh, adding 3.75 lakh tonnes a year of primary aluminium capacity.", "Overnight", "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-105-pts-honasa-grasim-lalbaba-hindalco-jio-fin-fibe-among-top-stocks-in-focus-573864-2026-12-17", "An MoU is a non-binding first step; no investment value was given."],
-    ["Sudeep Pharma", "SUDEEPPHRM", null, "Media report", "Subsidiary Sudeep Advanced Materials signed an MoU with the Gujarat government for a ₹1,200 cr battery-materials plant at Dahej.", "Overnight", "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-105-pts-honasa-grasim-lalbaba-hindalco-jio-fin-fibe-among-top-stocks-in-focus-573864-2026-12-17", ""],
-    ["Tata Motors Passenger Vehicles", "TMPV", null, "Media report", "Reports say the company plans about ₹4,000 cr for a new unit at its Sanand plant in Gujarat, aiming to raise annual capacity by about 53% by FY31.", "Overnight", "https://www.business-standard.com/markets/news/stocks-to-watch-december-17-kwality-walls-patanjali-dodla-dairy-hg-infra-more-126121700103_1.html", ""]
+    ["National Fertilizers", "NFL", null, "Media report", "Board approved a new gas-based brownfield urea plant at its Nangal unit in Punjab with annual capacity of 12.7 lakh tonnes and an estimated investment of ₹10,382 cr.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""]
+   ]
+  },
+  {
+   "name": "Deals and stake sales",
+   "count": "1 company",
+   "cue": "A reported, unconfirmed partnership discussion.",
+   "stocks": [
+    ["Adani Enterprises", "ADANIENT", null, "Media report", "Reuters reports, citing three people, that Adani Group is exploring a partnership with IndiGo co-founder Rakesh Gangwal for a planned airline; talks are exploratory and not confirmed by the company.", "Overnight", "https://www.business-standard.com/amp/industry/aviation/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-over-airline-venture-126121701360_1.html", "Reuters says Adani has sought government approval to invest in airlines because it runs the Mumbai airport."]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "5 companies",
-   "cue": "Regulatory, project and land updates filed since Wednesday's close.",
+   "count": "4 companies",
+   "cue": "Court, pricing, fee and product updates disclosed since Thursday's close.",
    "stocks": [
-    ["HG Infra Engineering", "HGINFRA", null, "Media report", "Subsidiary HG Gobindpur Tangi Highway received an NHAI letter declaring the appointed date for a ₹1,582 cr highway project.", "Overnight", "https://www.business-standard.com/markets/news/stocks-to-watch-december-17-kwality-walls-patanjali-dodla-dairy-hg-infra-more-126121700103_1.html", "The appointed date marks the formal start of the construction period."],
-    ["Grasim Industries", "GRASIM", null, "Media report", "Signed an MoU with Tata Steel Special Economic Zone to sub-lease 50 acres at Gopalpur, Odisha, for 50 years for an integrated chemicals project.", "Overnight", "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-105-pts-honasa-grasim-lalbaba-hindalco-jio-fin-fibe-among-top-stocks-in-focus-573864-2026-12-17", ""],
-    ["Maruti Suzuki India", "MARUTI", null, "Media report", "Signed an MoU with BPCL to set up Maruti vehicle service points at select BPCL fuel outlets across India.", "Overnight", "https://www.business-standard.com/markets/news/stocks-to-watch-december-17-kwality-walls-patanjali-dodla-dairy-hg-infra-more-126121700103_1.html", "No value or timeline was given."],
-    ["Unichem Laboratories", "UNICHEMLAB", null, "Media report", "The USFDA classified its Pilerne, Goa formulation plant as Voluntary Action Indicated (VAI) after an inspection held 21–26 Sep 2026, and issued an Establishment Inspection Report.", "Overnight", "https://www.business-standard.com/markets/news/stocks-to-watch-december-17-kwality-walls-patanjali-dodla-dairy-hg-infra-more-126121700103_1.html", ""],
-    ["Dodla Dairy", "DODLA", null, "Media report", "Bihar's industrial authority BIADA cancelled the allotment of 7.15 acres (311,333 sq ft) to subsidiary HR Food Processing.", "Overnight", "https://www.business-standard.com/markets/news/stocks-to-watch-december-17-kwality-walls-patanjali-dodla-dairy-hg-infra-more-126121700103_1.html", ""]
-   ]
-  },
-  {
-   "name": "Corporate actions",
-   "count": "1 company",
-   "cue": "A completed merger that took effect on Wednesday.",
-   "stocks": [
-    ["NHPC", "NHPC", null, "Media report", "Its amalgamation with Jalpower Corporation is complete; the scheme took effect on 16 Dec.", "After close", "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-105-pts-honasa-grasim-lalbaba-hindalco-jio-fin-fibe-among-top-stocks-in-focus-573864-2026-12-17", ""]
+    ["One 97 Communications (Paytm)", "PAYTM", null, "Media report", "The Allahabad High Court stayed a ₹703.66 cr CGST demand, including penalty and interest, against joint venture First Games Technology for April 2018 to March 2023.", "After close", "https://businessupturn.com/business/one-97-communications-subsidiary-first-games-technology-secures-stay-on-inr-703-66-crore-gst-demand/", "The company says First Games' revenue is not part of its consolidated accounts and it expects no added financial impact."],
+    ["Tata Motors Passenger Vehicles", "TMPV", null, "Media report", "Will raise prices of its petrol, diesel and electric cars and SUVs by up to ₹35,000 from January 2027, citing higher input costs; the increase varies by model.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""],
+    ["BSE", "BSE", null, "Media report", "Revised transaction charges in its equity cash and equity derivatives segments, along with member throttle limits and message fees, effective 1 January 2027.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""],
+    ["E2E Networks", "E2E", null, "Media report", "Started its second NVIDIA B200 GPU cluster, adding over 1,000 Blackwell GPUs to its AI cloud platforms.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""]
    ]
   }
  ],
  "explainer": {
-  "term": "What is an open-market share buyback?",
-  "text": "In an open-market buyback, a company buys its own shares on the stock exchange over a period, rather than inviting shareholders to tender shares at a fixed price. The company sets a maximum amount and a maximum number of shares, and the shares it buys are cancelled, reducing the total share count."
+  "term": "What is a letter of intent (LoI)?",
+  "text": "A letter of intent is a buyer's written notice that it plans to award a contract to a supplier. It usually comes before the formal purchase order and contract, which set out final terms. Companies disclose LoIs because they indicate likely future work."
  },
  "timeline": [
   ["9:00 AM", "Pre-open session", "Opening prices are discovered between 9:00 and 9:08 AM."],
-  ["10:00 AM", "Listing: Lalbaba Engineering", "Mainboard IPO of ₹967 cr, subscribed about 66 times, lists today."],
-  ["10:00 AM", "Listing: Social Worth Technologies (Fibe)", "Mainboard IPO of ₹1,418.39 cr lists today."],
-  ["Today", "Honasa Consumer share sale (reported)", "Reports say a block deal of about 9.9% of the company may take place."],
-  ["3:30 PM", "Market close", "Closing auction runs 3:30–3:40 PM."]
+  ["9:15 AM", "Market opens", "Regular trading runs until 3:30 PM."],
+  ["Today", "IPO bidding continues", "Carlsberg India and other issues that opened on 17 Dec remain open for subscription."],
+  ["3:30 PM", "Market close", "Closing auction runs 3:30–3:40 PM."],
+  ["1 Jan 2027", "Changes take effect", "BSE's revised transaction charges and Tata Motors PV price increases start."]
  ],
  "tips": [
-  "An MoU is usually a non-binding agreement to explore a project; the final investment is decided later.",
-  "A regulator's approval of a stake sale clears one condition, but the money changes hands only when the deal completes.",
-  "A newly listed share has no trading history, so its first-day price can swing widely."
+  "A letter of intent points to a likely contract, but the order is final only when the purchase order is signed.",
+  "A court stay pauses a tax demand while the case is heard; it does not cancel the demand.",
+  "Reports citing unnamed sources can change; wait for a company filing to confirm a deal."
  ],
  "sources": [
-  ["Business Standard – Company news, 17 Dec", "https://www.business-standard.com/markets/news/stocks-to-watch-december-17-kwality-walls-patanjali-dodla-dairy-hg-infra-more-126121700103_1.html"],
-  ["Business Today – Top stocks in focus, 17 Dec", "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-105-pts-honasa-grasim-lalbaba-hindalco-jio-fin-fibe-among-top-stocks-in-focus-573864-2026-12-17"],
-  ["AP via Yahoo Finance – How major US stock indexes fared, 16 Dec", "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"],
-  ["Business Today – EU clears India trade pact for 16 Dec signing", "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"]
+  ["AP via Yahoo Finance – How major US stock indexes fared, 17 Dec", "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"],
+  ["AP via WPTF – The closing bell, 17 Dec", "https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/"],
+  ["Business Today – Closing bell, 17 Dec", "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"],
+  ["ETV Bharat – Rupee vs US dollar, 17 Dec", "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-17-2026-enn26121701203"],
+  ["News24 – Company news, 18 Dec", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286"],
+  ["Equitybulls – KEC International orders, 17 Dec", "https://www.equitybulls.com/news/380867/kec-international-wins-new-orders-rs-2-135"],
+  ["Business Standard (Reuters) – Adani in talks with Rakesh Gangwal, 17 Dec", "https://www.business-standard.com/amp/industry/aviation/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-over-airline-venture-126121701360_1.html"],
+  ["Business Upturn – First Games GST demand stay, 17 Dec", "https://businessupturn.com/business/one-97-communications-subsidiary-first-games-technology-secures-stay-on-inr-703-66-crore-gst-demand/"]
  ]
 }
