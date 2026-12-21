@@ -1,105 +1,361 @@
 {
  "format": "news",
  "market": "in",
- "date": "2026-12-18",
- "session_label": "Fri 18 Dec session",
- "prepared": "7:55 AM IST",
- "headline": "Wall Street surges on AI rally as Brent jumps 4%",
- "lede": "US stocks posted one of their best days of the year on Thursday, with the Nasdaq up 4.1% as Nvidia and other AI-linked shares rebounded, while Brent crude rose 4% and the US 10-year yield climbed near 5%. Overnight in India, KEC International reported ₹2,135 crore of new orders, National Fertilizers approved a ₹10,382 crore urea plant, and Reuters reported Adani Group talks with IndiGo co-founder Rakesh Gangwal on an airline venture.",
+ "date": "2026-12-21",
+ "session_label": "Mon 21 Dec session",
+ "prepared": "7:51 AM IST",
+ "headline": "Wall Street extends rally as Parliament's winter session opens with banking bill",
+ "lede": "US stocks rose for a third straight session on Friday, with the Nasdaq up 1.9%, and Asian markets opened higher on Monday while Brent crude added 0.6%. Over the weekend in India, the RBI cleared Kotak Mahindra Bank to acquire up to 9.99% of IndusInd Bank, Aurobindo Pharma agreed to buy 70% of a US supplements firm for $115.5 million, and BPCL disclosed proposed tax penalties of ₹3,306 crore.",
  "glance": [
-  "Sensex rose 49 points (0.06%) and Nifty slipped 6 points (0.03%) on Thursday; Nifty Midcap 100 +0.39%, Smallcap 100 +0.92%.",
-  "US stocks jumped on Thursday (Dow +2.2%, S&P 500 +3.2%, Nasdaq +4.1%); Brent settled 4% higher and the US 10-year yield rose to 4.99%.",
-  "KEC International won orders worth ₹2,135 cr; Voltamp Transformers received a ₹341.46 cr letter of intent from GETCO.",
-  "National Fertilizers approved a ₹10,382 cr gas-based urea plant at Nangal; a court stayed a ₹703.66 cr GST demand on a Paytm joint venture.",
-  "Today: Friday session; BSE's revised transaction charges and Tata Motors PV price increases take effect from January 2027."
+  "Nifty rose 68 points (0.27%) and Sensex 68 points (0.08%) on Friday; the Nifty PSU Bank index gained 3.13% and Nifty Realty fell 1.83%.",
+  "US stocks gained on Friday (Dow +1.2%, S&P 500 +1.5%, Nasdaq +1.9%); Brent crude rose 0.6% early Monday after a 7.2% weekly gain.",
+  "The RBI allowed Kotak Mahindra Bank to acquire up to 9.99% each of IndusInd Bank and Ujjivan Small Finance Bank.",
+  "Aurobindo Pharma, Belrise Industries and Lupin announced overseas deals; Patanjali Foods paused its ₹965 cr buyback.",
+  "Today: Parliament's winter session begins and runs to 30 December, with a public sector bank governance bill on the agenda."
  ],
  "signal": {
-  "label": "GIFT Nifty · before 7:30 AM IST",
+  "label": "GIFT Nifty · before 7:55 AM IST",
   "value": "—",
-  "change": "vs Nifty's Thursday close",
+  "change": "vs Nifty's Friday close",
   "dir": "",
-  "note": "No 7:30 AM IST reading could be confirmed from a news outlet before publishing; early-morning reports compiled at 7:20 AM IST cited Hindu BusinessLine and Livemint putting GIFT Nifty roughly 75–100 points higher. GIFT Nifty trades before India opens and is an indicator of the opening level, not a forecast for the day."
+  "note": "No reading from 7:30 AM IST or later could be confirmed from a news outlet or NSE IX before publishing. GIFT Nifty trades before India opens and is an indicator of the opening level, not a forecast for the day."
  },
  "last": {
-  "label": "Last session · 17 Dec",
+  "label": "Last session · 18 Dec",
   "rows": [
-   ["Nifty 50", "−0.03%", "dn"],
-   ["Sensex", "+0.06%", "up"]
+   [
+    "Nifty 50",
+    "+0.27%",
+    "up"
+   ],
+   [
+    "Sensex",
+    "+0.08%",
+    "up"
+   ]
   ]
  },
  "cues": [
-  ["up", "US stocks (Thu)", "Dow +2.2%, S&P 500 +3.2%, Nasdaq +4.1%; Nvidia rose 11.9% as AI-linked shares rebounded (AP)", "Nasdaq +4.1%"],
-  ["up", "Brent crude", "Settled 4% higher on Thursday amid supply worries after tanker attacks in West Asia (AP)", "+4%"],
-  ["up", "US 10-year yield", "Rose to 4.99% on Thursday from 4.90% the day before (AP)", "4.99%"],
-  ["fl", "Indian shares (Thu)", "Sensex +49 points, Nifty −6 points after recovering from early losses; IT lagged, pharma gained (Business Today)", "Nifty −0.03%"],
-  ["up", "Broader market (Thu)", "Nifty Midcap 100 rose 0.39% and Smallcap 100 rose 0.92% (Business Today)", "Smallcap +0.92%"],
-  ["dn", "Rupee (Thu)", "Weakened 15 paise, about 0.16%, against the US dollar (ETV Bharat)", "−0.16%"],
-  ["up", "Foreign investors (Wed)", "FIIs bought equities worth ₹1,984 cr on Wednesday, a third straight day of buying (Business Today, ETV Bharat)", "+₹1,984 cr"]
+  [
+   "up",
+   "US stocks (Fri)",
+   "Dow +1.2%, S&P 500 +1.5%, Nasdaq +1.9%; the Nasdaq gained 5.5% over the week (AP)",
+   "Nasdaq +1.9%"
+  ],
+  [
+   "up",
+   "Asian markets (Mon)",
+   "Opened higher: Japan's Topix +1.4% and South Korea's KOSPI +0.8% in early trade (Market Index)",
+   "Topix +1.4%"
+  ],
+  [
+   "up",
+   "Brent crude",
+   "Up 0.6% early Monday after settling 1.2% higher on Friday, amid attacks on tankers in West Asia (The Nation, Market Index)",
+   "+0.6%"
+  ],
+  [
+   "fl",
+   "US 10-year yield",
+   "Ended Friday at 4.99%, up 13 to 15 basis points over three sessions (Market Index)",
+   "4.99%"
+  ],
+  [
+   "up",
+   "Indian shares (Fri)",
+   "Nifty +68 points and Sensex +68 points; over the week Nifty fell 0.74% and Sensex 1.12% (Deccan Herald)",
+   "Nifty +0.27%"
+  ],
+  [
+   "up",
+   "Broader market (Fri)",
+   "Nifty Midcap 100 rose 0.57% and Smallcap 100 rose 0.83% (DSIJ)",
+   "Smallcap +0.83%"
+  ],
+  [
+   "dn",
+   "Rupee (Fri)",
+   "Weakened 11 paise, about 0.12%, against the US dollar, a third straight fall (PTI via ThePrint)",
+   "−0.12%"
+  ],
+  [
+   "up",
+   "Foreign investors (Fri)",
+   "FIIs bought equities worth ₹4,126 cr on Friday, after ₹1,473 cr on Thursday (PTI)",
+   "+₹4,126 cr"
+  ]
  ],
  "sectors": [
   {
-   "name": "Order wins",
-   "count": "4 companies",
-   "cue": "New orders and letters of intent disclosed since Thursday's close.",
-   "stocks": [
-    ["KEC International", "KEC", null, "Company release", "Won new orders worth ₹2,135 cr, including a 500 kV transmission line in Thailand, 220 kV lines in the UAE, tower and hardware supply in the Americas, a metals and mining civil order in India, and cables orders.", "Overnight", "https://www.equitybulls.com/news/380867/kec-international-wins-new-orders-rs-2-135", "The company says its order intake so far this financial year has crossed ₹17,000 cr."],
-    ["Voltamp Transformers", "VOLTAMP", null, "Media report", "Received a letter of intent from Gujarat Energy Transmission Corporation (GETCO) to supply power transformers worth about ₹341.46 cr, excluding GST.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", "A letter of intent comes before the final purchase order."],
-    ["Consolidated Construction Consortium", "CCCL", null, "Media report", "Received new orders worth ₹403 cr from domestic clients for building, factory and car-park construction projects, per a filing dated 17 Dec.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""],
-    ["TMC Transformers India", "TMCINDIA", null, "Media report", "Received a letter of intent from GETCO worth ₹106.15 cr to supply 44 power transformers of 66 kV class, with a combined capacity of 740 MVA.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""]
-   ]
-  },
-  {
-   "name": "Board approvals and buybacks",
-   "count": "1 company",
-   "cue": "A large capacity investment approved since Thursday's close.",
-   "stocks": [
-    ["National Fertilizers", "NFL", null, "Media report", "Board approved a new gas-based brownfield urea plant at its Nangal unit in Punjab with annual capacity of 12.7 lakh tonnes and an estimated investment of ₹10,382 cr.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""]
-   ]
-  },
-  {
    "name": "Deals and stake sales",
-   "count": "1 company",
-   "cue": "A reported, unconfirmed partnership discussion.",
+   "count": "5 companies",
+   "cue": "Acquisitions, approvals and a divestment announced since Friday's close.",
    "stocks": [
-    ["Adani Enterprises", "ADANIENT", null, "Media report", "Reuters reports, citing three people, that Adani Group is exploring a partnership with IndiGo co-founder Rakesh Gangwal for a planned airline; talks are exploratory and not confirmed by the company.", "Overnight", "https://www.business-standard.com/amp/industry/aviation/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-over-airline-venture-126121701360_1.html", "Reuters says Adani has sought government approval to invest in airlines because it runs the Mumbai airport."]
+    [
+     "Kotak Mahindra Bank",
+     "KOTAKBANK",
+     null,
+     "Media report",
+     "The RBI approved its request to acquire up to 9.99% of IndusInd Bank's share capital or voting rights, in a letter dated 18 December.",
+     "After close",
+     "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
+     "The approval is valid for one year and lapses if the acquisition is not completed in that time."
+    ],
+    [
+     "Ujjivan Small Finance Bank",
+     "UJJIVANSFB",
+     null,
+     "Media report",
+     "The RBI separately approved Kotak Mahindra Bank and its subsidiaries acquiring up to 9.99% of Ujjivan Small Finance Bank.",
+     "After close",
+     "https://www.equitybulls.com/news/380930/kotak-mahindra-bank-ltd-receives-rbi-nod-acquiring",
+     "The RBI letter is dated 18 December 2026."
+    ],
+    [
+     "Aurobindo Pharma",
+     "AUROPHARMA",
+     null,
+     "Media report",
+     "A US subsidiary agreed to buy 70% of Lightning Intermediate I, a Florida-based vitamins and supplements company, for $115.5 million in cash, including a $7 million milestone payment.",
+     "Weekend",
+     "https://business-standard.com/amp/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html",
+     "The acquired company reported revenue of $83.4 million in FY25."
+    ],
+    [
+     "Belrise Industries",
+     "BELRISE",
+     null,
+     "Media report",
+     "Will acquire 100% of Spain's Audeline Investments, holding company of aerospace manufacturer AE Group, for €90.82 million in cash through its UK subsidiary.",
+     "After close",
+     "https://www.autocarpro.in/news/belrise-industries-to-acquire-spains-audeline-investments-for-9082-million-136672",
+     "Completion is expected in about six months, subject to regulatory approvals."
+    ],
+    [
+     "Lupin",
+     "LUPIN",
+     null,
+     "Media report",
+     "Agreed to sell its Brazilian subsidiary MedQuímica to Biolab Farma Genéricos for $40 million on a cash-free, debt-free basis.",
+     "Weekend",
+     "https://medicaldialogues.in/news/industry/pharma/lupin-to-sell-brazilian-subsidiary-medquimica-to-biolab-for-usd-40-million-185655",
+     "Completion is expected by 30 June 2027, subject to approval from Brazil's competition regulator."
+    ]
+   ]
+  },
+  {
+   "name": "Order wins",
+   "count": "2 companies",
+   "cue": "New orders disclosed since Friday's close.",
+   "stocks": [
+    [
+     "Diamond Power Infrastructure",
+     "DIACABS",
+     null,
+     "Media report",
+     "Won an order worth about ₹570.55 cr including GST from Cemindia Projects to supply about 2,200 km of power cables for three data centre projects in Navi Mumbai.",
+     "After close",
+     "https://www.freepressjournal.in/business/diamond-power-infrastructure-bags-57055-crore-order-navi-mumbai-data-centre-projects-to-get-2200-km-of-power-cables",
+     "Supplies start in January 2027 and are due to finish by August 2027."
+    ],
+    [
+     "LCC Projects",
+     "LCCPROJECT",
+     null,
+     "Media report",
+     "Received two service orders worth ₹565.07 cr including taxes: ₹303.32 cr from Adani Cement Industries and ₹261.75 cr from Ambuja Cements, for civil works in Maharashtra.",
+     "Weekend",
+     "https://www.equitybulls.com/news/380958/lcc-projects-wins-service-orders-worth-565-07",
+     "Both orders are to be completed within 14 months."
+    ]
+   ]
+  },
+  {
+   "name": "Government and policy",
+   "count": "3 companies",
+   "cue": "Tax and drug-regulator actions naming companies.",
+   "stocks": [
+    [
+     "Bharat Petroleum Corporation",
+     "BPCL",
+     null,
+     "Media report",
+     "Received five show-cause notices from the Tamil Nadu tax department proposing penalties of ₹3,306.03 cr over VAT on fuel sales to other oil companies from FY21 to FY25.",
+     "After close",
+     "https://www.freepressjournal.in/business/bpcl-faces-3306-crore-proposed-tax-penalty-oil-major-to-challenge-tamil-nadu-vat-notices",
+     "The company says it will contest the proposal; written objections are due by 29 December."
+    ],
+    [
+     "Dr. Reddy's Laboratories",
+     "DRREDDY",
+     null,
+     "Media report",
+     "The US FDA issued a complete response letter, meaning it was not approved in its current form, for the company's proposed abatacept biosimilar given by infusion.",
+     "Weekend",
+     "https://www.equitybulls.com/news/380937/usfda-issues-crl-biologics-license-application-dr-reddy",
+     "The company says the letter does not affect its other commercial or pipeline products."
+    ],
+    [
+     "Cohance Lifesciences",
+     "COHANCE",
+     null,
+     "Media report",
+     "The US FDA classified its Jaggaiahpet drug-ingredient plant in Andhra Pradesh as Official Action Indicated (OAI).",
+     "After close",
+     "https://www.equitybulls.com/news/380901/usfda-classifies-cohance-lifesciences-ltd-s-jaggaiahpet-api",
+     "The company says US sales from the plant were under 2% of FY26 consolidated revenue."
+    ]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "4 companies",
-   "cue": "Court, pricing, fee and product updates disclosed since Thursday's close.",
+   "count": "2 companies",
+   "cue": "A paused buyback and a cyber incident disclosed since Friday's close.",
    "stocks": [
-    ["One 97 Communications (Paytm)", "PAYTM", null, "Media report", "The Allahabad High Court stayed a ₹703.66 cr CGST demand, including penalty and interest, against joint venture First Games Technology for April 2018 to March 2023.", "After close", "https://businessupturn.com/business/one-97-communications-subsidiary-first-games-technology-secures-stay-on-inr-703-66-crore-gst-demand/", "The company says First Games' revenue is not part of its consolidated accounts and it expects no added financial impact."],
-    ["Tata Motors Passenger Vehicles", "TMPV", null, "Media report", "Will raise prices of its petrol, diesel and electric cars and SUVs by up to ₹35,000 from January 2027, citing higher input costs; the increase varies by model.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""],
-    ["BSE", "BSE", null, "Media report", "Revised transaction charges in its equity cash and equity derivatives segments, along with member throttle limits and message fees, effective 1 January 2027.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""],
-    ["E2E Networks", "E2E", null, "Media report", "Started its second NVIDIA B200 GPU cluster, adding over 1,000 Blackwell GPUs to its AI cloud platforms.", "Overnight", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286", ""]
+    [
+     "Patanjali Foods",
+     "PATANJALI",
+     null,
+     "Media report",
+     "Paused its ₹965 cr open-market share buyback, approved on 16 December, citing volatility in its shares, and will review the terms.",
+     "Weekend",
+     "https://www.theweek.in/news/biz-tech/2026/12/19/patanjali-foods-hits-pause-on-indian-rupee965-crore-buyback-as-shares-tumble-to-52-week-low.html",
+     ""
+    ],
+    [
+     "Bank of Maharashtra",
+     "MAHABANK",
+     null,
+     "Media report",
+     "Disclosed a cyber incident; Pune police say about ₹92 cr was moved out of customer accounts, mostly from a state road scheme account, between 14 and 17 December.",
+     "Weekend",
+     "https://www.thequint.com/news/breaking-news/bank-maharashtra-cyber-fraud-bcci-state-accounts",
+     "The bank says preliminary findings do not point to a material impact on its operations."
+    ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a letter of intent (LoI)?",
-  "text": "A letter of intent is a buyer's written notice that it plans to award a contract to a supplier. It usually comes before the formal purchase order and contract, which set out final terms. Companies disclose LoIs because they indicate likely future work."
+  "term": "What is a complete response letter?",
+  "text": "A complete response letter is how the US drug regulator tells a company that it cannot approve an application in its present form. The letter lists the concerns that need to be fixed. The company can then respond with more data or changes and ask for a new review."
  },
  "timeline": [
-  ["9:00 AM", "Pre-open session", "Opening prices are discovered between 9:00 and 9:08 AM."],
-  ["9:15 AM", "Market opens", "Regular trading runs until 3:30 PM."],
-  ["Today", "IPO bidding continues", "Carlsberg India and other issues that opened on 17 Dec remain open for subscription."],
-  ["3:30 PM", "Market close", "Closing auction runs 3:30–3:40 PM."],
-  ["1 Jan 2027", "Changes take effect", "BSE's revised transaction charges and Tata Motors PV price increases start."]
+  [
+   "9:00 AM",
+   "Pre-open session",
+   "Opening prices are discovered between 9:00 and 9:08 AM."
+  ],
+  [
+   "9:15 AM",
+   "Market opens",
+   "Regular trading runs until 3:30 PM."
+  ],
+  [
+   "Today",
+   "Parliament winter session begins",
+   "Seven sittings are scheduled to 30 December; the agenda includes three GST amendment bills and the Banking Corporate Governance Reforms Bill."
+  ],
+  [
+   "Today",
+   "SME IPOs open",
+   "Neptune Holidays (₹33.18 cr) and Ecofuel Systems India (₹64.83 cr) are open until 23 December."
+  ],
+  [
+   "Tue 22 Dec",
+   "Mainboard IPOs open",
+   "Sagar Defence Engineering (₹3,409.29 cr), Supreet Chemicals (₹400 cr) and Krishna Buildspace (₹134.64 cr) open until 24 December."
+  ],
+  [
+   "Fri 25 Dec",
+   "Market holiday",
+   "NSE and BSE are closed for Christmas."
+  ]
  ],
  "tips": [
-  "A letter of intent points to a likely contract, but the order is final only when the purchase order is signed.",
-  "A court stay pauses a tax demand while the case is heard; it does not cancel the demand.",
-  "Reports citing unnamed sources can change; wait for a company filing to confirm a deal."
+  "A regulator's approval to buy a stake is a permission, not a purchase; the shares may be bought later or not at all.",
+  "A show-cause notice proposes a penalty and asks for a reply; the amount is not final until an order is passed.",
+  "For overseas deals, compare the price with the acquired company’s yearly revenue and check when the deal is due to close."
  ],
  "sources": [
-  ["AP via Yahoo Finance – How major US stock indexes fared, 17 Dec", "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"],
-  ["AP via WPTF – The closing bell, 17 Dec", "https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/"],
-  ["Business Today – Closing bell, 17 Dec", "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"],
-  ["ETV Bharat – Rupee vs US dollar, 17 Dec", "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-17-2026-enn26121701203"],
-  ["News24 – Company news, 18 Dec", "https://hindi.news24online.com/business/stocks-to-watch-today-18-december-2026-tata-motors-pv-adani-bse-nfl-voltamp/1874286"],
-  ["Equitybulls – KEC International orders, 17 Dec", "https://www.equitybulls.com/news/380867/kec-international-wins-new-orders-rs-2-135"],
-  ["Business Standard (Reuters) – Adani in talks with Rakesh Gangwal, 17 Dec", "https://www.business-standard.com/amp/industry/aviation/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-over-airline-venture-126121701360_1.html"],
-  ["Business Upturn – First Games GST demand stay, 17 Dec", "https://businessupturn.com/business/one-97-communications-subsidiary-first-games-technology-secures-stay-on-inr-703-66-crore-gst-demand/"]
+  [
+   "AP via Yahoo Finance – How major US stock indexes fared, 18 Dec",
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+  ],
+  [
+   "Market Index – Asia, Brent and US yields, 21 Dec",
+   "https://marketindex.com.au/news/asx-200-live-today-monday-21st-december"
+  ],
+  [
+   "The Nation – Brent crude, 21 Dec",
+   "https://www.nationthailand.com/news/world/40074861"
+  ],
+  [
+   "Deccan Herald – Indian markets close, 18 Dec",
+   "https://www.deccanherald.com/business/markets/stock-markets-edge-higher-on-buying-in-psu-banks-healthcare-stocks-fii-inflows-4259389"
+  ],
+  [
+   "DSIJ – Closing bell, 18 Dec",
+   "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-gains-68-points-sensex-rises-68-points-psu-bank-stocks-rally-313-61084"
+  ],
+  [
+   "PTI via ThePrint – Rupee and FII flows, 18 Dec",
+   "https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/"
+  ],
+  [
+   "Business Today – Winter session agenda, 21 Dec",
+   "https://www.businesstoday.in/india/story/parliament-winter-session-2026-begins-today-heres-a-look-at-proposed-bills-on-agenda-574594-2026-12-21"
+  ],
+  [
+   "Outlook Money – IPOs this week",
+   "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-sagar-defence-supreet-chemicals-and-krishna-buildspace-among-six-ipos-issue"
+  ],
+  [
+   "Business Standard – Kotak Mahindra Bank and IndusInd Bank, 18 Dec",
+   "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
+  ],
+  [
+   "Equitybulls – Kotak Mahindra Bank and Ujjivan SFB, 18 Dec",
+   "https://www.equitybulls.com/news/380930/kotak-mahindra-bank-ltd-receives-rbi-nod-acquiring"
+  ],
+  [
+   "Business Standard – Aurobindo Pharma, 19 Dec",
+   "https://business-standard.com/amp/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html"
+  ],
+  [
+   "Autocar Professional – Belrise Industries, 18 Dec",
+   "https://www.autocarpro.in/news/belrise-industries-to-acquire-spains-audeline-investments-for-9082-million-136672"
+  ],
+  [
+   "Medical Dialogues – Lupin, 19 Dec",
+   "https://medicaldialogues.in/news/industry/pharma/lupin-to-sell-brazilian-subsidiary-medquimica-to-biolab-for-usd-40-million-185655"
+  ],
+  [
+   "Free Press Journal – Diamond Power Infrastructure, 18 Dec",
+   "https://www.freepressjournal.in/business/diamond-power-infrastructure-bags-57055-crore-order-navi-mumbai-data-centre-projects-to-get-2200-km-of-power-cables"
+  ],
+  [
+   "Equitybulls – LCC Projects, 19 Dec",
+   "https://www.equitybulls.com/news/380958/lcc-projects-wins-service-orders-worth-565-07"
+  ],
+  [
+   "Free Press Journal – BPCL, 18 Dec",
+   "https://www.freepressjournal.in/business/bpcl-faces-3306-crore-proposed-tax-penalty-oil-major-to-challenge-tamil-nadu-vat-notices"
+  ],
+  [
+   "Equitybulls – Dr. Reddy's, 19 Dec",
+   "https://www.equitybulls.com/news/380937/usfda-issues-crl-biologics-license-application-dr-reddy"
+  ],
+  [
+   "Equitybulls – Cohance Lifesciences, 18 Dec",
+   "https://www.equitybulls.com/news/380901/usfda-classifies-cohance-lifesciences-ltd-s-jaggaiahpet-api"
+  ],
+  [
+   "The Week – Patanjali Foods, 19 Dec",
+   "https://www.theweek.in/news/biz-tech/2026/12/19/patanjali-foods-hits-pause-on-indian-rupee965-crore-buyback-as-shares-tumble-to-52-week-low.html"
+  ],
+  [
+   "The Quint – Bank of Maharashtra, 20 Dec",
+   "https://www.thequint.com/news/breaking-news/bank-maharashtra-cyber-fraud-bcci-state-accounts"
+  ]
  ]
 }
