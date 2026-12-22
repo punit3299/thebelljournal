@@ -3,7 +3,7 @@
  "market": "us",
  "date": "2026-12-22",
  "session_label": "Tue 22 Dec session",
- "prepared": "Early edition · 3:24 AM ET (1:54 PM IST)",
+ "prepared": "Early edition · updated 7:16 AM ET (5:46 PM IST)",
  "headline": "US futures mixed as chip export bill weighs on Asia",
  "lede": "US stock futures were mixed early Tuesday after Monday's gains, with Nasdaq 100 futures lower and Dow futures slightly higher. Asian chip shares fell after the US House passed legislation tightening chip export controls.",
  "glance": [
@@ -93,8 +93,8 @@
  "sectors": [
   {
    "name": "Company announcements",
-   "count": "3 companies",
-   "cue": "A dividend suspension, a NASA contract and a CEO exit, all announced after the close.",
+   "count": "4 companies",
+   "cue": "A dividend suspension, a NASA contract and a CEO exit announced after the close, and an activist stake disclosed pre-market.",
    "stocks": [
     [
      "FMC",
@@ -125,6 +125,16 @@
      "After close",
      "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64365819/paychex-kb-home-and-3-stocks-to-watch-heading-into-tuesday",
      ""
+    ],
+    [
+     "Amrize",
+     "AMRZ",
+     null,
+     "Media report",
+     "Activist investor Elliott Investment Management has disclosed a significant stake in the building-materials company, reports say.",
+     "Pre-market",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket",
+     "The Benzinga roundup, published 4:23 AM ET (2:53 PM IST), did not state the size of the stake."
     ]
    ]
   },
@@ -214,6 +224,10 @@
   [
    "Regards of Wall Street: Week ahead, 21 December",
    "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026"
+  ],
+  [
+   "Benzinga: Amrize and 19 other stocks moving pre-market",
+   "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket"
   ]
  ]
 }
