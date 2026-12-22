@@ -1,287 +1,219 @@
 {
  "format": "news",
  "market": "us",
- "date": "2026-12-21",
- "session_label": "Mon 21 Dec session",
- "prepared": "8:37 AM ET (7:07 PM IST)",
- "headline": "Futures rise as a short Christmas week begins",
- "lede": "US stock futures were higher on Monday after Friday's rally capped the best three-day stretch for Wall Street since April 2025. The week is shortened by an early close on Thursday and the Christmas holiday on Friday.",
+ "date": "2026-12-22",
+ "session_label": "Tue 22 Dec session",
+ "prepared": "Early edition · 3:24 AM ET (1:54 PM IST)",
+ "headline": "US futures mixed as chip export bill weighs on Asia",
+ "lede": "US stock futures were mixed early Tuesday after Monday's gains, with Nasdaq 100 futures lower and Dow futures slightly higher. Asian chip shares fell after the US House passed legislation tightening chip export controls.",
  "glance": [
-  "S&P 500 futures rose about 0.5% and Nasdaq 100 futures about 0.7% before the open; Dow futures were up 0.2%.",
-  "DuPont agreed to buy Nelipak for $1.625B and Capital One agreed to buy Cars.com; the FDA approved Mineralys' blood pressure drug.",
-  "Vistra, Amazon and X-energy announced a nuclear power agreement, including plans for up to 12 small reactors in Pennsylvania.",
-  "Markets close early at 1:00 PM ET (11:30 PM IST) on Thursday and stay shut Friday; GDP and PCE inflation data come Wednesday."
+  "S&P 500 futures were down about 0.2% and Nasdaq 100 futures about 0.9% around 3 AM ET; Dow futures were up about 0.1%.",
+  "FMC suspended its dividend and withdrew its 2026 free cash flow outlook; Voyager was awarded a NASA lunar mission worth about $160M.",
+  "The FDA approved Takeda's intravenous Entyvio for children with ulcerative colitis or Crohn's disease; PowerFleet's CEO will step down on Jan. 31.",
+  "Paychex reports before the open and KB Home after the close; US markets close early at 1:00 PM ET (11:30 PM IST) on Thursday.",
+  "This is the early edition: the full edition follows before the US open, at about 7:05 PM IST (8:35 AM ET)."
  ],
  "signal": {
-  "label": "S&P 500 futures · pre-market ET",
-  "value": "+0.5%",
-  "change": "vs Friday's close",
-  "dir": "up",
-  "note": "Futures rose with technology shares leading. Futures are an indicator of early mood, not a forecast."
+  "label": "S&P 500 futures · about 3 AM ET",
+  "value": "−0.2%",
+  "change": "vs Monday's close",
+  "dir": "dn",
+  "note": "Futures are an indicator of early mood, not a forecast. Readings differed between sources overnight."
  },
  "last": {
-  "label": "Last session · Fri 18 Dec",
+  "label": "Last session · Mon 21 Dec",
   "rows": [
    [
     "S&P 500",
-    "+1.46%",
+    "+0.66%",
     "up"
    ],
    [
     "Nasdaq Composite",
-    "+1.92%",
+    "+0.52%",
     "up"
    ],
    [
     "Dow Jones",
-    "+1.23%",
+    "+0.45%",
     "up"
    ]
   ]
  },
  "cues": [
   [
-   "up",
+   "dn",
    "Nasdaq 100 futures",
-   "Tech-heavy futures rose more than S&P 500 and Dow futures",
-   "+0.7%"
+   "Tech-heavy futures were lower around 3 AM ET, while Dow futures were slightly higher",
+   "−0.9%"
   ],
   [
-   "up",
+   "dn",
    "Asia",
-   "South Korea's Kospi rose 2.9%, Taiwan 2.8% and Japan's Nikkei 1.7%",
-   "+2.9% Kospi"
+   "South Korea's Kospi fell 2% and Japan's Nikkei 0.4%; SK Hynix lost more than 3%",
+   "−2% Kospi"
+  ],
+  [
+   "dn",
+   "US chip export bill",
+   "The US House passed broad export-control legislation limiting China's access to sensitive US technology",
+   "House passed"
   ],
   [
    "up",
    "Europe",
-   "Germany's DAX was up 1%, France's CAC 40 0.7% and Britain's FTSE 100 0.2%",
-   "+1% DAX"
+   "Euro Stoxx 50 futures were up 0.3% and DAX futures 0.4% in early trade",
+   "+0.4% DAX"
   ],
   [
-   "fl",
+   "up",
    "US 10-year yield",
-   "The 10-year Treasury yield stayed near 5%",
-   "4.98%"
+   "The yield rose to about 5.02%",
+   "5.02%"
   ],
   [
    "fl",
    "Crude oil",
-   "Brent was little changed after a strong week",
-   "+0.1% Brent"
+   "Oil was choppy as traders weighed a possible supply surplus next year against volatile flows through the Strait of Hormuz",
+   "Choppy"
   ],
   [
    "dn",
    "Gold",
-   "Gold slipped early Monday",
-   "−0.8%"
+   "Gold was near a three-week low as rate-hike bets lifted yields",
+   "3-wk low"
   ],
   [
-   "dn",
+   "fl",
    "Bitcoin",
-   "Bitcoin fell over the past 24 hours",
-   "−2.5%"
+   "Bitcoin was little changed",
+   "Flat"
   ]
  ],
  "sectors": [
   {
-   "name": "Deals and mergers",
-   "count": "3 companies",
-   "cue": "Two agreed acquisitions and a larger stake disclosed by a big investor.",
-   "stocks": [
-    [
-     "DuPont",
-     "DD",
-     null,
-     "Media report",
-     "Agreed to buy packaging maker Nelipak from Kohlberg for $1.625B in cash.",
-     "Pre-market",
-     "https://wsau.com/2026/12/21/dupont-to-buy-nelipak-for-1-63-billion/",
-     "Nelipak expects about $550M of 2026 revenue; the deal is due to close in the second half of 2027."
-    ],
-    [
-     "Capital One",
-     "COF",
-     null,
-     "SEC filing",
-     "Agreed to buy Cars.com (CARS) in an all-cash deal with a total equity value of about $993M.",
-     "Pre-market",
-     "https://www.sec.gov/Archives/edgar/data/0001683606/000119312526504359/d157020dex991.htm",
-     "The deal is structured as a tender offer and is expected to close in the first quarter of 2027."
-    ],
-    [
-     "Delta Air Lines",
-     "DAL",
-     null,
-     "Media report",
-     "A filing shows Berkshire Hathaway bought about 3.8M more Delta shares, for about $308M in total, from Dec 16 to 18.",
-     "Weekend",
-     "https://stockanalysis.com/news/berkshire-delta-stake-above-10-percent/",
-     "The purchases take Berkshire's stake to about 10.6%."
-    ]
-   ]
-  },
-  {
    "name": "Company announcements",
    "count": "3 companies",
-   "cue": "A drug approval, a power agreement and a rocket launch delay.",
+   "cue": "A dividend suspension, a NASA contract and a CEO exit, all announced after the close.",
    "stocks": [
     [
-     "Mineralys Therapeutics",
-     "MLYS",
+     "FMC",
+     "FMC",
      null,
      "Company release",
-     "The FDA approved Lohypto (lorundrostat) for adults whose high blood pressure is not adequately controlled on other medicines.",
-     "Pre-market",
-     "https://www.globenewswire.com/news-release/2026/12/21/3425021/0/en/fda-approves-mineralys-therapeutics-lohypto-lorundrostat-for-adults-with-hypertension-not-adequately-controlled-on-other-antihypertensive-medications.html",
-     "The company expects to launch in early January 2027."
+     "Suspended its quarterly dividend, amended credit agreement covenants and withdrew its 2026 free cash flow outlook; it reaffirmed its fourth-quarter adjusted EBITDA outlook of $210M to $230M.",
+     "After close",
+     "https://www.prnewswire.com/news-releases/fmc-corporation-suspends-quarterly-dividend-to-reinforce-liquidity-reaffirms-fourth-quarter-2026-adjusted-ebitda-outlook-302973183.html",
+     "The company says the suspension conserves about $50M a year and that the cash flow change is largely a shift of cash from 2026 to 2027."
     ],
     [
-     "Vistra",
-     "VST",
+     "Voyager Technologies",
+     "VOYG",
      null,
-     "SEC filing",
-     "Signed a joint development agreement with Amazon and X-energy for a potential 12-reactor, 960 MW nuclear project at Beaver Valley.",
-     "Pre-market",
-     "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm",
-     "Amazon also agreed to a 20-year power purchase agreement for about 1,900 MW of existing capacity; no dollar value was given."
+     "Company release",
+     "Awarded NASA's next Moon Base lunar mission, a lander flight worth about $160M.",
+     "After close",
+     "https://finance.yahoo.com/technology/articles/voyager-awarded-next-nasa-moon-224600276.html",
+     "The mission, LID-1, is due to fly in 2029; Voyager's separate Moon Base lander mission is planned for 2027."
     ],
     [
-     "SpaceX",
-     "SPCX",
+     "PowerFleet",
+     "AIOT",
      null,
      "Media report",
-     "Postponed Starship Flight 16 on Sunday over a ground-side leak and plans a new attempt today.",
-     "Weekend",
-     "https://www.benzinga.com/markets/tech/26/12/64332884/whats-going-on-with-spacex-stock-monday",
-     "The launch window opens at 4:00 PM ET (2:30 AM IST Tuesday)."
+     "CEO Steve Towe will step down effective Jan. 31, 2027; board member Eddie Capel becomes interim CEO while the company searches for a successor.",
+     "After close",
+     "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64365819/paychex-kb-home-and-3-stocks-to-watch-heading-into-tuesday",
+     ""
     ]
    ]
   },
   {
    "name": "Regulation and policy",
-   "count": "2 companies",
-   "cue": "Chip export rules move in Congress and the Nasdaq-100 line-up changes.",
+   "count": "1 company",
+   "cue": "An FDA approval announced Monday evening.",
    "stocks": [
     [
-     "Nvidia",
-     "NVDA",
+     "Takeda",
+     "TAK",
      null,
      "Media report",
-     "The Senate passed a package of AI chip export-control measures; reports say the House is due to vote on it today.",
-     "Weekend",
-     "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus",
-     "The measures are not yet law."
-    ],
-    [
-     "Anthropic",
-     "ANT",
-     null,
-     "Company release",
-     "Joins the Nasdaq-100 today along with General Motors, Hilton, Kimberly-Clark and Medline.",
-     "Weekend",
-     "https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index",
-     "Alnylam, CoreWeave, DexCom, Microchip and Old Dominion leave the index."
+     "The FDA approved intravenous Entyvio (vedolizumab) for children aged 2 and older with moderately to severely active ulcerative colitis or Crohn's disease.",
+     "After close",
+     "https://www.contemporarypediatrics.com/view/fda-approves-vedolizumab-for-pediatric-uc-and-crohn-disease",
+     "The subcutaneous form remains approved for adults only."
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a tender offer?",
-  "text": "In a tender offer, the buyer asks shareholders directly to sell their shares on set terms, usually for cash, within a fixed period. The deal typically goes ahead only if enough shares are offered and any required approvals come through."
+  "term": "What is a dividend suspension?",
+  "text": "A dividend is a share of profit that a company pays to its shareholders, usually every quarter. When a company suspends its dividend, it stops those payments for now, often to keep cash for debt or operations. The board can restart payments later."
  },
  "timeline": [
   [
-   "8:30 AM ET (7:00 PM IST)",
-   "Chicago Fed National Activity Index",
-   "The Chicago Fed's monthly gauge of US economic activity, for November; usually a minor market mover."
+   "Before the open",
+   "Paychex fiscal second-quarter results",
+   "The payroll-software company reports before the open; its call is at 9:30 AM ET (8:00 PM IST)."
   ],
   [
    "10:00 AM ET (8:30 PM IST)",
-   "Thor Industries strategy call",
-   "The recreational-vehicle maker holds a conference call on its strategy."
+   "US consumer confidence and Richmond Fed survey",
+   "The Conference Board's consumer confidence index and the Richmond Fed manufacturing survey are due."
   ],
   [
-   "4:00 PM ET (2:30 AM IST Tue)",
-   "House vote on chip export measures",
-   "Reports say the House is due to take up the package today; timing can change."
+   "9:30 AM ET (8:00 PM IST)",
+   "US stock market opens",
+   "Regular trading begins; pre-market trading opened at 4:00 AM ET (2:30 PM IST)."
   ],
   [
-   "4:00 PM ET (2:30 AM IST Tue)",
-   "SpaceX launch window opens",
-   "New attempt for Starship Flight 16."
+   "5:00 PM ET (3:30 AM IST Wed)",
+   "Earnings after the close: KB Home",
+   "The homebuilder reports fiscal fourth-quarter results; its call is at 5:00 PM ET."
   ],
   [
-   "4:30 PM ET (3:00 AM IST Tue)",
-   "Earnings after the close: RF Industries",
-   "A small company; no large US company is due to report after today's close."
+   "Thu 1:00 PM ET (11:30 PM IST)",
+   "Early close for Christmas",
+   "US markets close early on Thursday and are shut on Friday."
   ]
  ],
  "tips": [
-  "An announced deal is not a completed one: it can still need shareholder and regulator approval, so check the expected closing date.",
-  "Trading can be thin in holiday weeks, and with fewer buyers and sellers, prices can move more than usual on the same news.",
-  "For Indian readers, Thursday's early close means US trading ends at 11:30 PM IST, and there is no US session on Christmas Day."
+  "Pre-market trading before 9:30 AM ET has fewer buyers and sellers, so prices can swing more than during regular hours.",
+  "A company can suspend a dividend and still report profit; read the release for the stated reason.",
+  "For Indian investors in US shares, a change in the rupee-dollar rate changes the rupee value of holdings even if the share price does not move."
  ],
  "sources": [
   [
-   "Quartz: Stock futures rise as holiday-shortened week begins",
-   "https://qz.com/stock-futures-rise-holiday-week-rally-122126"
+   "Reuters via Business Standard: Asian shares drift as US chip curbs revive AI concerns",
+   "https://www.business-standard.com/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html"
   ],
   [
-   "AP via KSAT: Asian shares advance after US rally",
-   "https://ksat.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025"
+   "Benzinga: Paychex, KB Home and 3 stocks heading into Tuesday",
+   "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64365819/paychex-kb-home-and-3-stocks-to-watch-heading-into-tuesday"
   ],
   [
-   "AP via Yahoo Finance: How US stock indexes fared Friday",
-   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+   "Goodreturns: Dow futures rise, Nasdaq futures slip",
+   "https://www.goodreturns.in/news/dow-jones-futures-rise-nasdaq-futures-slip-sp-500-despite-us-stock-market-rally-wall-street-outlook-1555733.html"
   ],
   [
-   "Benzinga: Stock market today, 21 December",
-   "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus"
+   "FNArena: The Overnight Report",
+   "https://fnarena.com/2026/12/22/the-overnight-report-more-gains/"
   ],
   [
-   "XTB: Morning wrap, 21 December",
-   "https://xtb.com/en/market-analysis/morning-wrap-the-best-run-on-wall-street-since-april-2025-21-12-2026"
+   "PR Newswire: FMC suspends quarterly dividend",
+   "https://www.prnewswire.com/news-releases/fmc-corporation-suspends-quarterly-dividend-to-reinforce-liquidity-reaffirms-fourth-quarter-2026-adjusted-ebitda-outlook-302973183.html"
   ],
   [
-   "Yahoo Finance: Gold price today",
-   "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-21-111002601.html"
+   "Yahoo Finance: Voyager awarded next NASA Moon Base lunar mission",
+   "https://finance.yahoo.com/technology/articles/voyager-awarded-next-nasa-moon-224600276.html"
   ],
   [
-   "Reuters via WSAU: DuPont to buy Nelipak",
-   "https://wsau.com/2026/12/21/dupont-to-buy-nelipak-for-1-63-billion/"
+   "Contemporary Pediatrics: FDA approves vedolizumab for pediatric UC and Crohn disease",
+   "https://www.contemporarypediatrics.com/view/fda-approves-vedolizumab-for-pediatric-uc-and-crohn-disease"
   ],
   [
-   "SEC: Capital One and Cars.com announcement",
-   "https://www.sec.gov/Archives/edgar/data/0001683606/000119312526504359/d157020dex991.htm"
-  ],
-  [
-   "StockAnalysis: Berkshire's Delta stake",
-   "https://stockanalysis.com/news/berkshire-delta-stake-above-10-percent/"
-  ],
-  [
-   "GlobeNewswire: FDA approves Lohypto",
-   "https://www.globenewswire.com/news-release/2026/12/21/3425021/0/en/fda-approves-mineralys-therapeutics-lohypto-lorundrostat-for-adults-with-hypertension-not-adequately-controlled-on-other-antihypertensive-medications.html"
-  ],
-  [
-   "SEC: Vistra, Amazon and X-energy release",
-   "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
-  ],
-  [
-   "Morningstar: Nasdaq-100 annual reconstitution",
-   "https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index"
-  ],
-  [
-   "Benzinga: SpaceX launch",
-   "https://www.benzinga.com/markets/tech/26/12/64332884/whats-going-on-with-spacex-stock-monday"
-  ],
-  [
-   "StockTitan: earnings calendar",
-   "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
-  ],
-  [
-   "EconoTimes: Monday's economic calendar",
-   "https://econotimes.com/Chicago-Fed-National-Activity-Index-Is-Monday-s-Only-U-S-Economic-Release-1788305"
+   "Regards of Wall Street: Week ahead, 21 December",
+   "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026"
   ]
  ]
 }
