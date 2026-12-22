@@ -3,7 +3,7 @@
  "market": "in",
  "date": "2026-12-22",
  "session_label": "Tue 22 Dec session",
- "prepared": "7:56 AM IST",
+ "prepared": "7:56 AM IST · updated 10:12 AM IST",
  "headline": "Wall Street gains again after Nifty's 0.65% Monday fall",
  "lede": "US stocks rose for a fourth straight session on Monday (S&P 500 +0.7%) while Indian shares fell, with the Nifty 50 down 0.65% and PSU banks the weakest sector. Overnight, Cholamandalam Investment launched a QIP of up to ₹5,000 crore, BEML disclosed a ₹284.17 crore defence order and Lupin received a US FDA approval.",
  "glance": [
@@ -55,13 +55,16 @@
   },
   {
    "name": "Company announcements",
-   "count": "4 companies",
-   "cue": "Regulatory, management and security disclosures filed since Monday's close or over the weekend.",
+   "count": "7 companies",
+   "cue": "Regulatory, management, legal and security disclosures from Monday or over the weekend. Three items were added after the open; all were public before it.",
    "stocks": [
     ["Lupin", "LUPIN", null, "Media report", "Received US FDA approval for generic vortioxetine tablets (5, 10, 15 and 20 mg), a generic of Takeda's Trintellix; the company is eligible for 180 days of shared generic exclusivity.", "After close", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/", ""],
     ["Narayana Hrudayalaya", "NH", null, "Media report", "Viren Prasad Shetty resigned as Executive Vice Chairman and Whole-time Director effective 18 Dec; he continues as a non-executive, non-independent director from 19 Dec.", "Weekend", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/", "The filing dates from 18 Dec."],
     ["Welspun Corp", "WELCORP", null, "Media report", "Made a precautionary disclosure of a cyber incident at group shared-services firm Welspun Transformation Services; the company says it appears limited to one segregated file server, with no disruption to operations. CERT-In has been notified.", "After close", "https://www.equitybulls.com/news/381024/welspun-group-reports-cyber-security-incident-shared", "Welspun Living and Welspun Enterprises made similar disclosures; the data accessed mainly concerns employees."],
-    ["Welspun Living", "WELSPUNLIV", null, "Media report", "Disclosed the same incident at Welspun Transformation Services; operations are reported unaffected and the investigation is ongoing.", "After close", "https://www.equitybulls.com/news/381024/welspun-group-reports-cyber-security-incident-shared", ""]
+    ["Welspun Living", "WELSPUNLIV", null, "Media report", "Disclosed the same incident at Welspun Transformation Services; operations are reported unaffected and the investigation is ongoing.", "After close", "https://www.equitybulls.com/news/381024/welspun-group-reports-cyber-security-incident-shared", ""],
+    ["Vikran Engineering", "VIKRAN", null, "Media report", "The board approved plans to take stakes of up to 74% or 100% in five power transmission project companies, each only if it wins the tender. It also named Vipul Markhedkar whole-time director and Ajay Vyas independent director.", "After close", "https://businessupturn.com/business/vikran-engineering-s-board-approves-key-appointments-and-potential-acquisitions/", "These are planned bids, not awarded projects; the director appointments need shareholder approval."],
+    ["IIFL Finance", "IIFL", null, "Media report", "Reports say the Bombay High Court stayed proceedings on a proposed income tax penalty of ₹9,292 cr, which relates to alleged cash repayments of gold loans above the legal limit.", "Monday", "https://www.thehawk.in/news/economy-and-business/banking/iifl-finance-shares-plunge-over-12-pc-amid-rs-9292-crore-income-tax-penalty-concerns", "The show-cause notice covers assessment years 2019-20 to 2025-26; no penalty has been imposed."],
+    ["Zaggle Prepaid Ocean Services", "ZAGGLE", null, "Media report", "Signed a one-year agreement to provide its Zaggle Save employee expense platform to Bajaj Capital.", "Monday", "https://businessupturn.com/business/zaggle-prepaid-ocean-services-signs-agreement-with-bajaj-capital/", "The value was not disclosed; fees depend on active users and spending."]
    ]
   }
  ],
@@ -88,6 +91,9 @@
   ["North Block South Block – BEML order, 21 Dec", "https://www.northblocksouthblock.com/ministry-of-defence-beml-bags-%E2%82%B9284-17-cr-defence-contract-for-8x8-heavy-mobility-vehicles/"],
   ["10BM News – Company announcements, 21 Dec", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/"],
   ["Equitybulls – Welspun cyber incident, 21 Dec", "https://www.equitybulls.com/news/381024/welspun-group-reports-cyber-security-incident-shared"],
+  ["Business Upturn – Vikran Engineering board meeting, 21 Dec", "https://businessupturn.com/business/vikran-engineering-s-board-approves-key-appointments-and-potential-acquisitions/"],
+  ["The Hawk (IANS) – IIFL Finance tax notice, 21 Dec", "https://www.thehawk.in/news/economy-and-business/banking/iifl-finance-shares-plunge-over-12-pc-amid-rs-9292-crore-income-tax-penalty-concerns"],
+  ["Business Upturn – Zaggle and Bajaj Capital, 21 Dec", "https://businessupturn.com/business/zaggle-prepaid-ocean-services-signs-agreement-with-bajaj-capital/"],
   ["ETV Bharat – IPOs this week", "https://www.etvbharat.com/en/business/sagar-defense-engineering-ipo-krishna-buildspace-ipo-supreet-chemicals-ipo-ecofuel-systems-ipo-neptune-holidays-ipo-maharaja-polyfab-ipo-enn26122102163"]
  ]
 }
