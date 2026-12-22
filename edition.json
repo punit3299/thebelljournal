@@ -1,361 +1,93 @@
 {
  "format": "news",
  "market": "in",
- "date": "2026-12-21",
- "session_label": "Mon 21 Dec session",
- "prepared": "7:51 AM IST",
- "headline": "Wall Street extends rally as Parliament's winter session opens with banking bill",
- "lede": "US stocks rose for a third straight session on Friday, with the Nasdaq up 1.9%, and Asian markets opened higher on Monday while Brent crude added 0.6%. Over the weekend in India, the RBI cleared Kotak Mahindra Bank to acquire up to 9.99% of IndusInd Bank, Aurobindo Pharma agreed to buy 70% of a US supplements firm for $115.5 million, and BPCL disclosed proposed tax penalties of ₹3,306 crore.",
+ "date": "2026-12-22",
+ "session_label": "Tue 22 Dec session",
+ "prepared": "7:56 AM IST",
+ "headline": "Wall Street gains again after Nifty's 0.65% Monday fall",
+ "lede": "US stocks rose for a fourth straight session on Monday (S&P 500 +0.7%) while Indian shares fell, with the Nifty 50 down 0.65% and PSU banks the weakest sector. Overnight, Cholamandalam Investment launched a QIP of up to ₹5,000 crore, BEML disclosed a ₹284.17 crore defence order and Lupin received a US FDA approval.",
  "glance": [
-  "Nifty rose 68 points (0.27%) and Sensex 68 points (0.08%) on Friday; the Nifty PSU Bank index gained 3.13% and Nifty Realty fell 1.83%.",
-  "US stocks gained on Friday (Dow +1.2%, S&P 500 +1.5%, Nasdaq +1.9%); Brent crude rose 0.6% early Monday after a 7.2% weekly gain.",
-  "The RBI allowed Kotak Mahindra Bank to acquire up to 9.99% each of IndusInd Bank and Ujjivan Small Finance Bank.",
-  "Aurobindo Pharma, Belrise Industries and Lupin announced overseas deals; Patanjali Foods paused its ₹965 cr buyback.",
-  "Today: Parliament's winter session begins and runs to 30 December, with a public sector bank governance bill on the agenda."
+  "Sensex fell 0.45% and Nifty 50 fell 0.65% on Monday; Nifty Midcap 100 −1.29%, Smallcap 100 −0.91%.",
+  "US stocks rose on Monday (Dow +0.5%, S&P 500 +0.7%, Nasdaq +0.5%); Brent rose 0.7% and the US 10-year yield rose to 5.01%.",
+  "Cholamandalam Investment launched a QIP of up to ₹5,000 cr; BEML disclosed a ₹284.17 cr Ministry of Defence order.",
+  "Lupin received US FDA approval for generic vortioxetine tablets; HCLTech won a multi-year deal from a Sweden-based vehicle maker.",
+  "Today: Sagar Defence Engineering's ₹3,409.50 cr IPO and three other issues open for bidding."
  ],
  "signal": {
-  "label": "GIFT Nifty · before 7:55 AM IST",
+  "label": "GIFT Nifty · after 7:30 AM IST",
   "value": "—",
-  "change": "vs Nifty's Friday close",
+  "change": "vs Nifty's Monday close",
   "dir": "",
-  "note": "No reading from 7:30 AM IST or later could be confirmed from a news outlet or NSE IX before publishing. GIFT Nifty trades before India opens and is an indicator of the opening level, not a forecast for the day."
+  "note": "No GIFT Nifty reading from 7:30 AM IST or later could be confirmed from a news outlet before publishing. GIFT Nifty trades before India opens and is an indicator of the opening level, not a forecast for the day."
  },
  "last": {
-  "label": "Last session · 18 Dec",
+  "label": "Last session · 21 Dec",
   "rows": [
-   [
-    "Nifty 50",
-    "+0.27%",
-    "up"
-   ],
-   [
-    "Sensex",
-    "+0.08%",
-    "up"
-   ]
+   ["Nifty 50", "−0.65%", "dn"],
+   ["Sensex", "−0.45%", "dn"]
   ]
  },
  "cues": [
-  [
-   "up",
-   "US stocks (Fri)",
-   "Dow +1.2%, S&P 500 +1.5%, Nasdaq +1.9%; the Nasdaq gained 5.5% over the week (AP)",
-   "Nasdaq +1.9%"
-  ],
-  [
-   "up",
-   "Asian markets (Mon)",
-   "Opened higher: Japan's Topix +1.4% and South Korea's KOSPI +0.8% in early trade (Market Index)",
-   "Topix +1.4%"
-  ],
-  [
-   "up",
-   "Brent crude",
-   "Up 0.6% early Monday after settling 1.2% higher on Friday, amid attacks on tankers in West Asia (The Nation, Market Index)",
-   "+0.6%"
-  ],
-  [
-   "fl",
-   "US 10-year yield",
-   "Ended Friday at 4.99%, up 13 to 15 basis points over three sessions (Market Index)",
-   "4.99%"
-  ],
-  [
-   "up",
-   "Indian shares (Fri)",
-   "Nifty +68 points and Sensex +68 points; over the week Nifty fell 0.74% and Sensex 1.12% (Deccan Herald)",
-   "Nifty +0.27%"
-  ],
-  [
-   "up",
-   "Broader market (Fri)",
-   "Nifty Midcap 100 rose 0.57% and Smallcap 100 rose 0.83% (DSIJ)",
-   "Smallcap +0.83%"
-  ],
-  [
-   "dn",
-   "Rupee (Fri)",
-   "Weakened 11 paise, about 0.12%, against the US dollar, a third straight fall (PTI via ThePrint)",
-   "−0.12%"
-  ],
-  [
-   "up",
-   "Foreign investors (Fri)",
-   "FIIs bought equities worth ₹4,126 cr on Friday, after ₹1,473 cr on Thursday (PTI)",
-   "+₹4,126 cr"
-  ]
+  ["up", "US stocks (Mon)", "Dow +0.5%, S&P 500 +0.7% (fourth straight gain), Nasdaq +0.5% (AP)", "S&P 500 +0.7%"],
+  ["up", "Brent crude", "Settled 0.7% higher on Monday (AP)", "+0.7%"],
+  ["up", "US 10-year yield", "Rose to 5.01% from 4.98% on Friday (AP)", "5.01%"],
+  ["dn", "Indian shares (Mon)", "Sensex −0.45% and Nifty −0.65%; rising crude and a firm US dollar cited as headwinds (Nation Press)", "Nifty −0.65%"],
+  ["dn", "Broader market (Mon)", "Nifty Midcap 100 fell 1.29% and Smallcap 100 fell 0.91% (Nation Press)", "Midcap −1.29%"],
+  ["dn", "Sectors (Mon)", "PSU banks were the worst-performing sector index; pharma and healthcare also fell (Nation Press)", "PSU banks lowest"]
  ],
  "sectors": [
   {
-   "name": "Deals and stake sales",
-   "count": "5 companies",
-   "cue": "Acquisitions, approvals and a divestment announced since Friday's close.",
+   "name": "Fund raising",
+   "count": "1 company",
+   "cue": "A capital raise launched after Monday's close.",
    "stocks": [
-    [
-     "Kotak Mahindra Bank",
-     "KOTAKBANK",
-     null,
-     "Media report",
-     "The RBI approved its request to acquire up to 9.99% of IndusInd Bank's share capital or voting rights, in a letter dated 18 December.",
-     "After close",
-     "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
-     "The approval is valid for one year and lapses if the acquisition is not completed in that time."
-    ],
-    [
-     "Ujjivan Small Finance Bank",
-     "UJJIVANSFB",
-     null,
-     "Media report",
-     "The RBI separately approved Kotak Mahindra Bank and its subsidiaries acquiring up to 9.99% of Ujjivan Small Finance Bank.",
-     "After close",
-     "https://www.equitybulls.com/news/380930/kotak-mahindra-bank-ltd-receives-rbi-nod-acquiring",
-     "The RBI letter is dated 18 December 2026."
-    ],
-    [
-     "Aurobindo Pharma",
-     "AUROPHARMA",
-     null,
-     "Media report",
-     "A US subsidiary agreed to buy 70% of Lightning Intermediate I, a Florida-based vitamins and supplements company, for $115.5 million in cash, including a $7 million milestone payment.",
-     "Weekend",
-     "https://business-standard.com/amp/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html",
-     "The acquired company reported revenue of $83.4 million in FY25."
-    ],
-    [
-     "Belrise Industries",
-     "BELRISE",
-     null,
-     "Media report",
-     "Will acquire 100% of Spain's Audeline Investments, holding company of aerospace manufacturer AE Group, for €90.82 million in cash through its UK subsidiary.",
-     "After close",
-     "https://www.autocarpro.in/news/belrise-industries-to-acquire-spains-audeline-investments-for-9082-million-136672",
-     "Completion is expected in about six months, subject to regulatory approvals."
-    ],
-    [
-     "Lupin",
-     "LUPIN",
-     null,
-     "Media report",
-     "Agreed to sell its Brazilian subsidiary MedQuímica to Biolab Farma Genéricos for $40 million on a cash-free, debt-free basis.",
-     "Weekend",
-     "https://medicaldialogues.in/news/industry/pharma/lupin-to-sell-brazilian-subsidiary-medquimica-to-biolab-for-usd-40-million-185655",
-     "Completion is expected by 30 June 2027, subject to approval from Brazil's competition regulator."
-    ]
+    ["Cholamandalam Investment and Finance", "CHOLAFIN", null, "Media report", "Launched a QIP of up to ₹5,000 cr: equity of up to ₹3,000 cr (up to 17.34 million shares, about 2.02% of pre-issue equity) and convertible debentures of ₹2,000 cr including a ₹1,000 cr greenshoe option.", "After close", "https://www.business-standard.com/companies/news/cholamandalam-investment-and-finance-launches-qip-to-raise-5-000-crore-126122101394_1.html", "Stated uses: strengthening the capital base, improving the capital adequacy ratio and long-term funding needs."]
    ]
   },
   {
    "name": "Order wins",
    "count": "2 companies",
-   "cue": "New orders disclosed since Friday's close.",
+   "cue": "A defence supply order and an IT services deal disclosed since Monday's close.",
    "stocks": [
-    [
-     "Diamond Power Infrastructure",
-     "DIACABS",
-     null,
-     "Media report",
-     "Won an order worth about ₹570.55 cr including GST from Cemindia Projects to supply about 2,200 km of power cables for three data centre projects in Navi Mumbai.",
-     "After close",
-     "https://www.freepressjournal.in/business/diamond-power-infrastructure-bags-57055-crore-order-navi-mumbai-data-centre-projects-to-get-2200-km-of-power-cables",
-     "Supplies start in January 2027 and are due to finish by August 2027."
-    ],
-    [
-     "LCC Projects",
-     "LCCPROJECT",
-     null,
-     "Media report",
-     "Received two service orders worth ₹565.07 cr including taxes: ₹303.32 cr from Adani Cement Industries and ₹261.75 cr from Ambuja Cements, for civil works in Maharashtra.",
-     "Weekend",
-     "https://www.equitybulls.com/news/380958/lcc-projects-wins-service-orders-worth-565-07",
-     "Both orders are to be completed within 14 months."
-    ]
-   ]
-  },
-  {
-   "name": "Government and policy",
-   "count": "3 companies",
-   "cue": "Tax and drug-regulator actions naming companies.",
-   "stocks": [
-    [
-     "Bharat Petroleum Corporation",
-     "BPCL",
-     null,
-     "Media report",
-     "Received five show-cause notices from the Tamil Nadu tax department proposing penalties of ₹3,306.03 cr over VAT on fuel sales to other oil companies from FY21 to FY25.",
-     "After close",
-     "https://www.freepressjournal.in/business/bpcl-faces-3306-crore-proposed-tax-penalty-oil-major-to-challenge-tamil-nadu-vat-notices",
-     "The company says it will contest the proposal; written objections are due by 29 December."
-    ],
-    [
-     "Dr. Reddy's Laboratories",
-     "DRREDDY",
-     null,
-     "Media report",
-     "The US FDA issued a complete response letter, meaning it was not approved in its current form, for the company's proposed abatacept biosimilar given by infusion.",
-     "Weekend",
-     "https://www.equitybulls.com/news/380937/usfda-issues-crl-biologics-license-application-dr-reddy",
-     "The company says the letter does not affect its other commercial or pipeline products."
-    ],
-    [
-     "Cohance Lifesciences",
-     "COHANCE",
-     null,
-     "Media report",
-     "The US FDA classified its Jaggaiahpet drug-ingredient plant in Andhra Pradesh as Official Action Indicated (OAI).",
-     "After close",
-     "https://www.equitybulls.com/news/380901/usfda-classifies-cohance-lifesciences-ltd-s-jaggaiahpet-api",
-     "The company says US sales from the plant were under 2% of FY26 consolidated revenue."
-    ]
+    ["BEML", "BEML", null, "Media report", "Disclosed an order of about ₹284.17 cr from the Ministry of Defence to supply HMV 8x8 heavy mobility vehicles, under SEBI Regulation 30.", "After close", "https://www.northblocksouthblock.com/ministry-of-defence-beml-bags-%E2%82%B9284-17-cr-defence-contract-for-8x8-heavy-mobility-vehicles/", "The report does not state the delivery timeline."],
+    ["HCL Technologies", "HCLTECH", null, "Media report", "Won a multi-year deal from a Sweden-based commercial vehicle maker for application managed services and AI-led site reliability engineering.", "After close", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/", "Deal value was not disclosed."]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "2 companies",
-   "cue": "A paused buyback and a cyber incident disclosed since Friday's close.",
+   "count": "4 companies",
+   "cue": "Regulatory, management and security disclosures filed since Monday's close or over the weekend.",
    "stocks": [
-    [
-     "Patanjali Foods",
-     "PATANJALI",
-     null,
-     "Media report",
-     "Paused its ₹965 cr open-market share buyback, approved on 16 December, citing volatility in its shares, and will review the terms.",
-     "Weekend",
-     "https://www.theweek.in/news/biz-tech/2026/12/19/patanjali-foods-hits-pause-on-indian-rupee965-crore-buyback-as-shares-tumble-to-52-week-low.html",
-     ""
-    ],
-    [
-     "Bank of Maharashtra",
-     "MAHABANK",
-     null,
-     "Media report",
-     "Disclosed a cyber incident; Pune police say about ₹92 cr was moved out of customer accounts, mostly from a state road scheme account, between 14 and 17 December.",
-     "Weekend",
-     "https://www.thequint.com/news/breaking-news/bank-maharashtra-cyber-fraud-bcci-state-accounts",
-     "The bank says preliminary findings do not point to a material impact on its operations."
-    ]
+    ["Lupin", "LUPIN", null, "Media report", "Received US FDA approval for generic vortioxetine tablets (5, 10, 15 and 20 mg), a generic of Takeda's Trintellix; the company is eligible for 180 days of shared generic exclusivity.", "After close", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/", ""],
+    ["Narayana Hrudayalaya", "NH", null, "Media report", "Viren Prasad Shetty resigned as Executive Vice Chairman and Whole-time Director effective 18 Dec; he continues as a non-executive, non-independent director from 19 Dec.", "Weekend", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/", "The filing dates from 18 Dec."],
+    ["Welspun Corp", "WELCORP", null, "Media report", "Made a precautionary disclosure of a cyber incident at group shared-services firm Welspun Transformation Services; the company says it appears limited to one segregated file server, with no disruption to operations. CERT-In has been notified.", "After close", "https://www.equitybulls.com/news/381024/welspun-group-reports-cyber-security-incident-shared", "Welspun Living and Welspun Enterprises made similar disclosures; the data accessed mainly concerns employees."],
+    ["Welspun Living", "WELSPUNLIV", null, "Media report", "Disclosed the same incident at Welspun Transformation Services; operations are reported unaffected and the investigation is ongoing.", "After close", "https://www.equitybulls.com/news/381024/welspun-group-reports-cyber-security-incident-shared", ""]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a complete response letter?",
-  "text": "A complete response letter is how the US drug regulator tells a company that it cannot approve an application in its present form. The letter lists the concerns that need to be fixed. The company can then respond with more data or changes and ask for a new review."
+  "term": "What is a QIP?",
+  "text": "A qualified institutional placement (QIP) lets a listed company raise money by selling shares or convertible securities only to large institutional investors, without a full public offer. SEBI rules set a floor for the issue price, and the company files the details with the exchanges. The issue adds to the company's share count, which is why filings state the shares as a % of existing equity."
  },
  "timeline": [
-  [
-   "9:00 AM",
-   "Pre-open session",
-   "Opening prices are discovered between 9:00 and 9:08 AM."
-  ],
-  [
-   "9:15 AM",
-   "Market opens",
-   "Regular trading runs until 3:30 PM."
-  ],
-  [
-   "Today",
-   "Parliament winter session begins",
-   "Seven sittings are scheduled to 30 December; the agenda includes three GST amendment bills and the Banking Corporate Governance Reforms Bill."
-  ],
-  [
-   "Today",
-   "SME IPOs open",
-   "Neptune Holidays (₹33.18 cr) and Ecofuel Systems India (₹64.83 cr) are open until 23 December."
-  ],
-  [
-   "Tue 22 Dec",
-   "Mainboard IPOs open",
-   "Sagar Defence Engineering (₹3,409.29 cr), Supreet Chemicals (₹400 cr) and Krishna Buildspace (₹134.64 cr) open until 24 December."
-  ],
-  [
-   "Fri 25 Dec",
-   "Market holiday",
-   "NSE and BSE are closed for Christmas."
-  ]
+  ["9:15 AM", "Market opens", "Regular trading runs until 3:30 PM."],
+  ["Today", "IPOs open for bidding", "Sagar Defence Engineering (₹3,409.50 cr), Supreet Chemicals (₹400 cr), Krishna Buildspace (up to ₹135 cr) and SME issue Maharaja Polyfab (₹47.47 cr); all close 24 Dec."],
+  ["23 Dec", "SME IPOs close", "Ecofuel Systems India (₹64.83 cr) and Neptune Holidays (₹33.18 cr) close for bidding."],
+  ["28 Dec", "Allotment", "Allotment is due for the mainboard issues and Maharaja Polyfab."],
+  ["30 Dec", "Tentative listing", "Sagar Defence, Supreet Chemicals, Krishna Buildspace and Maharaja Polyfab are scheduled to list."]
  ],
  "tips": [
-  "A regulator's approval to buy a stake is a permission, not a purchase; the shares may be bought later or not at all.",
-  "A show-cause notice proposes a penalty and asks for a reply; the amount is not final until an order is passed.",
-  "For overseas deals, compare the price with the acquired company’s yearly revenue and check when the deal is due to close."
+  "A QIP adds shares to the company; read the size as a % of existing equity in the filing.",
+  "An order announcement is a company's own disclosure; delivery timelines and margins are often not stated.",
+  "A precautionary cyber disclosure is an early report; companies usually update it as investigations progress."
  ],
  "sources": [
-  [
-   "AP via Yahoo Finance – How major US stock indexes fared, 18 Dec",
-   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
-  ],
-  [
-   "Market Index – Asia, Brent and US yields, 21 Dec",
-   "https://marketindex.com.au/news/asx-200-live-today-monday-21st-december"
-  ],
-  [
-   "The Nation – Brent crude, 21 Dec",
-   "https://www.nationthailand.com/news/world/40074861"
-  ],
-  [
-   "Deccan Herald – Indian markets close, 18 Dec",
-   "https://www.deccanherald.com/business/markets/stock-markets-edge-higher-on-buying-in-psu-banks-healthcare-stocks-fii-inflows-4259389"
-  ],
-  [
-   "DSIJ – Closing bell, 18 Dec",
-   "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-gains-68-points-sensex-rises-68-points-psu-bank-stocks-rally-313-61084"
-  ],
-  [
-   "PTI via ThePrint – Rupee and FII flows, 18 Dec",
-   "https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/"
-  ],
-  [
-   "Business Today – Winter session agenda, 21 Dec",
-   "https://www.businesstoday.in/india/story/parliament-winter-session-2026-begins-today-heres-a-look-at-proposed-bills-on-agenda-574594-2026-12-21"
-  ],
-  [
-   "Outlook Money – IPOs this week",
-   "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-sagar-defence-supreet-chemicals-and-krishna-buildspace-among-six-ipos-issue"
-  ],
-  [
-   "Business Standard – Kotak Mahindra Bank and IndusInd Bank, 18 Dec",
-   "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html"
-  ],
-  [
-   "Equitybulls – Kotak Mahindra Bank and Ujjivan SFB, 18 Dec",
-   "https://www.equitybulls.com/news/380930/kotak-mahindra-bank-ltd-receives-rbi-nod-acquiring"
-  ],
-  [
-   "Business Standard – Aurobindo Pharma, 19 Dec",
-   "https://business-standard.com/amp/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html"
-  ],
-  [
-   "Autocar Professional – Belrise Industries, 18 Dec",
-   "https://www.autocarpro.in/news/belrise-industries-to-acquire-spains-audeline-investments-for-9082-million-136672"
-  ],
-  [
-   "Medical Dialogues – Lupin, 19 Dec",
-   "https://medicaldialogues.in/news/industry/pharma/lupin-to-sell-brazilian-subsidiary-medquimica-to-biolab-for-usd-40-million-185655"
-  ],
-  [
-   "Free Press Journal – Diamond Power Infrastructure, 18 Dec",
-   "https://www.freepressjournal.in/business/diamond-power-infrastructure-bags-57055-crore-order-navi-mumbai-data-centre-projects-to-get-2200-km-of-power-cables"
-  ],
-  [
-   "Equitybulls – LCC Projects, 19 Dec",
-   "https://www.equitybulls.com/news/380958/lcc-projects-wins-service-orders-worth-565-07"
-  ],
-  [
-   "Free Press Journal – BPCL, 18 Dec",
-   "https://www.freepressjournal.in/business/bpcl-faces-3306-crore-proposed-tax-penalty-oil-major-to-challenge-tamil-nadu-vat-notices"
-  ],
-  [
-   "Equitybulls – Dr. Reddy's, 19 Dec",
-   "https://www.equitybulls.com/news/380937/usfda-issues-crl-biologics-license-application-dr-reddy"
-  ],
-  [
-   "Equitybulls – Cohance Lifesciences, 18 Dec",
-   "https://www.equitybulls.com/news/380901/usfda-classifies-cohance-lifesciences-ltd-s-jaggaiahpet-api"
-  ],
-  [
-   "The Week – Patanjali Foods, 19 Dec",
-   "https://www.theweek.in/news/biz-tech/2026/12/19/patanjali-foods-hits-pause-on-indian-rupee965-crore-buyback-as-shares-tumble-to-52-week-low.html"
-  ],
-  [
-   "The Quint – Bank of Maharashtra, 20 Dec",
-   "https://www.thequint.com/news/breaking-news/bank-maharashtra-cyber-fraud-bcci-state-accounts"
-  ]
+  ["AP via CMG Plus – The closing bell, 21 Dec", "https://www.cmg-plus.com/2026/12/21/20158/"],
+  ["Nation Press – Sensex, Nifty close, 21 Dec", "https://www.nationpress.com/business/sensex-sinks-377-as-psu-banks-pharma-drag"],
+  ["Business Standard – Cholamandalam QIP, 21 Dec", "https://www.business-standard.com/companies/news/cholamandalam-investment-and-finance-launches-qip-to-raise-5-000-crore-126122101394_1.html"],
+  ["North Block South Block – BEML order, 21 Dec", "https://www.northblocksouthblock.com/ministry-of-defence-beml-bags-%E2%82%B9284-17-cr-defence-contract-for-8x8-heavy-mobility-vehicles/"],
+  ["10BM News – Company announcements, 21 Dec", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/"],
+  ["Equitybulls – Welspun cyber incident, 21 Dec", "https://www.equitybulls.com/news/381024/welspun-group-reports-cyber-security-incident-shared"],
+  ["ETV Bharat – IPOs this week", "https://www.etvbharat.com/en/business/sagar-defense-engineering-ipo-krishna-buildspace-ipo-supreet-chemicals-ipo-ecofuel-systems-ipo-neptune-holidays-ipo-maharaja-polyfab-ipo-enn26122102163"]
  ]
 }
