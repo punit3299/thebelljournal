@@ -3,22 +3,22 @@
  "market": "us",
  "date": "2026-12-22",
  "session_label": "Tue 22 Dec session",
- "prepared": "Early edition · updated 7:16 AM ET (5:46 PM IST)",
- "headline": "US futures mixed as chip export bill weighs on Asia",
- "lede": "US stock futures were mixed early Tuesday after Monday's gains, with Nasdaq 100 futures lower and Dow futures slightly higher. Asian chip shares fell after the US House passed legislation tightening chip export controls.",
+ "prepared": "8:34 AM ET (7:04 PM IST)",
+ "headline": "US chip export bill pulls Nasdaq futures lower before the open",
+ "lede": "US stock futures were mixed early Tuesday, with Nasdaq 100 futures down about 1% and Dow futures slightly higher after Congress sent a chip export-control bill to the President. Company news includes an FDA approval for Gilead's multiple myeloma cell therapy, a dividend suspension at FMC and an activist stake in Amrize.",
  "glance": [
-  "S&P 500 futures were down about 0.2% and Nasdaq 100 futures about 0.9% around 3 AM ET; Dow futures were up about 0.1%.",
-  "FMC suspended its dividend and withdrew its 2026 free cash flow outlook; Voyager was awarded a NASA lunar mission worth about $160M.",
-  "The FDA approved Takeda's intravenous Entyvio for children with ulcerative colitis or Crohn's disease; PowerFleet's CEO will step down on Jan. 31.",
-  "Paychex reports before the open and KB Home after the close; US markets close early at 1:00 PM ET (11:30 PM IST) on Thursday.",
-  "This is the early edition: the full edition follows before the US open, at about 7:05 PM IST (8:35 AM ET)."
+  "S&P 500 futures were down about 0.3% and Nasdaq 100 futures about 1% in early trading; Dow futures were up about 0.2%.",
+  "Gilead and Kite won FDA accelerated approval for Zenddmya, a CAR T therapy for multiple myeloma; FMC suspended its dividend.",
+  "The House passed the Export Controls Modernization Act 331–0 on Monday; ASML said the vote itself does not change its operations immediately.",
+  "Paychex reports before the open and KB Home after the close; US consumer confidence is due at 10:00 AM ET (8:30 PM IST).",
+  "US markets close early at 1:00 PM ET (11:30 PM IST) on Thursday."
  ],
  "signal": {
-  "label": "S&P 500 futures · about 3 AM ET",
-  "value": "−0.2%",
+  "label": "S&P 500 futures · early Tuesday ET",
+  "value": "−0.3%",
   "change": "vs Monday's close",
   "dir": "dn",
-  "note": "Futures are an indicator of early mood, not a forecast. Readings differed between sources overnight."
+  "note": "Futures are an indicator of early mood, not a forecast. Readings differed slightly between sources."
  },
  "last": {
   "label": "Last session · Mon 21 Dec",
@@ -44,56 +44,90 @@
   [
    "dn",
    "Nasdaq 100 futures",
-   "Tech-heavy futures were lower around 3 AM ET, while Dow futures were slightly higher",
-   "−0.9%"
-  ],
-  [
-   "dn",
-   "Asia",
-   "South Korea's Kospi fell 2% and Japan's Nikkei 0.4%; SK Hynix lost more than 3%",
-   "−2% Kospi"
+   "Tech-heavy futures were lower, while Dow futures were slightly higher",
+   "−1.0%"
   ],
   [
    "dn",
    "US chip export bill",
-   "The US House passed broad export-control legislation limiting China's access to sensitive US technology",
-   "House passed"
+   "Congress sent a bill barring licences for the most powerful AI chips to China and requiring licences for key chipmaking tools to the President; the House vote was 331–0",
+   "Passed"
   ],
   [
-   "up",
-   "Europe",
-   "Euro Stoxx 50 futures were up 0.3% and DAX futures 0.4% in early trade",
-   "+0.4% DAX"
+   "dn",
+   "Asia",
+   "South Korea's Kospi fell about 2% and SK Hynix lost more than 3%, Reuters reported",
+   "−2% Kospi"
   ],
   [
    "up",
    "US 10-year yield",
-   "The yield rose to about 5.02%",
-   "5.02%"
+   "The 10-year yield was about 5.01% and the 2-year about 4.86%; markets priced a high chance of a Fed rate hike after the January meeting (CME FedWatch)",
+   "5.01%"
   ],
   [
-   "fl",
+   "up",
    "Crude oil",
-   "Oil was choppy as traders weighed a possible supply surplus next year against volatile flows through the Strait of Hormuz",
-   "Choppy"
+   "WTI crude was higher in early trade",
+   "+0.8%"
   ],
   [
    "dn",
    "Gold",
-   "Gold was near a three-week low as rate-hike bets lifted yields",
-   "3-wk low"
+   "Gold fell as yields stayed high",
+   "−0.9%"
   ],
   [
    "fl",
    "Bitcoin",
    "Bitcoin was little changed",
-   "Flat"
+   "+0.2%"
+  ],
+  [
+   "fl",
+   "US tariff policy",
+   "A 100% Section 232 tariff on imported anthracite coal takes effect at 12:01 AM ET on Jan. 11",
+   "Jan 11"
   ]
  ],
  "sectors": [
   {
+   "name": "Earnings",
+   "count": "1 company",
+   "cue": "Paychex reports fiscal second-quarter results before the open today.",
+   "stocks": [
+    [
+     "Paychex",
+     "PAYX",
+     null,
+     "Company release",
+     "Scheduled to report fiscal second-quarter results before the open today; its call is at 9:30 AM ET (8:00 PM IST).",
+     "Pre-market",
+     "https://finviz.com/news/431232/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-call-on-december-22-2026",
+     "Analysts expected EPS of about $1.27 to $1.29 on revenue of about $1.62B, per previews."
+    ]
+   ]
+  },
+  {
+   "name": "Deals and mergers",
+   "count": "1 company",
+   "cue": "A software deal in exclusive talks.",
+   "stocks": [
+    [
+     "SAP",
+     "SAP",
+     null,
+     "Media report",
+     "Entered exclusive negotiations to acquire Pigment, an AI planning platform, Benzinga reported.",
+     "Pre-market",
+     "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus",
+     "Exclusive negotiations are not a signed agreement; terms were not stated."
+    ]
+   ]
+  },
+  {
    "name": "Company announcements",
-   "count": "4 companies",
+   "count": "5 companies",
    "cue": "A dividend suspension, a NASA contract and a CEO exit announced after the close, and an activist stake disclosed pre-market.",
    "stocks": [
     [
@@ -111,10 +145,20 @@
      "VOYG",
      null,
      "Company release",
-     "Awarded NASA's next Moon Base lunar mission, a lander flight worth about $160M.",
+     "Awarded NASA's next Moon Base lunar mission, a lander flight worth about $160M; it also won a contract supporting Max Space's lunar habitat work for NASA.",
      "After close",
      "https://finance.yahoo.com/technology/articles/voyager-awarded-next-nasa-moon-224600276.html",
-     "The mission, LID-1, is due to fly in 2029; Voyager's separate Moon Base lander mission is planned for 2027."
+     "The value of the Max Space-related contract was not disclosed."
+    ],
+    [
+     "Gilead Sciences",
+     "GILD",
+     null,
+     "Company release",
+     "The FDA granted accelerated approval to Zenddmya (anito-cel), a single-infusion CAR T-cell therapy from Gilead and Kite for adults with relapsed or refractory multiple myeloma after at least three prior lines of therapy.",
+     "Pre-market",
+     "https://financialcontent.com/article/bizwire-2026-12-22-fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma",
+     "The approval rests on the Phase 2 iMMagine-1 study; Gilead completed its acquisition of Arcellx, the co-developer, earlier this year."
     ],
     [
      "PowerFleet",
@@ -140,8 +184,8 @@
   },
   {
    "name": "Regulation and policy",
-   "count": "1 company",
-   "cue": "An FDA approval announced Monday evening.",
+   "count": "3 companies",
+   "cue": "An FDA approval, a US consumer-privacy lawsuit and a company statement on the chip export bill.",
    "stocks": [
     [
      "Takeda",
@@ -152,13 +196,33 @@
      "After close",
      "https://www.contemporarypediatrics.com/view/fda-approves-vedolizumab-for-pediatric-uc-and-crohn-disease",
      "The subcutaneous form remains approved for adults only."
+    ],
+    [
+     "Roblox",
+     "RBLX",
+     null,
+     "Media report",
+     "The FTC, with Pennsylvania and Utah authorities, sued Roblox and its CEO in federal court in Utah, alleging it misled parents about child safety and collected children's data without verifiable parental consent; Roblox says it disagrees with the claims.",
+     "Overnight",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/64367921/ftc-accuses-roblox-of-collecting-childrens-data-without-parental-consent",
+     "The suit was filed on Monday, Dec. 21."
+    ],
+    [
+     "ASML",
+     "ASML",
+     null,
+     "Media report",
+     "Said the US chip-equipment export bill could weaken its ability to service tools in China and speed up alternatives, and that the vote does not itself bring immediate changes to its operations; it reaffirmed plans to raise DUV immersion capacity by 30% in 2027.",
+     "Pre-market",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/64366690/asml-warns-us-chip-restrictions-could-accelerate-chinas-push-for-alternatives",
+     "Benzinga published the story at 5:24 AM ET (3:54 PM IST)."
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a dividend suspension?",
-  "text": "A dividend is a share of profit that a company pays to its shareholders, usually every quarter. When a company suspends its dividend, it stops those payments for now, often to keep cash for debt or operations. The board can restart payments later."
+  "term": "What are export controls?",
+  "text": "Export controls are government rules that limit which technologies can be sold to other countries. The bill sent to the President would bar licences for the most powerful AI chips to China and require licences for key chipmaking tools. A bill becomes law only once the President signs it."
  },
  "timeline": [
   [
@@ -182,6 +246,11 @@
    "The homebuilder reports fiscal fourth-quarter results; its call is at 5:00 PM ET."
   ],
   [
+   "Wed 8:30 AM ET (7:00 PM IST)",
+   "PCE inflation report",
+   "The PCE report, the Fed's preferred inflation gauge, is due Wednesday."
+  ],
+  [
    "Thu 1:00 PM ET (11:30 PM IST)",
    "Early close for Christmas",
    "US markets close early on Thursday and are shut on Friday."
@@ -189,10 +258,22 @@
  ],
  "tips": [
   "Pre-market trading before 9:30 AM ET has fewer buyers and sellers, so prices can swing more than during regular hours.",
-  "A company can suspend a dividend and still report profit; read the release for the stated reason.",
+  "A bill passed by Congress still needs the President's signature before it becomes law; the effect on companies depends on how rules are written afterwards.",
   "For Indian investors in US shares, a change in the rupee-dollar rate changes the rupee value of holdings even if the share price does not move."
  ],
  "sources": [
+  [
+   "Benzinga: Stock market today, futures mixed after tariff announcement",
+   "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
+  ],
+  [
+   "Yahoo Finance: Stock market today, Dec. 22",
+   "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+  ],
+  [
+   "Stockanalysis: Chip stocks fall as House sends export bill to Trump",
+   "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
+  ],
   [
    "Reuters via Business Standard: Asian shares drift as US chip curbs revive AI concerns",
    "https://www.business-standard.com/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html"
@@ -202,12 +283,16 @@
    "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64365819/paychex-kb-home-and-3-stocks-to-watch-heading-into-tuesday"
   ],
   [
-   "Goodreturns: Dow futures rise, Nasdaq futures slip",
-   "https://www.goodreturns.in/news/dow-jones-futures-rise-nasdaq-futures-slip-sp-500-despite-us-stock-market-rally-wall-street-outlook-1555733.html"
+   "Benzinga: Amrize and 19 other stocks moving pre-market",
+   "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket"
   ],
   [
-   "FNArena: The Overnight Report",
-   "https://fnarena.com/2026/12/22/the-overnight-report-more-gains/"
+   "Benzinga: ASML warns on US chip restrictions",
+   "https://www.benzinga.com/trading-ideas/movers/26/12/64366690/asml-warns-us-chip-restrictions-could-accelerate-chinas-push-for-alternatives"
+  ],
+  [
+   "Benzinga: FTC accuses Roblox of collecting children's data",
+   "https://www.benzinga.com/trading-ideas/movers/26/12/64367921/ftc-accuses-roblox-of-collecting-childrens-data-without-parental-consent"
   ],
   [
    "PR Newswire: FMC suspends quarterly dividend",
@@ -218,16 +303,16 @@
    "https://finance.yahoo.com/technology/articles/voyager-awarded-next-nasa-moon-224600276.html"
   ],
   [
+   "Business Wire: FDA approves Zenddmya (anito-cel)",
+   "https://financialcontent.com/article/bizwire-2026-12-22-fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
+  ],
+  [
    "Contemporary Pediatrics: FDA approves vedolizumab for pediatric UC and Crohn disease",
    "https://www.contemporarypediatrics.com/view/fda-approves-vedolizumab-for-pediatric-uc-and-crohn-disease"
   ],
   [
-   "Regards of Wall Street: Week ahead, 21 December",
-   "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026"
-  ],
-  [
-   "Benzinga: Amrize and 19 other stocks moving pre-market",
-   "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket"
+   "Stock Titan: Earnings calendar, week of Dec. 21",
+   "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
   ]
  ]
 }
