@@ -3,21 +3,21 @@
  "market": "us",
  "date": "2026-12-23",
  "session_label": "Wed 23 Dec session",
- "prepared": "Early edition · 3:23 AM ET (1:53 PM IST)",
- "headline": "US futures slip as chip bill doubts and PCE data loom",
- "lede": "US stock futures were lower overnight after Tuesday's drop in chip stocks, while President Trump said \"we'll see\" when asked if he would sign the chip export bill. Company news so far includes KB Home's quarterly results and a $375M share repurchase from BWX Technologies; GDP and PCE inflation data are due at 8:30 AM ET.",
+ "prepared": "8:34 AM ET (7:04 PM IST)",
+ "headline": "US futures edge up as PCE inflation and GDP data land",
+ "lede": "US stock futures were slightly higher before the open after Tuesday's chip-led drop, with the Dow up about 0.3% and the Nasdaq 100 close to flat. November PCE inflation and the third estimate of Q3 GDP came out at 8:30 AM ET, while KB Home's results and a Hub Group auditor exit headline the company news.",
  "glance": [
-  "S&P 500 futures were down about 0.2% and Nasdaq 100 futures about 0.5% around midnight ET; readings differed slightly between sources.",
-  "KB Home reported lower fourth-quarter revenue and orders after the close; BWX Technologies announced a $375M share repurchase.",
-  "Q3 GDP (third estimate) and November PCE inflation are due at 8:30 AM ET (7:00 PM IST).",
-  "US markets close early at 1:00 PM ET (11:30 PM IST) on Thursday and are shut on Friday.",
-  "This is the early edition; the full edition follows before the open, at about 8:36 AM ET (7:06 PM IST)."
+  "S&P 500 futures were up about 0.1%, Dow futures about 0.3% and Nasdaq 100 futures close to flat at about 5:30 AM ET, Reuters reported.",
+  "KB Home reported lower fourth-quarter revenue and orders after the close; BWX Technologies announced a $375M share repurchase; Hub Group's auditor will not stand for reappointment.",
+  "November PCE inflation (economists expected 3.7% year on year) and Q3 GDP (expected 4.3%) were due at 8:30 AM ET (7:00 PM IST).",
+  "Reuters reported China is weighing broad new rare-earth export curbs, while President Trump told the Wall Street Journal only Nvidia's Blackwell and future top chips should be curbed for China.",
+  "US markets close early at 1:00 PM ET (11:30 PM IST) on Thursday and are shut on Friday."
  ],
  "signal": {
-  "label": "S&P 500 futures · about 12:00 AM ET",
-  "value": "−0.2%",
+  "label": "S&P 500 futures · about 5:30 AM ET",
+  "value": "+0.1%",
   "change": "vs Tuesday's close",
-  "dir": "dn",
+  "dir": "up",
   "note": "Futures are an indicator of early mood, not a forecast. Readings differed slightly between sources."
  },
  "last": {
@@ -42,40 +42,46 @@
  },
  "cues": [
   [
-   "dn",
+   "up",
+   "Dow futures",
+   "Dow futures rose about 0.3% and S&P 500 futures about 0.1%, Reuters reported at 5:27 AM ET",
+   "+0.3%"
+  ],
+  [
+   "fl",
    "Nasdaq 100 futures",
-   "Tech-heavy futures were lower, while Dow futures were close to flat",
-   "−0.5%"
+   "Tech-heavy futures were close to flat after Tuesday's chip-led fall",
+   "+0.0%"
   ],
   [
    "fl",
    "US chip export bill",
-   "Trump stopped short of endorsing the bill barring licences for advanced AI chips to China, saying \"we'll see\" if he would sign it; he later told the Wall Street Journal it could harm the US chips industry, Reuters reported",
+   "The House passed the bill on Monday; Trump told the Wall Street Journal only sales of Nvidia's Blackwell and future top chips to China should be curbed, Reuters reported",
    "Pending"
+  ],
+  [
+   "up",
+   "Rare earths",
+   "Reuters reported China is weighing broad new restrictions on rare-earth exports; US-listed rare-earth miners rose in pre-market trade",
+   "Report"
+  ],
+  [
+   "dn",
+   "Crude oil",
+   "Oil fell after a five-day gain, as Trump said he had no immediate plans to resume strikes on Iran; Brent was down about 2.6%",
+   "−2.6%"
+  ],
+  [
+   "fl",
+   "US 10-year yield",
+   "The 10-year Treasury yield was near 5.0%; markets largely price a 25-basis-point Fed rate hike in January, per CME Group data",
+   "About 5.0%"
   ],
   [
    "up",
    "Asia",
    "MSCI's Asia-Pacific index gained 0.36% in early trade; Kospi rose more than 1%, Hang Seng 1.8% and Nikkei slipped 0.4%, Reuters reported",
    "+0.36%"
-  ],
-  [
-   "up",
-   "US 10-year yield",
-   "The 10-year Treasury yield was about 5.0%, little changed",
-   "5.03%"
-  ],
-  [
-   "dn",
-   "Crude oil",
-   "Brent and WTI eased after a jump of more than 3% on Tuesday on attacks on Middle East energy sites",
-   "−0.5%"
-  ],
-  [
-   "dn",
-   "Gold",
-   "Spot gold edged lower as yields stayed high",
-   "−0.4%"
   ]
  ],
  "sectors": [
@@ -93,6 +99,23 @@
      "After close",
      "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html",
      "Full-year revenue was $5.03B and diluted EPS $3.06, versus $6.24B and $6.15 a year earlier."
+    ]
+   ]
+  },
+  {
+   "name": "Deals and mergers",
+   "count": "1 company",
+   "cue": "A large chip-purchase plan was reported but not confirmed.",
+   "stocks": [
+    [
+     "Nvidia",
+     "NVDA",
+     null,
+     "Media report",
+     "The New York Times reported SpaceX is on track to buy about $250B of Nvidia chips next year; no party has confirmed the figure, according to Reuters.",
+     "Pre-market",
+     "https://kfgo.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/",
+     "Reports say; not confirmed by either company."
     ]
    ]
   },
@@ -116,9 +139,9 @@
      "HUBG",
      null,
      "Media report",
-     "Said Ernst & Young will not stand for reappointment as its 2026 auditor; the company has received a Nasdaq notice over late financial reports and asked for until Feb. 26 to comply.",
+     "Said Ernst & Young will not stand for reappointment as its 2026 auditor, citing governance and board-independence uncertainty; the company has also received a Nasdaq notice over late financial reports and asked for until Feb. 26 to comply.",
      "After close",
-     "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "https://www.investing.com/news/stock-market-news/anthropic-climbs-premarket-chevron-exxonmobil-tick-lower-5102253",
      "The announcement came at about 4:34 PM ET (3:04 AM IST Wed)."
     ]
    ]
@@ -142,8 +165,8 @@
   }
  ],
  "explainer": {
-  "term": "What is a share buyback?",
-  "text": "A share buyback, or repurchase, is when a company uses its own cash to buy back some of its shares from the market. It reduces the number of shares outstanding. Companies announce a maximum amount, and they may buy less over time."
+  "term": "What is PCE inflation?",
+  "text": "PCE stands for personal consumption expenditures. The PCE price index tracks how much prices paid by US households change over time, and the Federal Reserve follows it closely. Core PCE leaves out food and energy, which swing a lot from month to month."
  },
  "timeline": [
   [
@@ -153,13 +176,18 @@
   ],
   [
    "8:30 AM ET (7:00 PM IST)",
-   "Q3 GDP (third estimate) and November PCE",
-   "The government releases the third estimate of third-quarter GDP and November personal income and outlays, which includes the PCE price index."
+   "November PCE inflation, Q3 GDP and jobless claims",
+   "Economists expected PCE prices up 3.7% from a year earlier (core 3.3% to 3.4%) and Q3 GDP confirmed at 4.3% annualised."
   ],
   [
    "9:30 AM ET (8:00 PM IST)",
    "US stock market opens",
    "Regular trading begins."
+  ],
+  [
+   "After the close",
+   "Earnings after the close: none from major companies confirmed",
+   "No large company with an after-close report today was confirmed in our check."
   ],
   [
    "Thu 1:00 PM ET (11:30 PM IST)",
@@ -174,16 +202,20 @@
  ],
  "sources": [
   [
+   "Reuters via KFGO: US stock futures steady before inflation data",
+   "https://kfgo.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+  ],
+  [
+   "Investing.com: Anthropic climbs premarket; Chevron, ExxonMobil tick lower",
+   "https://www.investing.com/news/stock-market-news/anthropic-climbs-premarket-chevron-exxonmobil-tick-lower-5102253"
+  ],
+  [
    "Yahoo Finance: KB Home reports 2026 fourth quarter and full year results",
    "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html"
   ],
   [
    "Yahoo Finance: How major US stock indexes fared Tuesday 12/22/2026",
    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
-  ],
-  [
-   "Stock Titan: Stock Market Today, Dec. 22, 2026",
-   "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
   ],
   [
    "Stock Titan: Company news, Dec. 22, 2026",
@@ -194,8 +226,8 @@
    "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html"
   ],
   [
-   "ABC News Australia: Markets live, Dec. 23",
-   "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+   "Invezz: Dow futures ahead of PCE data",
+   "https://invezz.com/nz/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens"
   ]
  ]
 }
