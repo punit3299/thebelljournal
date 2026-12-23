@@ -1,99 +1,104 @@
 {
  "format": "news",
  "market": "in",
- "date": "2026-12-22",
- "session_label": "Tue 22 Dec session",
- "prepared": "7:56 AM IST · updated 10:12 AM IST",
- "headline": "Wall Street gains again after Nifty's 0.65% Monday fall",
- "lede": "US stocks rose for a fourth straight session on Monday (S&P 500 +0.7%) while Indian shares fell, with the Nifty 50 down 0.65% and PSU banks the weakest sector. Overnight, Cholamandalam Investment launched a QIP of up to ₹5,000 crore, BEML disclosed a ₹284.17 crore defence order and Lupin received a US FDA approval.",
+ "date": "2026-12-23",
+ "session_label": "Wed 23 Dec session",
+ "prepared": "7:57 AM IST",
+ "headline": "Nifty slips for a second day; oil rallies, Wall Street falls",
+ "lede": "Indian shares fell for a second session on Tuesday, with the Nifty 50 down 0.38% and the Sensex down 0.54%, and US stocks also ended lower overnight. Since the close, Vedanta Aluminium Metal approved a buyback, L&T agreed to buy out its Mitsubishi partners in two power joint ventures and BLS International approved a preferential issue.",
  "glance": [
-  "Sensex fell 0.45% and Nifty 50 fell 0.65% on Monday; Nifty Midcap 100 −1.29%, Smallcap 100 −0.91%.",
-  "US stocks rose on Monday (Dow +0.5%, S&P 500 +0.7%, Nasdaq +0.5%); Brent rose 0.7% and the US 10-year yield rose to 5.01%.",
-  "Cholamandalam Investment launched a QIP of up to ₹5,000 cr; BEML disclosed a ₹284.17 cr Ministry of Defence order.",
-  "Lupin received US FDA approval for generic vortioxetine tablets; HCLTech won a multi-year deal from a Sweden-based vehicle maker.",
-  "Today: Sagar Defence Engineering's ₹3,409.50 cr IPO and three other issues open for bidding."
+  "Nifty 50 fell 0.38% and Sensex 0.54% on Tuesday; Nifty Midcap fell 0.6% and Smallcap 1.1% (bbntimes).",
+  "S&P 500 fell 0.4% and Nasdaq 1.1% overnight; Kospi rose 1.9% and Nikkei fell 0.45% this morning (The Reader).",
+  "Vedanta Aluminium Metal approved a ₹3,400 cr buyback; L&T agreed to buy the remaining 49% in two Mitsubishi joint ventures for ₹661.50 cr.",
+  "BLS International approved a preferential issue of up to ₹975 cr; Dr Reddy's received a USFDA action letter on its Hyderabad biologics plant.",
+  "Today: Sagar Defence Engineering, Supreet Chemicals, Krishna Buildspace and Maharaja Polyfab IPOs are open for bidding."
  ],
  "signal": {
   "label": "GIFT Nifty · after 7:30 AM IST",
   "value": "—",
-  "change": "vs Nifty's Monday close",
+  "change": "vs Nifty's Tuesday close",
   "dir": "",
-  "note": "No GIFT Nifty reading from 7:30 AM IST or later could be confirmed from a news outlet before publishing. GIFT Nifty trades before India opens and is an indicator of the opening level, not a forecast for the day."
+  "note": "No GIFT Nifty reading from 7:30 AM IST or later could be confirmed from a news outlet before publishing; a 7:03 AM IST report from The Reader said GIFT Nifty pointed to a cautious start. GIFT Nifty is an indicator of the opening level, not a forecast for the day."
  },
  "last": {
-  "label": "Last session · 21 Dec",
+  "label": "Last session · 22 Dec",
   "rows": [
-   ["Nifty 50", "−0.65%", "dn"],
-   ["Sensex", "−0.45%", "dn"]
+   ["Nifty 50", "−0.38%", "dn"],
+   ["Sensex", "−0.54%", "dn"]
   ]
  },
  "cues": [
-  ["up", "US stocks (Mon)", "Dow +0.5%, S&P 500 +0.7% (fourth straight gain), Nasdaq +0.5% (AP)", "S&P 500 +0.7%"],
-  ["up", "Brent crude", "Settled 0.7% higher on Monday (AP)", "+0.7%"],
-  ["up", "US 10-year yield", "Rose to 5.01% from 4.98% on Friday (AP)", "5.01%"],
-  ["dn", "Indian shares (Mon)", "Sensex −0.45% and Nifty −0.65%; rising crude and a firm US dollar cited as headwinds (Nation Press)", "Nifty −0.65%"],
-  ["dn", "Broader market (Mon)", "Nifty Midcap 100 fell 1.29% and Smallcap 100 fell 0.91% (Nation Press)", "Midcap −1.29%"],
-  ["dn", "Sectors (Mon)", "PSU banks were the worst-performing sector index; pharma and healthcare also fell (Nation Press)", "PSU banks lowest"]
+  ["dn", "US stocks (Tue)", "S&P 500 fell 0.4% and Nasdaq Composite 1.1%; the Dow ended slightly lower (The Reader)", "Nasdaq −1.1%"],
+  ["fl", "Asia (Wed)", "Kospi rose 1.9% while Japan's Nikkei fell 0.45% (The Reader)", "Kospi +1.9%"],
+  ["up", "Oil", "A 7 AM IST market report headlined that oil rallied about 3% (The Reader)", "Oil up"],
+  ["dn", "Indian shares (Tue)", "Sensex fell 0.54% and Nifty 50 fell 0.38%, a second straight loss; the Sensex was down over 1,000 points at one stage before recovering more than half (bbntimes)", "Nifty −0.38%"],
+  ["dn", "Broader market (Tue)", "Nifty Midcap fell 0.6% and Smallcap 1.1%; Nifty Media was the weakest sector index, down 2.4% (bbntimes)", "Smallcap −1.1%"],
+  ["dn", "Rupee (Tue)", "Closed 40 paise weaker, about 0.4% (bbntimes)", "−0.4%"],
+  ["dn", "Foreign investors", "Foreign institutions sold about ₹9,430 cr of Indian equities on 21 Dec, mostly GQG Partners' sale of Adani Enterprises shares (bbntimes)", "−₹9,430 cr"],
+  ["fl", "SEBI tenure norms", "SEBI capped managing directors of exchanges, clearing corporations and depositories at 8 years in one institution and 12 years across institutions (The Reader)", "8 / 12 years"]
  ],
  "sectors": [
   {
-   "name": "Fund raising",
-   "count": "1 company",
-   "cue": "A capital raise launched after Monday's close.",
+   "name": "Deals and stake sales",
+   "count": "2 companies",
+   "cue": "An acquisition of joint-venture stakes and an institutional block purchase.",
    "stocks": [
-    ["Cholamandalam Investment and Finance", "CHOLAFIN", null, "Media report", "Launched a QIP of up to ₹5,000 cr: equity of up to ₹3,000 cr (up to 17.34 million shares, about 2.02% of pre-issue equity) and convertible debentures of ₹2,000 cr including a ₹1,000 cr greenshoe option.", "After close", "https://www.business-standard.com/companies/news/cholamandalam-investment-and-finance-launches-qip-to-raise-5-000-crore-126122101394_1.html", "Stated uses: strengthening the capital base, improving the capital adequacy ratio and long-term funding needs."]
+    ["Larsen & Toubro", "LT", null, "Media report", "Signed agreements on Tuesday to buy the remaining 49% of L&T-MHI Power Boilers and L&T-MHI Power Turbine Generators from Mitsubishi Heavy Industries and Mitsubishi Electric for ₹661.50 cr in cash; both become wholly owned subsidiaries.", "Overnight", "https://www.airnews.in/articles/36f251f4e7-larsen-toubro-clears-661-50-crore-buyout-to-take-full-control-of-mhi-power-joint-ventures", "Completion is expected by 31 Mar 2027, subject to closing conditions; part of the payment is deferred."],
+    ["Syrma SGS Technology", "SYRMA", null, "Media report", "SBI Mutual Fund bought about 44.03 lakh shares, worth about ₹711 cr, in NSE block deals on Tuesday; sellers included four individual shareholders and Modern Die Casting LLP.", "Overnight", "https://thereader.ai/news/market/stocks-in-news-nse-bse-lt-vedanta-aluminium-jio-financial-maruti-suzuki-can-fin-homes-and-bls-international-6b2b1ec340a2119f6944d631", "The deal took place during Tuesday's session."]
    ]
   },
   {
-   "name": "Order wins",
+   "name": "Board approvals and buybacks",
    "count": "2 companies",
-   "cue": "A defence supply order and an IT services deal disclosed since Monday's close.",
+   "cue": "A buyback and an interim dividend with record dates next week.",
    "stocks": [
-    ["BEML", "BEML", null, "Media report", "Disclosed an order of about ₹284.17 cr from the Ministry of Defence to supply HMV 8x8 heavy mobility vehicles, under SEBI Regulation 30.", "After close", "https://www.northblocksouthblock.com/ministry-of-defence-beml-bags-%E2%82%B9284-17-cr-defence-contract-for-8x8-heavy-mobility-vehicles/", "The report does not state the delivery timeline."],
-    ["HCL Technologies", "HCLTECH", null, "Media report", "Won a multi-year deal from a Sweden-based commercial vehicle maker for application managed services and AI-led site reliability engineering.", "After close", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/", "Deal value was not disclosed."]
+    ["Vedanta Aluminium Metal", "VAML", null, "Media report", "The board approved a buyback of up to ₹3,400 cr, covering up to 8 crore shares or about 2.05% of paid-up equity, via a tender offer; the record date is 29 Dec.", "Overnight", "https://thereader.ai/news/market/stocks-in-news-nse-bse-lt-vedanta-aluminium-jio-financial-maruti-suzuki-can-fin-homes-and-bls-international-6b2b1ec340a2119f6944d631", "Board approval was on 22 Dec; it is the company's first buyback since listing."],
+    ["Can Fin Homes", "CANFINHOME", null, "Media report", "Declared an interim dividend for FY27 equal to 425% of face value; the record date is 29 Dec and payment is due by 20 Jan.", "Overnight", "https://thereader.ai/news/market/stocks-in-news-nse-bse-lt-vedanta-aluminium-jio-financial-maruti-suzuki-can-fin-homes-and-bls-international-6b2b1ec340a2119f6944d631", ""]
+   ]
+  },
+  {
+   "name": "Fund raising",
+   "count": "1 company",
+   "cue": "A preferential issue approved after Tuesday's close.",
+   "stocks": [
+    ["BLS International Services", "BLSE", null, "Media report", "The board approved raising up to ₹975 cr through a preferential issue: up to ₹645 cr of fully convertible warrants and up to ₹330 cr of optionally convertible debentures; promoter Diwakar Aggarwal proposes to take up warrants worth up to ₹160 cr.", "After close", "https://www.equitybulls.com/news/381075/bls-international-board-approves-fundraise-up-975-crore", "The issue needs shareholder and regulatory approvals; an EGM is scheduled for 15 Jan 2027."]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "7 companies",
-   "cue": "Regulatory, management, legal and security disclosures from Monday or over the weekend. Three items were added after the open; all were public before it.",
+   "count": "2 companies",
+   "cue": "A regulatory letter and a supply disruption disclosed since Tuesday's close or during the day.",
    "stocks": [
-    ["Lupin", "LUPIN", null, "Media report", "Received US FDA approval for generic vortioxetine tablets (5, 10, 15 and 20 mg), a generic of Takeda's Trintellix; the company is eligible for 180 days of shared generic exclusivity.", "After close", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/", ""],
-    ["Narayana Hrudayalaya", "NH", null, "Media report", "Viren Prasad Shetty resigned as Executive Vice Chairman and Whole-time Director effective 18 Dec; he continues as a non-executive, non-independent director from 19 Dec.", "Weekend", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/", "The filing dates from 18 Dec."],
-    ["Welspun Corp", "WELCORP", null, "Media report", "Made a precautionary disclosure of a cyber incident at group shared-services firm Welspun Transformation Services; the company says it appears limited to one segregated file server, with no disruption to operations. CERT-In has been notified.", "After close", "https://www.equitybulls.com/news/381024/welspun-group-reports-cyber-security-incident-shared", "Welspun Living and Welspun Enterprises made similar disclosures; the data accessed mainly concerns employees."],
-    ["Welspun Living", "WELSPUNLIV", null, "Media report", "Disclosed the same incident at Welspun Transformation Services; operations are reported unaffected and the investigation is ongoing.", "After close", "https://www.equitybulls.com/news/381024/welspun-group-reports-cyber-security-incident-shared", ""],
-    ["Vikran Engineering", "VIKRAN", null, "Media report", "The board approved plans to take stakes of up to 74% or 100% in five power transmission project companies, each only if it wins the tender. It also named Vipul Markhedkar whole-time director and Ajay Vyas independent director.", "After close", "https://businessupturn.com/business/vikran-engineering-s-board-approves-key-appointments-and-potential-acquisitions/", "These are planned bids, not awarded projects; the director appointments need shareholder approval."],
-    ["IIFL Finance", "IIFL", null, "Media report", "Reports say the Bombay High Court stayed proceedings on a proposed income tax penalty of ₹9,292 cr, which relates to alleged cash repayments of gold loans above the legal limit.", "Monday", "https://www.thehawk.in/news/economy-and-business/banking/iifl-finance-shares-plunge-over-12-pc-amid-rs-9292-crore-income-tax-penalty-concerns", "The show-cause notice covers assessment years 2019-20 to 2025-26; no penalty has been imposed."],
-    ["Zaggle Prepaid Ocean Services", "ZAGGLE", null, "Media report", "Signed a one-year agreement to provide its Zaggle Save employee expense platform to Bajaj Capital.", "Monday", "https://businessupturn.com/business/zaggle-prepaid-ocean-services-signs-agreement-with-bajaj-capital/", "The value was not disclosed; fees depend on active users and spending."]
+    ["Dr. Reddy's Laboratories", "DRREDDY", null, "Media report", "Received a USFDA post-application action letter dated 22 Dec after a pre-license inspection of its biologics facility at Bachupally, Hyderabad; the company says it does not affect any currently approved or pipeline products.", "After close", "https://businessupturn.com/business/dr-reddys-laboratories-receives-usfda-post-application-action-letter/", "On 19 Dec the company disclosed a USFDA complete response letter for its abatacept biosimilar."],
+    ["Maruti Suzuki India", "MARUTI", null, "Media report", "Said a fire on 12 Dec at supplier Krishna Maruti's plant in Manesar could cut FY27 car production by up to about 35,000 units, roughly 1.2% of annual capacity.", "Overnight", "https://www.thehawk.in/news/states-and-uts/haryana/maruti-suzuki-car-output-to-dip-by-35000-units-in-fy27-due-to-fire-at-suppliers-factory", "The company is working with the supplier to restore component supplies; it reported no injuries."]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a QIP?",
-  "text": "A qualified institutional placement (QIP) lets a listed company raise money by selling shares or convertible securities only to large institutional investors, without a full public offer. SEBI rules set a floor for the issue price, and the company files the details with the exchanges. The issue adds to the company's share count, which is why filings state the shares as a % of existing equity."
+  "term": "What is a buyback tender offer?",
+  "text": "In a tender offer buyback, a company invites its shareholders to offer shares for purchase at a fixed price, up to a stated number of shares. Only shareholders on the record date are eligible, and the filing states the total size and the number of shares as a % of paid-up equity. Shares are accepted in proportion if more are offered than the company plans to buy."
  },
  "timeline": [
   ["9:15 AM", "Market opens", "Regular trading runs until 3:30 PM."],
-  ["Today", "IPOs open for bidding", "Sagar Defence Engineering (₹3,409.50 cr), Supreet Chemicals (₹400 cr), Krishna Buildspace (up to ₹135 cr) and SME issue Maharaja Polyfab (₹47.47 cr); all close 24 Dec."],
-  ["23 Dec", "SME IPOs close", "Ecofuel Systems India (₹64.83 cr) and Neptune Holidays (₹33.18 cr) close for bidding."],
-  ["28 Dec", "Allotment", "Allotment is due for the mainboard issues and Maharaja Polyfab."],
-  ["30 Dec", "Tentative listing", "Sagar Defence, Supreet Chemicals, Krishna Buildspace and Maharaja Polyfab are scheduled to list."]
+  ["Today", "IPOs open for bidding", "Sagar Defence Engineering (about ₹3,409 cr), Supreet Chemicals (₹400 cr), Krishna Buildspace (about ₹135 cr) and SME issue Maharaja Polyfab (₹47.47 cr); all close 24 Dec."],
+  ["Today", "SME IPOs close", "Ecofuel Systems India (₹64.83 cr) and Neptune Holidays (₹33.18 cr) close for bidding."],
+  ["24 Dec", "Mainboard IPOs close", "Sagar Defence, Supreet Chemicals and Krishna Buildspace bidding ends."],
+  ["25 Dec", "Market holiday", "NSE and BSE are closed for Christmas."],
+  ["29 Dec", "Record dates", "Vedanta Aluminium Metal buyback and Can Fin Homes interim dividend."]
  ],
  "tips": [
-  "A QIP adds shares to the company; read the size as a % of existing equity in the filing.",
-  "An order announcement is a company's own disclosure; delivery timelines and margins are often not stated.",
-  "A precautionary cyber disclosure is an early report; companies usually update it as investigations progress."
+  "A buyback filing states its size as a % of paid-up equity; check that figure rather than the rupee total alone.",
+  "A preferential issue needs shareholder and regulatory approvals, so the filing date is not the completion date.",
+  "A regulator's action letter is a stage in a process; the company's own statement says what it does and does not affect."
  ],
  "sources": [
-  ["AP via CMG Plus – The closing bell, 21 Dec", "https://www.cmg-plus.com/2026/12/21/20158/"],
-  ["Nation Press – Sensex, Nifty close, 21 Dec", "https://www.nationpress.com/business/sensex-sinks-377-as-psu-banks-pharma-drag"],
-  ["Business Standard – Cholamandalam QIP, 21 Dec", "https://www.business-standard.com/companies/news/cholamandalam-investment-and-finance-launches-qip-to-raise-5-000-crore-126122101394_1.html"],
-  ["North Block South Block – BEML order, 21 Dec", "https://www.northblocksouthblock.com/ministry-of-defence-beml-bags-%E2%82%B9284-17-cr-defence-contract-for-8x8-heavy-mobility-vehicles/"],
-  ["10BM News – Company announcements, 21 Dec", "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/"],
-  ["Equitybulls – Welspun cyber incident, 21 Dec", "https://www.equitybulls.com/news/381024/welspun-group-reports-cyber-security-incident-shared"],
-  ["Business Upturn – Vikran Engineering board meeting, 21 Dec", "https://businessupturn.com/business/vikran-engineering-s-board-approves-key-appointments-and-potential-acquisitions/"],
-  ["The Hawk (IANS) – IIFL Finance tax notice, 21 Dec", "https://www.thehawk.in/news/economy-and-business/banking/iifl-finance-shares-plunge-over-12-pc-amid-rs-9292-crore-income-tax-penalty-concerns"],
-  ["Business Upturn – Zaggle and Bajaj Capital, 21 Dec", "https://businessupturn.com/business/zaggle-prepaid-ocean-services-signs-agreement-with-bajaj-capital/"],
-  ["ETV Bharat – IPOs this week", "https://www.etvbharat.com/en/business/sagar-defense-engineering-ipo-krishna-buildspace-ipo-supreet-chemicals-ipo-ecofuel-systems-ipo-neptune-holidays-ipo-maharaja-polyfab-ipo-enn26122102163"]
+  ["bbntimes – Sensex and Nifty close, 22 Dec", "https://www.bbntimes.com/global-economy/bse-sensex-falls-446-points-to-82-831-as-oil-and-us-yields-weigh"],
+  ["The Reader – GIFT Nifty, Asia and US close, 23 Dec", "https://thereader.ai/news/market/live-gift-nifty-signals-cautious-start-as-oil-rallies-3-kospi-jumps-2-6b2b255807b7024231ea2dcb"],
+  ["The Reader – Stocks in news, 23 Dec", "https://thereader.ai/news/market/stocks-in-news-nse-bse-lt-vedanta-aluminium-jio-financial-maruti-suzuki-can-fin-homes-and-bls-international-6b2b1ec340a2119f6944d631"],
+  ["Airnews – L&T buyout of MHI power joint ventures, 22 Dec", "https://www.airnews.in/articles/36f251f4e7-larsen-toubro-clears-661-50-crore-buyout-to-take-full-control-of-mhi-power-joint-ventures"],
+  ["Equitybulls – BLS International fundraise, 22 Dec", "https://www.equitybulls.com/news/381075/bls-international-board-approves-fundraise-up-975-crore"],
+  ["Business Upturn – Dr. Reddy's USFDA letter, 22 Dec", "https://businessupturn.com/business/dr-reddys-laboratories-receives-usfda-post-application-action-letter/"],
+  ["The Hawk (IANS) – Maruti Suzuki supplier fire, 22 Dec", "https://www.thehawk.in/news/states-and-uts/haryana/maruti-suzuki-car-output-to-dip-by-35000-units-in-fy27-due-to-fire-at-suppliers-factory"],
+  ["Outlook Money – IPOs this week", "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-sagar-defence-supreet-chemicals-and-krishna-buildspace-among-six-ipos-issue"]
  ]
 }
