@@ -1,42 +1,42 @@
 {
  "format": "news",
  "market": "us",
- "date": "2026-12-22",
- "session_label": "Tue 22 Dec session",
- "prepared": "8:34 AM ET (7:04 PM IST)",
- "headline": "US chip export bill pulls Nasdaq futures lower before the open",
- "lede": "US stock futures were mixed early Tuesday, with Nasdaq 100 futures down about 1% and Dow futures slightly higher after Congress sent a chip export-control bill to the President. Company news includes an FDA approval for Gilead's multiple myeloma cell therapy, a dividend suspension at FMC and an activist stake in Amrize.",
+ "date": "2026-12-23",
+ "session_label": "Wed 23 Dec session",
+ "prepared": "Early edition · 3:23 AM ET (1:53 PM IST)",
+ "headline": "US futures slip as chip bill doubts and PCE data loom",
+ "lede": "US stock futures were lower overnight after Tuesday's drop in chip stocks, while President Trump said \"we'll see\" when asked if he would sign the chip export bill. Company news so far includes KB Home's quarterly results and a $375M share repurchase from BWX Technologies; GDP and PCE inflation data are due at 8:30 AM ET.",
  "glance": [
-  "S&P 500 futures were down about 0.3% and Nasdaq 100 futures about 1% in early trading; Dow futures were up about 0.2%.",
-  "Gilead and Kite won FDA accelerated approval for Zenddmya, a CAR T therapy for multiple myeloma; FMC suspended its dividend.",
-  "The House passed the Export Controls Modernization Act 331–0 on Monday; ASML said the vote itself does not change its operations immediately.",
-  "Paychex reports before the open and KB Home after the close; US consumer confidence is due at 10:00 AM ET (8:30 PM IST).",
-  "US markets close early at 1:00 PM ET (11:30 PM IST) on Thursday."
+  "S&P 500 futures were down about 0.2% and Nasdaq 100 futures about 0.5% around midnight ET; readings differed slightly between sources.",
+  "KB Home reported lower fourth-quarter revenue and orders after the close; BWX Technologies announced a $375M share repurchase.",
+  "Q3 GDP (third estimate) and November PCE inflation are due at 8:30 AM ET (7:00 PM IST).",
+  "US markets close early at 1:00 PM ET (11:30 PM IST) on Thursday and are shut on Friday.",
+  "This is the early edition; the full edition follows before the open, at about 8:36 AM ET (7:06 PM IST)."
  ],
  "signal": {
-  "label": "S&P 500 futures · early Tuesday ET",
-  "value": "−0.3%",
-  "change": "vs Monday's close",
+  "label": "S&P 500 futures · about 12:00 AM ET",
+  "value": "−0.2%",
+  "change": "vs Tuesday's close",
   "dir": "dn",
   "note": "Futures are an indicator of early mood, not a forecast. Readings differed slightly between sources."
  },
  "last": {
-  "label": "Last session · Mon 21 Dec",
+  "label": "Last session · Tue 22 Dec",
   "rows": [
    [
     "S&P 500",
-    "+0.66%",
-    "up"
+    "−0.42%",
+    "dn"
    ],
    [
     "Nasdaq Composite",
-    "+0.52%",
-    "up"
+    "−1.08%",
+    "dn"
    ],
    [
     "Dow Jones",
-    "+0.45%",
-    "up"
+    "−0.04%",
+    "dn"
    ]
   ]
  },
@@ -44,211 +44,122 @@
   [
    "dn",
    "Nasdaq 100 futures",
-   "Tech-heavy futures were lower, while Dow futures were slightly higher",
-   "−1.0%"
+   "Tech-heavy futures were lower, while Dow futures were close to flat",
+   "−0.5%"
   ],
   [
-   "dn",
+   "fl",
    "US chip export bill",
-   "Congress sent a bill barring licences for the most powerful AI chips to China and requiring licences for key chipmaking tools to the President; the House vote was 331–0",
-   "Passed"
+   "Trump stopped short of endorsing the bill barring licences for advanced AI chips to China, saying \"we'll see\" if he would sign it; he later told the Wall Street Journal it could harm the US chips industry, Reuters reported",
+   "Pending"
   ],
   [
-   "dn",
+   "up",
    "Asia",
-   "South Korea's Kospi fell about 2% and SK Hynix lost more than 3%, Reuters reported",
-   "−2% Kospi"
+   "MSCI's Asia-Pacific index gained 0.36% in early trade; Kospi rose more than 1%, Hang Seng 1.8% and Nikkei slipped 0.4%, Reuters reported",
+   "+0.36%"
   ],
   [
    "up",
    "US 10-year yield",
-   "The 10-year yield was about 5.01% and the 2-year about 4.86%; markets priced a high chance of a Fed rate hike after the January meeting (CME FedWatch)",
-   "5.01%"
+   "The 10-year Treasury yield was about 5.0%, little changed",
+   "5.03%"
   ],
   [
-   "up",
+   "dn",
    "Crude oil",
-   "WTI crude was higher in early trade",
-   "+0.8%"
+   "Brent and WTI eased after a jump of more than 3% on Tuesday on attacks on Middle East energy sites",
+   "−0.5%"
   ],
   [
    "dn",
    "Gold",
-   "Gold fell as yields stayed high",
-   "−0.9%"
-  ],
-  [
-   "fl",
-   "Bitcoin",
-   "Bitcoin was little changed",
-   "+0.2%"
-  ],
-  [
-   "fl",
-   "US tariff policy",
-   "A 100% Section 232 tariff on imported anthracite coal takes effect at 12:01 AM ET on Jan. 11",
-   "Jan 11"
+   "Spot gold edged lower as yields stayed high",
+   "−0.4%"
   ]
  ],
  "sectors": [
   {
    "name": "Earnings",
    "count": "1 company",
-   "cue": "Paychex reports fiscal second-quarter results before the open today.",
+   "cue": "A homebuilder reported fiscal fourth-quarter results after the close.",
    "stocks": [
     [
-     "Paychex",
-     "PAYX",
+     "KB Home",
+     "KBH",
      null,
      "Company release",
-     "Scheduled to report fiscal second-quarter results before the open today; its call is at 9:30 AM ET (8:00 PM IST).",
-     "Pre-market",
-     "https://finviz.com/news/431232/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-call-on-december-22-2026",
-     "Analysts expected EPS of about $1.27 to $1.29 on revenue of about $1.62B, per previews."
-    ]
-   ]
-  },
-  {
-   "name": "Deals and mergers",
-   "count": "1 company",
-   "cue": "A software deal in exclusive talks.",
-   "stocks": [
-    [
-     "SAP",
-     "SAP",
-     null,
-     "Media report",
-     "Entered exclusive negotiations to acquire Pigment, an AI planning platform, Benzinga reported.",
-     "Pre-market",
-     "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus",
-     "Exclusive negotiations are not a signed agreement; terms were not stated."
+     "Fourth-quarter revenue fell 9% to $1.54B and diluted EPS was $1.07, down from $1.55; net orders fell 24% and housing gross margin was 14.1%, down from 17.0%. For the first quarter it guided to 2,000–2,100 home deliveries and housing revenue of $900M–$950M, and said the first quarter should be the low point of the year.",
+     "After close",
+     "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html",
+     "Full-year revenue was $5.03B and diluted EPS $3.06, versus $6.24B and $6.15 a year earlier."
     ]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "5 companies",
-   "cue": "A dividend suspension, a NASA contract and a CEO exit announced after the close, and an activist stake disclosed pre-market.",
+   "count": "2 companies",
+   "cue": "A share repurchase and an auditor change after the close.",
    "stocks": [
     [
-     "FMC",
-     "FMC",
+     "BWX Technologies",
+     "BWXT",
      null,
      "Company release",
-     "Suspended its quarterly dividend, amended credit agreement covenants and withdrew its 2026 free cash flow outlook; it reaffirmed its fourth-quarter adjusted EBITDA outlook of $210M to $230M.",
+     "Announced a $375M share repurchase at about 4:10 PM ET (2:40 AM IST Wed).",
      "After close",
-     "https://www.prnewswire.com/news-releases/fmc-corporation-suspends-quarterly-dividend-to-reinforce-liquidity-reaffirms-fourth-quarter-2026-adjusted-ebitda-outlook-302973183.html",
-     "The company says the suspension conserves about $50M a year and that the cash flow change is largely a shift of cash from 2026 to 2027."
-    ],
-    [
-     "Voyager Technologies",
-     "VOYG",
-     null,
-     "Company release",
-     "Awarded NASA's next Moon Base lunar mission, a lander flight worth about $160M; it also won a contract supporting Max Space's lunar habitat work for NASA.",
-     "After close",
-     "https://finance.yahoo.com/technology/articles/voyager-awarded-next-nasa-moon-224600276.html",
-     "The value of the Max Space-related contract was not disclosed."
-    ],
-    [
-     "Gilead Sciences",
-     "GILD",
-     null,
-     "Company release",
-     "The FDA granted accelerated approval to Zenddmya (anito-cel), a single-infusion CAR T-cell therapy from Gilead and Kite for adults with relapsed or refractory multiple myeloma after at least three prior lines of therapy.",
-     "Pre-market",
-     "https://financialcontent.com/article/bizwire-2026-12-22-fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma",
-     "The approval rests on the Phase 2 iMMagine-1 study; Gilead completed its acquisition of Arcellx, the co-developer, earlier this year."
-    ],
-    [
-     "PowerFleet",
-     "AIOT",
-     null,
-     "Media report",
-     "CEO Steve Towe will step down effective Jan. 31, 2027; board member Eddie Capel becomes interim CEO while the company searches for a successor.",
-     "After close",
-     "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64365819/paychex-kb-home-and-3-stocks-to-watch-heading-into-tuesday",
+     "https://www.stocktitan.net/news/2026-12-22/",
      ""
     ],
     [
-     "Amrize",
-     "AMRZ",
+     "Hub Group",
+     "HUBG",
      null,
      "Media report",
-     "Activist investor Elliott Investment Management has disclosed a significant stake in the building-materials company, reports say.",
-     "Pre-market",
-     "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket",
-     "The Benzinga roundup, published 4:23 AM ET (2:53 PM IST), did not state the size of the stake."
+     "Said Ernst & Young will not stand for reappointment as its 2026 auditor; the company has received a Nasdaq notice over late financial reports and asked for until Feb. 26 to comply.",
+     "After close",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "The announcement came at about 4:34 PM ET (3:04 AM IST Wed)."
     ]
    ]
   },
   {
    "name": "Regulation and policy",
-   "count": "3 companies",
-   "cue": "An FDA approval, a US consumer-privacy lawsuit and a company statement on the chip export bill.",
+   "count": "1 company",
+   "cue": "An FDA approval announced after the close.",
    "stocks": [
     [
-     "Takeda",
-     "TAK",
+     "Viatris",
+     "VTRS",
      null,
-     "Media report",
-     "The FDA approved intravenous Entyvio (vedolizumab) for children aged 2 and older with moderately to severely active ulcerative colitis or Crohn's disease.",
+     "Company release",
+     "Announced FDA approval of Kladglo for acute pain at about 5:00 PM ET (3:30 AM IST Wed).",
      "After close",
-     "https://www.contemporarypediatrics.com/view/fda-approves-vedolizumab-for-pediatric-uc-and-crohn-disease",
-     "The subcutaneous form remains approved for adults only."
-    ],
-    [
-     "Roblox",
-     "RBLX",
-     null,
-     "Media report",
-     "The FTC, with Pennsylvania and Utah authorities, sued Roblox and its CEO in federal court in Utah, alleging it misled parents about child safety and collected children's data without verifiable parental consent; Roblox says it disagrees with the claims.",
-     "Overnight",
-     "https://www.benzinga.com/trading-ideas/movers/26/12/64367921/ftc-accuses-roblox-of-collecting-childrens-data-without-parental-consent",
-     "The suit was filed on Monday, Dec. 21."
-    ],
-    [
-     "ASML",
-     "ASML",
-     null,
-     "Media report",
-     "Said the US chip-equipment export bill could weaken its ability to service tools in China and speed up alternatives, and that the vote does not itself bring immediate changes to its operations; it reaffirmed plans to raise DUV immersion capacity by 30% in 2027.",
-     "Pre-market",
-     "https://www.benzinga.com/trading-ideas/movers/26/12/64366690/asml-warns-us-chip-restrictions-could-accelerate-chinas-push-for-alternatives",
-     "Benzinga published the story at 5:24 AM ET (3:54 PM IST)."
+     "https://www.stocktitan.net/news/2026-12-22/",
+     ""
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What are export controls?",
-  "text": "Export controls are government rules that limit which technologies can be sold to other countries. The bill sent to the President would bar licences for the most powerful AI chips to China and require licences for key chipmaking tools. A bill becomes law only once the President signs it."
+  "term": "What is a share buyback?",
+  "text": "A share buyback, or repurchase, is when a company uses its own cash to buy back some of its shares from the market. It reduces the number of shares outstanding. Companies announce a maximum amount, and they may buy less over time."
  },
  "timeline": [
   [
-   "Before the open",
-   "Paychex fiscal second-quarter results",
-   "The payroll-software company reports before the open; its call is at 9:30 AM ET (8:00 PM IST)."
+   "4:00 AM ET (2:30 PM IST Wed)",
+   "US pre-market trading opens",
+   "Trading before the regular session has fewer buyers and sellers."
+  ],
+  [
+   "8:30 AM ET (7:00 PM IST)",
+   "Q3 GDP (third estimate) and November PCE",
+   "The government releases the third estimate of third-quarter GDP and November personal income and outlays, which includes the PCE price index."
   ],
   [
    "9:30 AM ET (8:00 PM IST)",
    "US stock market opens",
-   "Regular trading begins; pre-market trading opened at 4:00 AM ET (2:30 PM IST)."
-  ],
-  [
-   "10:00 AM ET (8:30 PM IST)",
-   "US consumer confidence and Richmond Fed survey",
-   "The Conference Board's consumer confidence index and the Richmond Fed manufacturing survey are due."
-  ],
-  [
-   "5:00 PM ET (3:30 AM IST Wed)",
-   "Earnings after the close: KB Home",
-   "The homebuilder reports fiscal fourth-quarter results; its call is at 5:00 PM ET."
-  ],
-  [
-   "Wed 8:30 AM ET (7:00 PM IST)",
-   "PCE inflation report",
-   "The PCE report, the Fed's preferred inflation gauge, is due Wednesday."
+   "Regular trading begins."
   ],
   [
    "Thu 1:00 PM ET (11:30 PM IST)",
@@ -258,61 +169,33 @@
  ],
  "tips": [
   "Pre-market trading before 9:30 AM ET has fewer buyers and sellers, so prices can swing more than during regular hours.",
-  "A bill passed by Congress still needs the President's signature before it becomes law; the effect on companies depends on how rules are written afterwards.",
+  "A bill passed by Congress becomes law only after the President signs it, so its effect on companies depends on what happens next.",
   "For Indian investors in US shares, a change in the rupee-dollar rate changes the rupee value of holdings even if the share price does not move."
  ],
  "sources": [
   [
-   "Benzinga: Stock market today, futures mixed after tariff announcement",
-   "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
+   "Yahoo Finance: KB Home reports 2026 fourth quarter and full year results",
+   "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html"
   ],
   [
-   "Yahoo Finance: Stock market today, Dec. 22",
-   "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+   "Yahoo Finance: How major US stock indexes fared Tuesday 12/22/2026",
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
   ],
   [
-   "Stockanalysis: Chip stocks fall as House sends export bill to Trump",
-   "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
+   "Stock Titan: Stock Market Today, Dec. 22, 2026",
+   "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
   ],
   [
-   "Reuters via Business Standard: Asian shares drift as US chip curbs revive AI concerns",
-   "https://www.business-standard.com/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html"
+   "Stock Titan: Company news, Dec. 22, 2026",
+   "https://www.stocktitan.net/news/2026-12-22/"
   ],
   [
-   "Benzinga: Paychex, KB Home and 3 stocks heading into Tuesday",
-   "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64365819/paychex-kb-home-and-3-stocks-to-watch-heading-into-tuesday"
+   "Reuters via Yahoo Finance: Asia stocks edge higher as Trump casts doubt on chip curbs",
+   "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html"
   ],
   [
-   "Benzinga: Amrize and 19 other stocks moving pre-market",
-   "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket"
-  ],
-  [
-   "Benzinga: ASML warns on US chip restrictions",
-   "https://www.benzinga.com/trading-ideas/movers/26/12/64366690/asml-warns-us-chip-restrictions-could-accelerate-chinas-push-for-alternatives"
-  ],
-  [
-   "Benzinga: FTC accuses Roblox of collecting children's data",
-   "https://www.benzinga.com/trading-ideas/movers/26/12/64367921/ftc-accuses-roblox-of-collecting-childrens-data-without-parental-consent"
-  ],
-  [
-   "PR Newswire: FMC suspends quarterly dividend",
-   "https://www.prnewswire.com/news-releases/fmc-corporation-suspends-quarterly-dividend-to-reinforce-liquidity-reaffirms-fourth-quarter-2026-adjusted-ebitda-outlook-302973183.html"
-  ],
-  [
-   "Yahoo Finance: Voyager awarded next NASA Moon Base lunar mission",
-   "https://finance.yahoo.com/technology/articles/voyager-awarded-next-nasa-moon-224600276.html"
-  ],
-  [
-   "Business Wire: FDA approves Zenddmya (anito-cel)",
-   "https://financialcontent.com/article/bizwire-2026-12-22-fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
-  ],
-  [
-   "Contemporary Pediatrics: FDA approves vedolizumab for pediatric UC and Crohn disease",
-   "https://www.contemporarypediatrics.com/view/fda-approves-vedolizumab-for-pediatric-uc-and-crohn-disease"
-  ],
-  [
-   "Stock Titan: Earnings calendar, week of Dec. 21",
-   "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+   "ABC News Australia: Markets live, Dec. 23",
+   "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
   ]
  ]
 }
