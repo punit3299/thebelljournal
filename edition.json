@@ -3,13 +3,13 @@
  "market": "in",
  "date": "2026-12-23",
  "session_label": "Wed 23 Dec session",
- "prepared": "7:44 AM IST",
+ "prepared": "7:44 AM IST · updated 7:51 AM IST",
  "headline": "Nifty slips for a second day; oil rallies, Wall Street falls",
  "lede": "Indian shares fell for a second session on Tuesday, with the Nifty 50 down 0.38% and the Sensex down 0.54%, and US stocks also ended lower overnight. Since the close, Vedanta Aluminium Metal approved a buyback, L&T agreed to buy out its Mitsubishi partners in two power joint ventures and BLS International approved a preferential issue.",
  "glance": [
   "Nifty 50 fell 0.38% and Sensex 0.54% on Tuesday; Nifty Midcap fell 0.6% and Smallcap 1.1% (bbntimes).",
   "S&P 500 fell 0.4% and Nasdaq 1.1% overnight; Kospi rose 1.9% and Nikkei fell 0.45% this morning (The Reader).",
-  "Vedanta Aluminium Metal approved a ₹3,400 cr buyback; L&T agreed to buy the remaining 49% in two Mitsubishi joint ventures for ₹661.50 cr.",
+  "Vedanta Aluminium Metal approved a ₹3,400 cr buyback; L&T agreed to buy the remaining 49% in two Mitsubishi joint ventures; Ion Exchange received a ₹199.20 cr Adani Power order.",
   "BLS International approved a preferential issue of up to ₹975 cr; Dr Reddy's received a USFDA action letter on its Hyderabad biologics plant.",
   "Bidding continues: Sagar Defence Engineering, Supreet Chemicals, Krishna Buildspace and Maharaja Polyfab IPOs close on 24 Dec."
  ],
@@ -87,8 +87,25 @@
  ],
  "sectors": [
   {
+   "name": "Order wins",
+   "count": "1 company",
+   "cue": "An order disclosed after Tuesday's close.",
+   "stocks": [
+    [
+     "Ion Exchange (India)",
+     "IONEXCHANGE",
+     null,
+     "Media report",
+     "Received a ₹199.20 cr order from Adani Power to design, supply, erect and commission condensate polishing units for seven upcoming projects at six locations; execution is expected over about 32 months.",
+     "After close",
+     "https://www.tradingview.com/news/cnbctv:5a6abcd72094b:0/",
+     "Filed under SEBI Regulation 30; the company says it is not a related-party transaction."
+    ]
+   ]
+  },
+  {
    "name": "Deals and stake sales",
-   "count": "2 companies",
+   "count": "3 companies",
    "cue": "An acquisition of joint-venture stakes and an institutional block purchase.",
    "stocks": [
     [
@@ -110,6 +127,16 @@
      "Overnight",
      "https://thereader.ai/news/market/stocks-in-news-nse-bse-lt-vedanta-aluminium-jio-financial-maruti-suzuki-can-fin-homes-and-bls-international-6b2b1ec340a2119f6944d631",
      "The deal took place during Tuesday's session."
+    ],
+    [
+     "Grasim Industries",
+     "GRASIM",
+     null,
+     "Media report",
+     "Its subsidiary Aditya Birla Renewables completed the acquisition of Solenergi Power from Shell.",
+     "After close",
+     "https://businessupturn.com/business/sensex-nifty-today-live-nse-stock-market-updates-dec-22-2026-8-30-pm/",
+     "The deal value was not stated in the filing summary."
     ]
    ]
   },
