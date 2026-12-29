@@ -1,0 +1,40 @@
+# Current daily pipeline (from 29 Dec 2026). Where README.md differs, THIS FILE WINS.
+README sections 2 (ElevenLabs), 5, 6 publish step (Uplika) and 7 (posting comments) are replaced. No ElevenLabs, no Porter, no Uplika.
+
+## Where things run
+- Cloud sandbox: script, timing, render, thumbnails (as README sections 1, 3, 4).
+- User's Mac, folder /Users/punitraj/free-voice, via mcp__remote-devices__ tools: voice (voice.py) and YouTube upload (yt_upload.py). In device_bash the folder is $HOME/mnt/free-voice.
+- Never read, print, copy or stage key.txt, yt_client.json or yt_token.json. Never delete anything on the Mac or on YouTube.
+
+## First step of every run
+Call get_device_info. If the Mac or the folder is unreachable, stop: "No reels today: Mac unreachable".
+
+## Narration (replaces README section 2)
+1. Write narr_<market>_<en|hi>.txt (same content, length and ending rules as README). Write figures in the spoken script the way they should be said.
+2. Put it under /mnt/user-data/outputs/, device_commit_files it to the Mac folder, then in device_bash:
+   cd $HOME/mnt/free-voice && python3 voice.py --file narr_in_en.txt --voice Charon --style "Energetic, clear news presenter" --out narr_in_en.wav
+   One call per language (free tier: about 10 per model per day). Do not retry in a loop.
+3. device_stage_files the wav back, copy it into /tmp/rw/<lang>/, convert to mp3 with ffmpeg for build/assemble.
+4. Make pairs.json = [[spoken, shown], ...] in short phrases covering the whole script, then:
+   python3 /tmp/rm/tools/reels/scripts/align.py narr.wav pairs.json words.json
+   Scene "at" and "@{word}" markers must match words in the SHOWN text.
+
+## Check before publishing
+ffprobe (1080x1920, has audio, under 170 s); look at a contact sheet of stills: captions match the scenes, nothing cut off.
+
+## Publish (replaces README sections 5-6)
+Put mp4, thumbnail jpg and desc_<lang>.txt under /mnt/user-data/outputs/, device_commit_files them to the Mac folder, then one call per video with timeout_ms 180000:
+   python3 yt_upload.py --file F.mp4 --title "..." --description-file desc_en.txt --tags "a,b" --thumbnail T.jpg --privacy public --key <YYYY-MM-DD>_<in|us>_<EN|HI>
+--key blocks a second upload of the same video. If an upload fails or times out, do NOT re-run it unless you have confirmed it did not reach YouTube; report the exact error. "privacy=private" in the output must be reported.
+Comments are not posted: list both comment texts in the final message.
+
+## Metadata (replaces README titles/descriptions/comments)
+Facts only from the public edition JSON. No buy/sell/hold, targets, tips, share prices, index levels or broker names (GIFT Nifty points change is allowed). Check title, description, tags and comment for these.
+Titles: aim <=70 chars (max 100), date "<D Mon>" last, a news fact or question.
+- India EN "Nifty & Sensex Today: <news> | <D Mon>"; India HI "Share Market Today: <Hindi hook> | Nifty, Sensex | <D Mon>"
+- US EN "US Stock Market Today: <news> | <D Mon>"; US HI "US Stock Market Today: <Hindi hook> | Nasdaq, S&P 500 | <D Mon>"
+Hindi: English search phrase first, then Devanagari; company/index/finance terms in English; spell बाजार without the dot; no mixed scripts inside a word.
+Description: line 1 = keyword sentence with date and top headline; blank; "Full brief and sources: https://thebelljournal.pages.dev/#india" (or #us); blank; schedule line (India 8:30 AM IST | US 9:00 AM ET, give IST too via zoneinfo) and "Subscribe for daily stock market news. Also available in Hindi."; blank; "News only. Not investment advice. Not a recommendation to buy or sell any security. Consult a SEBI-registered investment adviser before making any investment decision." (US EN: "licensed financial adviser"); blank; hashtags: #Shorts plus #Nifty #Sensex #IndianStockMarket #ShareMarketToday (India) or #USStockMarket #Nasdaq #SP500 #WallStreet (US). Hindi descriptions are in Devanagari, add one Roman Hinglish line and #शेयरबाजार.
+US EN is for an international audience: ET first, no India-only wording.
+Tags: <=500 chars: market keywords (EN or Hindi as fits), "the bell journal", company names.
+Comment text: full-brief link + "News only, not investment advice" + "Which headline matters most to you today?" in the video's language.
