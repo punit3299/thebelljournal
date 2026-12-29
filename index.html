@@ -183,6 +183,30 @@ footer p{margin:0 0 10px;text-wrap:pretty}
 .explain .lab{color:var(--acc);margin-bottom:4px}
 .explain h3{margin:0 0 6px;font-size:18px}.explain p{margin:0;color:var(--ink)}
 .src{font-size:12.5px;margin-left:6px;white-space:nowrap}
+/* IPO desk: one card per open issue — filed facts and sources only, never a view on price */
+.ipo-note{background:var(--warnbg);color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 25%,transparent);border-radius:12px;padding:12px 16px;font-size:14px;margin-bottom:16px;text-wrap:pretty}
+.ipol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ipoc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column}
+.ipoc .ih{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:12px}
+.ipoc h3{margin:0;font:700 20px/1.15 var(--f-display);letter-spacing:-.005em}
+.ipoc .iseg{font:600 11px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-top:3px}
+.ipoc .ist{flex:none;font:600 11px/1.4 var(--f-body);letter-spacing:.07em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:var(--upbg);color:var(--up);white-space:nowrap}
+.ipoc .ibiz{margin:0 0 12px;font-size:14.5px;color:var(--mute);text-wrap:pretty}
+.ipog{margin:0 0 12px}
+.ipog>div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:7px 0;border-top:1px dashed var(--line)}
+.ipog>div:first-child{border-top:0}
+.ipog dt{font:600 11px var(--f-body);letter-spacing:.07em;text-transform:uppercase;color:var(--faint);padding-top:2px}
+.ipog dd{margin:0;font:500 14px var(--f-mono);font-variant-numeric:tabular-nums}
+.ipoc .iuse{margin:0 0 12px;font-size:14.5px;background:var(--bg);border-radius:8px;padding:10px 12px;text-wrap:pretty}
+.ipoc .iuse b{font-weight:600}
+.ipoc .ifoot{margin-top:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ipotab{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ipotab th{text-align:left;font:600 11px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding:12px 16px 8px}
+.ipotab td{padding:10px 16px;border-top:1px solid var(--line)}
+.ipotab td:first-child{font:500 13.5px var(--f-mono);color:var(--mute);white-space:nowrap}
+.ipotab .nm{font-weight:600}
+@media (max-width:860px){.ipol{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.ipoc{padding:16px}.ipog>div{grid-template-columns:minmax(0,1fr);gap:2px}.ipotab td,.ipotab th{padding-inline:12px}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .tab{min-height:40px;transition:background-color .15s,color .15s}
 .tab:active{transform:scale(.98)}
@@ -295,6 +319,14 @@ footer p{margin:0 0 10px;text-wrap:pretty}
 <section class="wrap" aria-labelledby="h-tl">
   <h2 id="h-tl">Today's calendar</h2>
   <div class="tl" id="tl"></div>
+</section>
+
+<section class="wrap" aria-labelledby="h-ipo" id="ipoSec" hidden>
+  <h2 id="h-ipo">IPO desk</h2>
+  <p class="h2sub" id="iposub"></p>
+  <div class="ipo-note">No grey-market premium, no listing-gain estimate, no rating, and no view on whether an issue will rise or fall. Dates, sizes, structure and what each company says it will do with the money, each with its source.</div>
+  <div id="ipoBody"></div>
+  <p class="refnote" id="ipoNote"></p>
 </section>
 
 <section class="wrap" aria-labelledby="h-use">
@@ -415,13 +447,31 @@ function render(){
   $('state').hidden=true;$('content').hidden=false;
 }
 
+/* IPO desk: its own data file, rendered per market. Facts and sources only. */
+let ipo=null;
+function renderIpo(){
+  const D=ipo&&ipo[mkt];
+  if(!D){$('ipoSec').hidden=true;return}
+  const rows=arr(D.open),soon=arr(D.soon);
+  if(!rows.length&&!soon.length&&!D.empty){$('ipoSec').hidden=true;return}
+  $('ipoSec').hidden=false;
+  $('iposub').textContent=D.sub||'';
+  const cards=rows.length
+    ?`<div class="ipol">${rows.map(r=>`<article class="ipoc"><div class="ih"><div><h3>${esc(r.name)}</h3><div class="iseg">${esc(r.seg||'')}</div></div>${r.status?`<span class="ist">${esc(r.status)}</span>`:''}</div>${r.biz?`<p class="ibiz">${esc(r.biz)}</p>`:''}<dl class="ipog">${arr(r.rows).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>${r.use?`<p class="iuse"><b>Where the money goes:</b> ${esc(r.use)}</p>`:''}<div class="ifoot">${arr(r.src).length===2&&/^https:\/\//.test(String(r.src[1]))?`<a class="src-btn" href="${esc(r.src[1])}" target="_blank" rel="noopener">${esc(r.src[0])} ↗</a>`:''}</div></article>`).join('')}</div>`
+    :`<div class="state">${esc(D.empty||'Nothing open right now.')}</div>`;
+  const tbl=soon.length?`<p class="lab" style="margin-top:22px">Dated next</p><table class="ipotab"><thead><tr><th>Date</th><th>Company</th><th>Segment</th><th>What happens</th></tr></thead><tbody>${soon.map(([d,n,s,w])=>`<tr><td>${esc(d)}</td><td class="nm">${esc(n)}</td><td>${esc(s)}</td><td>${esc(w)}</td></tr>`).join('')}</tbody></table>${D.soonNote?`<p class="refnote">${esc(D.soonNote)}</p>`:''}`:'';
+  $('ipoBody').innerHTML=cards+tbl;
+  const s=arr(D.sources).filter(x=>Array.isArray(x)&&/^https:\/\//.test(String(x[1])));
+  $('ipoNote').innerHTML=esc(D.note||'')+(s.length?' Sources: '+s.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(', ')+'.':'');
+}
+
 function load(m){
   if(cache[m]||err[m])return Promise.resolve();
   return fetch(MK[m].file,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{cache[m]=j}).catch(()=>{err[m]=true});
 }
 function pick(m,push){
   mkt=m;try{history.replaceState(null,'','#'+(m==='us'?'us':'india'))}catch(e){}
-  render();load(m).then(()=>{if(mkt===m)render()});
+  render();renderIpo();load(m).then(()=>{if(mkt===m)render()});
 }
 for(const b of document.querySelectorAll('.tab'))b.addEventListener('click',()=>pick(b.dataset.m));
 document.querySelector('.tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;const n=mkt==='in'?'us':'in';pick(n);document.querySelector(`.tab[data-m="${n}"]`).focus()});
@@ -444,6 +494,7 @@ if(h==='us'||h==='india')start=h==='us'?'us':'in';
 else{const ist=parts('Asia/Kolkata');if(ist.mins>=17*60||ist.mins<3*60)start='us'}
 pick(start);
 load(start==='in'?'us':'in');
+fetch('ipo.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{ipo=j;renderIpo()}).catch(()=>{});
 setInterval(()=>{if(cache[mkt])render()},60000);
 }
 </script>

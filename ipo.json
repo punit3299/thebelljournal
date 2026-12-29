@@ -1,0 +1,222 @@
+{
+ "format": "ipo",
+ "date": "2026-12-29",
+ "prepared": "2:09 PM IST",
+ "in": {
+  "sub": "Dates, sizes and what each company says it will do with the money, taken from the offer documents and reported calendars. Facts only.",
+  "open": [
+   {
+    "name": "Oswal Cables",
+    "seg": "Mainboard",
+    "state": "open",
+    "status": "Open · closes 30 Dec",
+    "biz": "Jaipur maker of high-voltage conductors and cables used in power transmission, distribution, railways and renewables.",
+    "rows": [
+     [
+      "Bidding",
+      "28 – 30 Dec 2026"
+     ],
+     [
+      "Price band",
+      "₹100 – ₹106"
+     ],
+     [
+      "Lot",
+      "141 shares · ₹14,946 at the upper band"
+     ],
+     [
+      "Issue size",
+      "₹435 crore"
+     ],
+     [
+      "Structure",
+      "Fresh issue ₹300 cr + offer for sale about ₹135 cr"
+     ],
+     [
+      "Listing",
+      "4 Jan 2027"
+     ]
+    ],
+    "use": "Capital spending on a new project, repaying certain borrowings and general corporate purposes.",
+    "src": [
+     "Business Standard",
+     "https://www.business-standard.com/amp/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html"
+    ]
+   },
+   {
+    "name": "Transline Technologies",
+    "seg": "Mainboard",
+    "state": "open",
+    "status": "Open · closes 30 Dec",
+    "biz": "Founded in 2001; provides video surveillance, biometric authentication, IT infrastructure and AI-based software.",
+    "rows": [
+     [
+      "Bidding",
+      "28 – 30 Dec 2026"
+     ],
+     [
+      "Price band",
+      "₹252 – ₹265"
+     ],
+     [
+      "Lot",
+      "56 shares · ₹14,840 at the upper band"
+     ],
+     [
+      "Issue size",
+      "₹429.07 crore"
+     ],
+     [
+      "Structure",
+      "Entirely an offer for sale"
+     ],
+     [
+      "Listing",
+      "4 Jan 2027"
+     ]
+    ],
+    "use": "Nothing. The issue is entirely an offer for sale, so every rupee raised goes to the selling shareholders and the company receives no proceeds.",
+    "src": [
+     "FlickOnClick",
+     "https://www.flickonclick.com/transline-technologies-ipo-entirely-offer-for-sale/"
+    ]
+   },
+   {
+    "name": "Shriram Food Industry",
+    "seg": "Mainboard",
+    "state": "open",
+    "status": "Open · closes 30 Dec",
+    "biz": "Nagpur company set up in 2014, running a business-to-business parboiled, white and broken rice processing and export business, with plants in Maharashtra and Gujarat.",
+    "rows": [
+     [
+      "Bidding",
+      "28 – 30 Dec 2026"
+     ],
+     [
+      "Price band",
+      "₹52 – ₹57"
+     ],
+     [
+      "Lot",
+      "260 shares · ₹14,820 at the upper band"
+     ],
+     [
+      "Issue size",
+      "About ₹150 crore"
+     ],
+     [
+      "Structure",
+      "Fresh issue about ₹120.79 cr + offer for sale about ₹29.64 cr"
+     ],
+     [
+      "Listing",
+      "4 Jan 2027"
+     ]
+    ],
+    "use": "About ₹70 crore of the fresh issue repays borrowings; the rest is for general corporate purposes. Offer-for-sale money goes to the selling promoters.",
+    "src": [
+     "News24",
+     "https://news24online.com/business/ipo/shriram-food-industry-ipo-opens-on-december-28-check-price-band-lot-size-and-key-risks/965668/"
+    ]
+   },
+   {
+    "name": "Conceptia Technologies",
+    "seg": "SME",
+    "state": "open",
+    "status": "Open · closes 30 Dec",
+    "rows": [
+     [
+      "Bidding",
+      "28 – 30 Dec 2026"
+     ],
+     [
+      "Price band",
+      "₹77 – ₹81"
+     ],
+     [
+      "Lot",
+      "1,600 shares; individual minimum 2 lots (3,200 shares · ₹2,59,200)"
+     ],
+     [
+      "Issue size",
+      "₹21.07 crore"
+     ],
+     [
+      "Structure",
+      "All fresh shares"
+     ],
+     [
+      "Listing",
+      "NSE SME · 4 January 2027 (tentative)"
+     ]
+    ],
+    "use": "About ₹9.90 crore for working capital and ₹6.50 crore to repay debt.",
+    "src": [
+     "Business Standard",
+     "https://www.business-standard.com/markets/ipo/conceptia-technologies-ltd-ipo-97711"
+    ]
+   }
+  ],
+  "soon": [
+   [
+    "30 Dec",
+    "Supreet Chemicals",
+    "Mainboard",
+    "Lists · ₹142"
+   ],
+   [
+    "30 Dec",
+    "Krishna Buildspace",
+    "Mainboard",
+    "Lists · ₹136"
+   ],
+   [
+    "30 Dec",
+    "Sagar Defence Engineering",
+    "Mainboard",
+    "Lists · ₹98"
+   ],
+   [
+    "31 Dec",
+    "NDR InvIT Trust",
+    "InvIT",
+    "Units list · ₹145"
+   ],
+   [
+    "4 Jan",
+    "Oswal · Transline · Shriram",
+    "Mainboard",
+    "Expected listing"
+   ]
+  ],
+  "soonNote": "Rupee figures are the top of each price band. Listing dates are tentative until the exchanges confirm them.",
+  "note": "Terms are from offer announcements as reported by the linked publications. Check the company's Red Herring Prospectus on the SEBI, NSE or BSE site before relying on them. The Bell Journal is not registered with SEBI; nothing here is a recommendation.",
+  "sources": [
+   [
+    "Listings on 30 Dec",
+    "https://www.multibagg.ai/market-pulse/articles/india-ipos-three-mainboard-issues"
+   ],
+   [
+    "NDR InvIT listing date",
+    "https://dealroom.co/news/184247-india-s-ndr-invit-trust-raises-80-8m-in-ipo-lists-december-31/"
+   ],
+   [
+    "SEBI public issue filings",
+    "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=11"
+   ]
+  ]
+ },
+ "us": {
+  "sub": "Pricings and terms as filed with the SEC and reported on the IPO calendar. Facts only.",
+  "open": [],
+  "empty": "No US IPOs are set to price this week.",
+  "soon": [],
+  "note": "For 2026 to 28 December, IPOScoop counts 144 US IPOs excluding units: 60 above issue price, 83 below and 1 unchanged. That is a record of the past, not a guide to any future issue.",
+  "sources": [
+   [
+    "IPO calendar and 2026 scorecard",
+    "https://www.iposcoop.com/"
+   ]
+  ]
+ }
+}
