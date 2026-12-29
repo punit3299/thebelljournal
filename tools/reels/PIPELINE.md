@@ -21,7 +21,7 @@ The old format lost about two thirds of viewers early. Every Short, India and US
 5. Different look every day: the builder picks one of 5 looks from the date (EN and HI differ). Do not set look=. Vary the hook wording, and do not open with the same company or index two days running when another story is as big.
 6. Voice: trim silence before the first word, before align.py:
    ffmpeg -y -i narr_raw.wav -af "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05" narr.wav
-7. Title and thumbnail lead with the same fact as the hook.
+7. Title and thumbnail lead with the same fact as the hook. On channel pages YouTube crops the thumbnail to about 2:3, cutting 150 px from the top and bottom: keep all thumbnail text between y=190 and y=1730.
 Check frame 0 of each finished video (ffmpeg -ss 0 -frames:v 1): the headline and number must be readable and not cut off.
 
 ## Narration (replaces README section 2)
@@ -44,7 +44,7 @@ Two channels (from 30 Dec 2026): English videos ALWAYS --channel en (The Bell Jo
 Before making the videos run: python3 yt_upload.py --channel en --check ; python3 yt_upload.py --channel hi --check
 If one channel fails the check, make and publish only the other language and say so first in the final message.
 --key blocks a second upload of the same video. If an upload fails or times out, do NOT re-run it unless you have confirmed it did not reach YouTube; report the exact error. "privacy=private" in the output must be reported.
-Add --comment "<text>" to post the first comment as the channel (the API cannot pin). If it fails, do not retry; put the text in the final message.
+Add --comment "<text>" to post the first comment as the channel (pinning is not needed). If it fails, do not retry; put the text in the final message.
 
 ## Metadata (replaces README titles/descriptions/comments; revised 29 Dec 2026 from channel data and YouTube autocomplete)
 Facts only from the public edition JSON. No buy/sell/hold, targets, tips, predictions, share prices, index levels or broker names (GIFT Nifty points change is allowed). Never use "live", "prediction" or "kaisa rahega" to catch searches: the videos do not offer that.
