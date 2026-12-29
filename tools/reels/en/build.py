@@ -83,9 +83,9 @@ def hook(kick, title, value, sub, d='nu'):
             f'<div class="hv {d}{size}">{arrow}{value}</div><div class="hs">{sub}</div></div>')
 
 def end_card(title, sub):
-    """Short closing scene (2-4 s). The narration must say "Link in description" in this scene."""
+    """Short closing scene (2-4 s). Links in Shorts descriptions/comments are not clickable, so the site name is shown here."""
     return (f'<div class="cta a" data-in="0" style="font-size:100px">{title}</div>'
-            f'<div class="a" data-in=".1"><span class="pill">Link in description ↓</span></div>'
+            f'<div class="a" data-in=".1"><span class="pill">thebelljournal.pages.dev</span></div>'
             f'<div class="follow a" data-in=".2">{sub}</div>')
 
 def card(kick, cnt, badge, co, amt, what):

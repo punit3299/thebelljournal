@@ -17,7 +17,7 @@ The old format lost about two thirds of viewers early. Every Short, India and US
 3. Only 2-3 stories in total, including the opening one. Pick the most widely known company or the largest figure; skip money-flow tables, bulk deals and overnight rows unless one of them IS the biggest story. The rest stays on the website.
 4. Scenes: (a) hook, (b) 1-2 card(...) scenes, counters "1 / 2" style, (c) end_card(...), 2-4 s.
    hook(kick, title, value, sub, d): value = the number that is spoken first, d = 'up' | 'dn' | 'nu'; everything in this scene is visible on frame 1. Title at most 3 short words per line, 2 lines; sub at most 2 lines. For an index-futures number, sub must say "an indicator, not a forecast".
-   end_card(title, sub): narration ends "Full brief: link in description." Hindi: "पूरी ब्रीफ का link description में है।" Nothing after it.
+   end_card(title, sub): narration ends "Full brief: link on our channel page." Hindi: "पूरी ब्रीफ का link हमारे channel page पर है।" Nothing after it. NEVER say or show "link in description": links in Shorts descriptions and comments are not clickable.
 5. Different look every day: the builder picks one of 5 looks from the date (EN and HI differ). Do not set look=. Vary the hook wording, and do not open with the same company or index two days running when another story is as big.
 6. Voice: trim silence before the first word, before align.py:
    ffmpeg -y -i narr_raw.wav -af "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.05" narr.wav
@@ -44,15 +44,35 @@ Two channels (from 30 Dec 2026): English videos ALWAYS --channel en (The Bell Jo
 Before making the videos run: python3 yt_upload.py --channel en --check ; python3 yt_upload.py --channel hi --check
 If one channel fails the check, make and publish only the other language and say so first in the final message.
 --key blocks a second upload of the same video. If an upload fails or times out, do NOT re-run it unless you have confirmed it did not reach YouTube; report the exact error. "privacy=private" in the output must be reported.
-Comments are not posted: list both comment texts in the final message.
+Add --comment "<text>" to post the first comment as the channel (the API cannot pin). If it fails, do not retry; put the text in the final message.
 
-## Metadata (replaces README titles/descriptions/comments)
-Facts only from the public edition JSON. No buy/sell/hold, targets, tips, share prices, index levels or broker names (GIFT Nifty points change is allowed). Check title, description, tags and comment for these.
-Titles: aim <=70 chars (max 100), date "<D Mon>" last, a news fact or question.
-- India EN "Nifty & Sensex Today: <news> | <D Mon>"; India HI "Share Market Today: <Hindi hook> | Nifty, Sensex | <D Mon>"
-- US EN "US Stock Market Today: <news> | <D Mon>"; US HI "US Stock Market Today: <Hindi hook> | Nasdaq, S&P 500 | <D Mon>"
-Hindi: English search phrase first, then Devanagari; company/index/finance terms in English; spell बाजार without the dot; no mixed scripts inside a word.
-Description: line 1 = keyword sentence with date and top headline; blank; "Full brief and sources: https://thebelljournal.pages.dev/#india" (or #us); blank; schedule line (India 8:30 AM IST | US 9:00 AM ET, give IST too via zoneinfo) and, in English videos, "Subscribe for daily stock market news. Hindi channel: https://www.youtube.com/@TheBellJournalHindi"; in Hindi videos, "रोज की शेयर बाजार खबरों के लिए सब्सक्राइब करें। English channel: https://www.youtube.com/@TheBellJournal"; blank; "News only. Not investment advice. Not a recommendation to buy or sell any security. Consult a SEBI-registered investment adviser before making any investment decision." (US EN: "licensed financial adviser"); blank; hashtags: #Shorts plus #Nifty #Sensex #IndianStockMarket #ShareMarketToday (India) or #USStockMarket #Nasdaq #SP500 #WallStreet (US). Hindi descriptions are in Devanagari, add one Roman Hinglish line and #शेयरबाजार.
+## Metadata (replaces README titles/descriptions/comments; revised 29 Dec 2026 from channel data and YouTube autocomplete)
+Facts only from the public edition JSON. No buy/sell/hold, targets, tips, predictions, share prices, index levels or broker names (GIFT Nifty points change is allowed). Never use "live", "prediction" or "kaisa rahega" to catch searches: the videos do not offer that.
+
+### Title
+Most views come from the Shorts feed, so the news comes FIRST and one real search phrase second. Aim for 60 characters, max 70; news readable in the first 40. No hashtags, no emoji, no all-caps. Must match the spoken hook.
+- India EN: "<news with company/number> | Share Market News Today"
+- US EN:    "<news with company/number> | Stock Market Today"
+- India HI: "<Hindi hook> | Share Market News Today" (every other day end with "Aaj Ka Share Market")
+- US HI:    "<Hindi hook> | US Market News Today"
+Example: "10-Year Yield Tops 5% | Stock Market Today". Add ", <D Mon>" only if the title stays within 60 characters.
+Hindi: hook in Devanagari with company, index and finance terms in English; बाजार without the dot; no mixed scripts inside one word.
+
+### Description (about 60-120 words, natural sentences, no keyword lists)
+1. One sentence: search phrase + full date + the hook fact. EN India: "Share market news today, 30 December 2026: ...". EN US: "Stock market today, 30 December 2026: ...". Hindi: Devanagari sentence that contains "share market news today" or "US market news today".
+2. One or two sentences naming the other stories and companies in this video only.
+3. "Full brief and sources: thebelljournal.pages.dev (tap our channel name for the link)". Hindi: "पूरी ब्रीफ और सोर्स: thebelljournal.pages.dev (link के लिए channel name पर tap करें)".
+4. EN: "Hindi channel: @TheBellJournalHindi". HI: "English channel: @TheBellJournal".
+5. Disclaimer. EN India: "News only. Not investment advice. Not a recommendation to buy or sell any security. Consult a SEBI-registered investment adviser before making any investment decision." US EN: "licensed financial adviser" instead. HI: "सिर्फ खबर। निवेश सलाह नहीं। निवेश से पहले SEBI-रजिस्टर्ड निवेश सलाहकार से सलाह लें।"
+6. Last line, exactly 3 hashtags (YouTube shows at most 3 by the title), the company or topic of the hook first:
+   India EN "#<Company> #ShareMarket #Nifty50"; US EN "#<Company> #StockMarket #WallStreet"; India HI "#<Company> #ShareMarket #शेयरबाजार"; US HI "#<Company> #USMarket #शेयरबाजार". If the hook has no company use its topic (#TreasuryYield, #GiftNifty). Do not add #Shorts.
 US EN is for an international audience: ET first, no India-only wording.
-Tags: <=500 chars: market keywords (EN or Hindi as fits), "the bell journal", company names.
-Comment text: full-brief link + "News only, not investment advice" + "Which headline matters most to you today?" in the video's language.
+
+### Tags (minor effect; 8-12, under 300 characters, only what the video is about)
+- India EN: share market news today, share market today, stock market news today, nifty 50, the bell journal + companies (add gift nifty today only if it is in the video)
+- US EN: stock market today, stock market news today, us stock market today, wall street, the bell journal + companies
+- India HI: share market news today, aaj ka share market, stock market news hindi, शेयर बाजार, the bell journal hindi + companies
+- US HI: us market news today, us market today, us stock market hindi, अमेरिकी शेयर बाजार, the bell journal hindi + companies
+
+### First comment
+One specific, neutral question about today's hook that a viewer can answer in a few words, in the video's language, then "News only, not investment advice." No URL (not clickable, looks like spam), no "comment below", and never ask whether to buy or sell or where a price will go. Different wording each day.
