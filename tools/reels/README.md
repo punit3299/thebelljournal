@@ -1,5 +1,7 @@
 # The Bell Journal – daily Shorts runbook (read fully before acting)
 
+> Read PIPELINE.md too: it overrides this file on voice, length, scenes, opening and publishing.
+
 You are a scheduled run. Produce 2 public YouTube Shorts (English + Hindi) for ONE market (`in` or `us`) from the PUBLIC edition JSON, upload them to the channel via Uplika, schedule/verify publication, then post one first comment on each. Nothing here is investment advice. Never read or mention the private "Up Down Watch" tracker, picks, conviction, ranges or broker views: the Shorts use ONLY the public edition file.
 
 ## 0. Inputs and gates

@@ -1,4 +1,4 @@
-import json, re, subprocess, sys, numpy as np
+import datetime, json, re, subprocess, sys, numpy as np
 
 def esc(s): return s.replace('&', '&amp;')
 
@@ -31,7 +31,11 @@ def rows(items):  # [(name, sub, value, dir, cue)]
 
 def build(cfg):
     W = load_words(cfg['words'])
+    first = re.sub(r'[^\w ]', '', ' '.join(x[0] for x in W[:2]).lower())
+    if first.startswith(('hello', 'good ', 'hi ', 'welcome', 'नमस', 'सुप्रभात')):
+        raise SystemExit('script opens with a greeting: start with the biggest news fact instead')
     env, dur = envelope(cfg['audio'])
+    if dur > 40: print(f'WARNING: {dur:.0f}s is too long, target 25-35 s: cut a story and redo the voice once')
     # scene starts
     starts, k = [], 0
     for sc in cfg['scenes']:
@@ -62,6 +66,8 @@ def build(cfg):
         body = re.sub(r'"@([^"]*)"', lambda m: '"' + rep(re.match(r'(.*)', m.group(1))) + '"', body)
         html.append(f'<!-- scene {n} -->\n<div class="scene" data-s="{s0}" data-e="{e0}">\n{body}\n</div>')
     out = open('template.html').read()
+    look = cfg.get('look', (datetime.date.today().toordinal() + 2 + (1 if 'US' in cfg['date'] else 0)) % 5)
+    out = out.replace('__LOOK__', str(look))
     out = out.replace('__DATE__', cfg['date']).replace('__SCENES__', '\n'.join(html) + '\n')
     out = out.replace('__SEG__', 'const SEG=[' + ', '.join(f'[{a}, {b}]' for a, b in SEG) + '];')
     out = out.replace('__LINES__', 'const LINES=[\n ' + ',\n '.join(LJ) + '\n];')
@@ -69,6 +75,19 @@ def build(cfg):
     out = out.replace('__WAVE__', str(SEG[-1][0] - 0.1))
     open(cfg['out'], 'w').write(out)
     print(cfg['out'], 'scenes', len(SEG), 'dur', round(dur, 2), SEG)
+
+def hook(kick, title, value, sub, d='nu'):
+    """Opening scene. value = the day's biggest number (or a short name); d = up | dn | nu. Visible from frame 1."""
+    arrow = '▲ ' if d == 'up' else '▼ ' if d == 'dn' else ''
+    size = ' long' if len(arrow + value) > 6 else ''
+    return (f'<div class="hook"><div class="hk">{kick}</div><div class="ht">{title}</div>'
+            f'<div class="hv {d}{size}">{arrow}{value}</div><div class="hs">{sub}</div></div>')
+
+def end_card(title, sub):
+    """Short closing scene (2-4 s). The narration must say "Link in description" in this scene."""
+    return (f'<div class="cta a" data-in="0" style="font-size:100px">{title}</div>'
+            f'<div class="a" data-in=".1"><span class="pill">Link in description ↓</span></div>'
+            f'<div class="follow a" data-in=".2">{sub}</div>')
 
 def card(kick, cnt, badge, co, amt, what):
     return (f'<div class="kick a" data-in="0">{kick}</div><div class="cnt2 a" data-in="0">{cnt}</div>'

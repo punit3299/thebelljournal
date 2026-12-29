@@ -67,7 +67,35 @@ body{font-family:"Inter","NSD",sans-serif;color:#f3f5f8;position:relative}
 .cnt2{font:700 30px "Inter";color:#9aa3b2;margin-bottom:18px}
 .cta{font-size:118px}
 .follow{font:600 38px "Inter";color:#9aa3b2;margin-top:26px}
-</style></head><body>
+
+/* ---- opening hook + daily looks (Dec 2026) ---- */
+.hook{display:flex;flex-direction:column;gap:26px}
+.hook .hk{font:800 40px "Inter","NSD",sans-serif;letter-spacing:.06em;color:var(--ac)}
+.hook .ht{font:900 116px/1.04 "Inter Display","NSD",sans-serif;letter-spacing:-.02em}
+.hook .hv{font:900 230px/1 "Inter Display","NSD",sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.hook .hs{font:600 44px/1.3 "Inter","NSD",sans-serif;color:#d7dce5}
+.hook .hv.long{font-size:150px}
+.hook .hv.up{color:#35e08f}.hook .hv.dn{color:#ff6b62}.hook .hv.nu{color:var(--ac)}
+body{--ac:#7ea0ff}
+.look1{--ac:#ffc24d}.look2{--ac:#5fe3d0}.look3{--ac:#ff9d7a}.look4{--ac:#c7a6ff}
+.look1 .bg{background:radial-gradient(1300px 1000px at 10% 0%,#4a3208 0%,transparent 62%),#100d08}
+.look2 .bg{background:linear-gradient(160deg,#06332f 0%,#081413 55%)}
+.look3 .bg{background:radial-gradient(1400px 1100px at 100% 40%,#4b1c12 0%,transparent 60%),#120b0a}
+.look4 .bg{background:linear-gradient(200deg,#2d1b57 0%,#0f0b1a 60%)}
+.look1 .grid,.look3 .grid{display:none}
+.logo span,.kick,.box b,.cta span{color:var(--ac)}
+/* a different opening layout per look */
+.look1 .hook{background:var(--ac);border-radius:44px;padding:56px 50px;color:#120d02}
+.look1 .hook .hk,.look1 .hook .hs{color:#3d2c05}
+.look1 .hook .hv,.look1 .hook .hv.up,.look1 .hook .hv.dn,.look1 .hook .hv.nu{color:#120d02}
+.look2 .hook{flex-direction:column-reverse;text-align:center;align-items:center}
+.look2 .hook .hk{order:9}
+.look3 .hook{border-left:16px solid var(--ac);padding-left:44px}
+.look3 .hook .hv{order:-1}
+.look4 .hook{align-items:flex-start}
+.look4 .hook .hv{background:#f3f5f8;padding:16px 36px 24px;border-radius:32px;transform:rotate(-3deg)}
+.look4 .hook .hv.up{color:#0b8f50}.look4 .hook .hv.dn{color:#d0342b}.look4 .hook .hv.nu{color:#4a2a99}
+</style></head><body class="look__LOOK__">
 <div class="bg"></div><div class="grid"></div>
 <div class="bars" id="bars"></div>
 <div class="top"><div class="logo">THE BELL <span>JOURNAL</span></div><div class="date">__DATE__</div></div>
@@ -131,8 +159,8 @@ function render(t){
   for(const sc of document.querySelectorAll('.scene')){
     const s=+sc.dataset.s,e=+sc.dataset.e,on=t>=s&&t<e;sc.style.display=on?'flex':'none';if(!on)continue;
     const lt=t-s;
-    for(const a of sc.querySelectorAll('.a')){const p=eo(cl((lt-+a.dataset.in)/.35));a.style.opacity=p;a.style.transform=`translateY(${(1-p)*60}px)`}
-    for(const c of sc.querySelectorAll('.c')){const p=eo(cl((lt-+c.dataset.t0)/(+c.dataset.t1-+c.dataset.t0)));const v=Math.round(+c.dataset.to*p);c.textContent=c.dataset.comma?v.toLocaleString('en-IN'):v}
+    for(const a of sc.querySelectorAll('.a')){const p=s===0?1:eo(cl((lt-+a.dataset.in)/.35));a.style.opacity=p;a.style.transform=`translateY(${(1-p)*60}px)`}
+    for(const c of sc.querySelectorAll('.c')){const p=s===0?1:eo(cl((lt-+c.dataset.t0)/(+c.dataset.t1-+c.dataset.t0)));const v=Math.round(+c.dataset.to*p);c.textContent=c.dataset.comma?v.toLocaleString('en-IN'):v}
     for(const k of sc.querySelectorAll('.k')){const k0=+k.dataset.k0,k1=+k.dataset.k1;const vis=lt>=k0&&lt<k1;k.style.display=vis?'block':'none';if(vis){const p=eo(cl((lt-k0)/.3));k.style.opacity=p;k.style.transform=`translateX(${(1-p)*120}px) scale(${.96+.04*p})`}}
   }
   /* caption: words light up as they are "spoken" */
@@ -146,7 +174,7 @@ function render(t){
     [...cap.children].forEach((w,i)=>{const on=t>=ws[i][0];w.classList.toggle('on',on);const sp=t>=ws[i][0]&&t<ws[i][1]+0.04;if(sp)cur=i;w.classList.toggle('hi',sp)});
     /* mouth opens only while a word is being spoken, by how loud the voice is */
     if(cur>=0){const e=ENV[fi_];open=e<0.12?0.15:Math.min(1,e)}
-    const fi=eo(cl((t-a)/.2));cap.style.opacity=fi;cap.style.transform=`translateY(${(1-fi)*20}px)`;
+    const fi=a===0?1:eo(cl((t-a)/.2));cap.style.opacity=fi;cap.style.transform=`translateY(${(1-fi)*20}px)`;
   }
   const talking=open>0;
   const m=document.getElementById('mouth'),sm=document.getElementById('smile');
