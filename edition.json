@@ -1,220 +1,176 @@
 {
  "format": "news",
  "market": "in",
- "date": "2026-12-23",
- "session_label": "Wed 23 Dec session",
- "prepared": "7:44 AM IST · updated 7:51 AM IST",
- "headline": "Nifty slips for a second day; oil rallies, Wall Street falls",
- "lede": "Indian shares fell for a second session on Tuesday, with the Nifty 50 down 0.38% and the Sensex down 0.54%, and US stocks also ended lower overnight. Since the close, Vedanta Aluminium Metal approved a buyback, L&T agreed to buy out its Mitsubishi partners in two power joint ventures and BLS International approved a preferential issue.",
+ "date": "2026-12-29",
+ "session_label": "Tue 29 Dec session",
+ "prepared": "9:12 AM IST",
+ "headline": "Nifty and Sensex rose Monday; GIFT Nifty points to a flat start",
+ "lede": "Indian shares rose on Monday, with the Nifty 50 up 0.44% and the Sensex up 0.41%, while US stocks ended slightly lower overnight. Since the close, HCC won a ₹375 cr order, Lloyds Metals allotted shares in a subsidiary for ₹606.76 cr and PC Jeweller launched a second QIP.",
  "glance": [
-  "Nifty 50 fell 0.38% and Sensex 0.54% on Tuesday; Nifty Midcap fell 0.6% and Smallcap 1.1% (bbntimes).",
-  "S&P 500 fell 0.4% and Nasdaq 1.1% overnight; Kospi rose 1.9% and Nikkei fell 0.45% this morning (The Reader).",
-  "Vedanta Aluminium Metal approved a ₹3,400 cr buyback; L&T agreed to buy the remaining 49% in two Mitsubishi joint ventures; Ion Exchange received a ₹199.20 cr Adani Power order.",
-  "BLS International approved a preferential issue of up to ₹975 cr; Dr Reddy's received a USFDA action letter on its Hyderabad biologics plant.",
-  "Bidding continues: Sagar Defence Engineering, Supreet Chemicals, Krishna Buildspace and Maharaja Polyfab IPOs close on 24 Dec."
+  "Nifty 50 rose 0.44% and Sensex 0.41% on Monday; Nifty Midcap 100 rose 0.35% and Smallcap 100 fell 0.38% (The Hawk/IANS).",
+  "Dow fell 0.11%, S&P 500 0.16% and Nasdaq 0.38% overnight; Nikkei rose 1.34% and Kospi 0.73% this morning (Business Standard).",
+  "HCC won an order of about ₹375 cr from an Ambuja Cements subsidiary; Lloyds Metals allotted 3.5 crore shares in Thriveni Earthmovers for ₹606.76 cr.",
+  "PC Jeweller launched a QIP of up to ₹480 cr; Bharat Forge put ₹284 cr into two overseas subsidiaries; Indian Bank raised US$300 million.",
+  "Mainboard IPOs Oswal Cables, Shriram Food Industry, Transline Technologies and Conceptia Technologies are in their second day of bidding."
  ],
  "signal": {
-  "label": "GIFT Nifty · after 7:30 AM IST",
-  "value": "—",
-  "change": "vs Nifty's Tuesday close",
-  "dir": "",
-  "note": "No GIFT Nifty reading from 7:30 AM IST or later could be confirmed from a news outlet before publishing; a 7:03 AM IST report from The Reader said GIFT Nifty pointed to a cautious start. GIFT Nifty is an indicator of the opening level, not a forecast for the day."
+  "label": "GIFT Nifty · 8:29 AM IST",
+  "value": "+14 pts",
+  "change": "vs Nifty's Monday close",
+  "dir": "up",
+  "note": "Business Standard's 8:29 AM IST reading showed GIFT Nifty up 14 points; an earlier quote in the same report was up 23 points. GIFT Nifty is an indicator of the opening level, not a forecast for the day."
  },
  "last": {
-  "label": "Last session · 22 Dec",
+  "label": "Last session · 28 Dec",
   "rows": [
    [
     "Nifty 50",
-    "−0.38%",
-    "dn"
+    "+0.44%",
+    "up"
    ],
    [
     "Sensex",
-    "−0.54%",
-    "dn"
+    "+0.41%",
+    "up"
    ]
   ]
  },
  "cues": [
   [
    "dn",
-   "US stocks (Tue)",
-   "S&P 500 fell 0.4% and Nasdaq Composite 1.1%; the Dow ended slightly lower (The Reader)",
-   "Nasdaq −1.1%"
+   "US stocks (Mon)",
+   "Dow fell 0.11%, S&P 500 0.16% and Nasdaq Composite 0.38% (Business Standard)",
+   "Nasdaq −0.38%"
   ],
   [
-   "fl",
-   "Asia (Wed)",
-   "Kospi rose 1.9% while Japan's Nikkei fell 0.45% (The Reader)",
-   "Kospi +1.9%"
+   "up",
+   "Asia (Tue)",
+   "Japan's Nikkei rose 1.34% and South Korea's Kospi 0.73% despite the Wall Street decline (Business Standard)",
+   "Nikkei +1.34%"
   ],
   [
    "up",
    "Oil",
-   "A 7 AM IST market report headlined that oil rallied about 3% (The Reader)",
-   "Oil up"
+   "Brent March futures rose 0.58% on supply fears after attacks in West Asia (Business Standard)",
+   "Brent +0.58%"
   ],
   [
-   "dn",
-   "Indian shares (Tue)",
-   "Sensex fell 0.54% and Nifty 50 fell 0.38%, a second straight loss; the Sensex was down over 1,000 points at one stage before recovering more than half (bbntimes)",
-   "Nifty −0.38%"
+   "up",
+   "Gold and silver",
+   "Gold futures rose 0.41% and silver 1.12% (Business Standard)",
+   "Silver +1.12%"
   ],
   [
-   "dn",
-   "Broader market (Tue)",
-   "Nifty Midcap fell 0.6% and Smallcap 1.1%; Nifty Media was the weakest sector index, down 2.4% (bbntimes)",
-   "Smallcap −1.1%"
-  ],
-  [
-   "dn",
-   "Rupee (Tue)",
-   "Closed 40 paise weaker, about 0.4% (bbntimes)",
-   "−0.4%"
-  ],
-  [
-   "dn",
-   "Foreign investors",
-   "Foreign institutions sold about ₹9,430 cr of Indian equities on 21 Dec, mostly GQG Partners' sale of Adani Enterprises shares (bbntimes)",
-   "−₹9,430 cr"
+   "up",
+   "Indian shares (Mon)",
+   "Sensex rose 339.88 points and Nifty 50 110.25 points, led by banks and realty; Nifty Metal lagged (The Hawk/IANS)",
+   "Nifty +0.44%"
   ],
   [
    "fl",
-   "SEBI tenure norms",
-   "SEBI capped managing directors of exchanges, clearing corporations and depositories at 8 years in one institution and 12 years across institutions (The Reader)",
-   "8 / 12 years"
+   "Broader market (Mon)",
+   "Nifty Midcap 100 rose 0.35% while Nifty Smallcap 100 fell 0.38% (The Hawk/IANS)",
+   "Smallcap −0.38%"
+  ],
+  [
+   "fl",
+   "Rupee",
+   "Opened 2 paise weaker against the dollar, little changed from Monday's close (Business Standard)",
+   "−2 paise"
+  ],
+  [
+   "fl",
+   "US–Cuba",
+   "US military strikes on Cuba were in focus; Asian markets rose as traders hoped tensions would ease (Business Standard)",
+   "In focus"
   ]
  ],
  "sectors": [
   {
    "name": "Order wins",
    "count": "1 company",
-   "cue": "An order disclosed after Tuesday's close.",
+   "cue": "A contract awarded by an Adani Group subsidiary.",
    "stocks": [
     [
-     "Ion Exchange (India)",
-     "IONEXCHANGE",
+     "Hindustan Construction Company",
+     "HCC",
      null,
      "Media report",
-     "Received a ₹199.20 cr order from Adani Power to design, supply, erect and commission condensate polishing units for seven upcoming projects at six locations; execution is expected over about 32 months.",
-     "After close",
-     "https://www.tradingview.com/news/cnbctv:5a6abcd72094b:0/",
-     "Filed under SEBI Regulation 30; the company says it is not a related-party transaction."
-    ]
-   ]
-  },
-  {
-   "name": "Deals and stake sales",
-   "count": "3 companies",
-   "cue": "An acquisition of joint-venture stakes and an institutional block purchase.",
-   "stocks": [
-    [
-     "Larsen & Toubro",
-     "LT",
-     null,
-     "Media report",
-     "Signed agreements on Tuesday to buy the remaining 49% of L&T-MHI Power Boilers and L&T-MHI Power Turbine Generators from Mitsubishi Heavy Industries and Mitsubishi Electric for ₹661.50 cr in cash; both become wholly owned subsidiaries.",
+     "Won an order of about ₹375 cr from Ambuja Concrete North, a wholly owned subsidiary of Ambuja Cements, to build a 2.9 million tonnes a year cement grinding unit at Kalyan, Maharashtra.",
      "Overnight",
-     "https://www.airnews.in/articles/36f251f4e7-larsen-toubro-clears-661-50-crore-buyout-to-take-full-control-of-mhi-power-joint-ventures",
-     "Completion is expected by 31 Mar 2027, subject to closing conditions; part of the payment is deferred."
-    ],
-    [
-     "Syrma SGS Technology",
-     "SYRMA",
-     null,
-     "Media report",
-     "SBI Mutual Fund bought about 44.03 lakh shares, worth about ₹711 cr, in NSE block deals on Tuesday; sellers included four individual shareholders and Modern Die Casting LLP.",
-     "Overnight",
-     "https://thereader.ai/news/market/stocks-in-news-nse-bse-lt-vedanta-aluminium-jio-financial-maruti-suzuki-can-fin-homes-and-bls-international-6b2b1ec340a2119f6944d631",
-     "The deal took place during Tuesday's session."
-    ],
-    [
-     "Grasim Industries",
-     "GRASIM",
-     null,
-     "Media report",
-     "Its subsidiary Aditya Birla Renewables completed the acquisition of Solenergi Power from Shell.",
-     "After close",
-     "https://businessupturn.com/business/sensex-nifty-today-live-nse-stock-market-updates-dec-22-2026-8-30-pm/",
-     "The deal value was not stated in the filing summary."
-    ]
-   ]
-  },
-  {
-   "name": "Board approvals and buybacks",
-   "count": "2 companies",
-   "cue": "A buyback and an interim dividend with record dates next week.",
-   "stocks": [
-    [
-     "Vedanta Aluminium Metal",
-     "VAML",
-     null,
-     "Media report",
-     "The board approved a buyback of up to ₹3,400 cr, covering up to 8 crore shares or about 2.05% of paid-up equity, via a tender offer; the record date is 29 Dec.",
-     "Overnight",
-     "https://thereader.ai/news/market/stocks-in-news-nse-bse-lt-vedanta-aluminium-jio-financial-maruti-suzuki-can-fin-homes-and-bls-international-6b2b1ec340a2119f6944d631",
-     "Board approval was on 22 Dec; it is the company's first buyback since listing."
-    ],
-    [
-     "Can Fin Homes",
-     "CANFINHOME",
-     null,
-     "Media report",
-     "Declared an interim dividend for FY27 equal to 425% of face value; the record date is 29 Dec and payment is due by 20 Jan.",
-     "Overnight",
-     "https://thereader.ai/news/market/stocks-in-news-nse-bse-lt-vedanta-aluminium-jio-financial-maruti-suzuki-can-fin-homes-and-bls-international-6b2b1ec340a2119f6944d631",
-     ""
+     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
+     "Scope covers civil, structural, mechanical, electrical and instrumentation work plus commissioning."
     ]
    ]
   },
   {
    "name": "Fund raising",
-   "count": "1 company",
-   "cue": "A preferential issue approved after Tuesday's close.",
+   "count": "3 companies",
+   "cue": "A QIP, a subsidiary share allotment and overseas borrowing.",
    "stocks": [
     [
-     "BLS International Services",
-     "BLSE",
+     "PC Jeweller",
+     "PCJEWELLER",
      null,
      "Media report",
-     "The board approved raising up to ₹975 cr through a preferential issue: up to ₹645 cr of fully convertible warrants and up to ₹330 cr of optionally convertible debentures; promoter Diwakar Aggarwal proposes to take up warrants worth up to ₹160 cr.",
-     "After close",
-     "https://www.equitybulls.com/news/381075/bls-international-board-approves-fundraise-up-975-crore",
-     "The issue needs shareholder and regulatory approvals; an EGM is scheduled for 15 Jan 2027."
+     "Launched a Qualified Institutional Placement of up to ₹480 cr after the QIP committee met on Monday 28 Dec.",
+     "Overnight",
+     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
+     "A QIP is open to institutional buyers only."
+    ],
+    [
+     "Lloyds Metals and Energy",
+     "LLOYDSME",
+     null,
+     "Media report",
+     "Received an allotment of 3.5 crore equity shares in subsidiary Thriveni Earthmovers and Infra for a total of ₹606.76 cr.",
+     "Overnight",
+     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
+     ""
+    ],
+    [
+     "Indian Bank",
+     "INDIANB",
+     null,
+     "Media report",
+     "Raised US$300 million of five-year funding through its GIFT City branch.",
+     "Overnight",
+     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
+     "The bank says the funding strengthens its long-term foreign currency position."
     ]
    ]
   },
   {
    "name": "Company announcements",
    "count": "2 companies",
-   "cue": "A regulatory letter and a supply disruption disclosed since Tuesday's close or during the day.",
+   "cue": "An overseas capital injection and a cybersecurity disclosure.",
    "stocks": [
     [
-     "Dr. Reddy's Laboratories",
-     "DRREDDY",
+     "Bharat Forge",
+     "BHARATFORG",
      null,
      "Media report",
-     "Received a USFDA post-application action letter dated 22 Dec after a pre-license inspection of its biologics facility at Bachupally, Hyderabad; the company says it does not affect any currently approved or pipeline products.",
-     "After close",
-     "https://businessupturn.com/business/dr-reddys-laboratories-receives-usfda-post-application-action-letter/",
-     "On 19 Dec the company disclosed a USFDA complete response letter for its abatacept biosimilar."
+     "Announced ₹284 cr of investment in wholly owned subsidiaries: US$25 million (₹233.84 cr) in Bharat Forge America and €5 million (₹49.96 cr) in Bharat Forge Global Holding, Germany.",
+     "Overnight",
+     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
+     "Both subsidiaries stay wholly owned."
     ],
     [
-     "Maruti Suzuki India",
-     "MARUTI",
+     "CreditAccess Grameen",
+     "CREDITACC",
      null,
      "Media report",
-     "Said a fire on 12 Dec at supplier Krishna Maruti's plant in Manesar could cut FY27 car production by up to about 35,000 units, roughly 1.2% of annual capacity.",
+     "Disclosed that it identified a cybersecurity incident on Monday 28 Dec and took precautionary and corrective measures.",
      "Overnight",
-     "https://www.thehawk.in/news/states-and-uts/haryana/maruti-suzuki-car-output-to-dip-by-35000-units-in-fy27-due-to-fire-at-suppliers-factory",
-     "The company is working with the supplier to restore component supplies; it reported no injuries."
+     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
+     "Its initial assessment found no financial loss to the company or its customers."
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a buyback tender offer?",
-  "text": "In a tender offer buyback, a company invites its shareholders to offer shares for purchase at a fixed price, up to a stated number of shares. Only shareholders on the record date are eligible, and the filing states the total size and the number of shares as a % of paid-up equity. Shares are accepted in proportion if more are offered than the company plans to buy."
+  "term": "What is a QIP?",
+  "text": "A Qualified Institutional Placement lets a listed company raise money by selling shares only to qualified institutional buyers such as mutual funds and insurers. The filing states the maximum amount, and shares are allotted after the issue closes. It adds to the number of shares outstanding."
  },
  "timeline": [
   [
@@ -224,67 +180,37 @@
   ],
   [
    "Today",
-   "IPO bidding continues (day 2)",
-   "Sagar Defence Engineering (about ₹3,409 cr), Supreet Chemicals (₹400 cr), Krishna Buildspace (about ₹135 cr) and SME issue Maharaja Polyfab (₹47.47 cr) opened on 22 Dec; all close 24 Dec."
+   "IPO bidding, day 2",
+   "Mainboard issues Oswal Cables, Shriram Food Industry, Transline Technologies and Conceptia Technologies are open for bidding."
   ],
   [
    "Today",
-   "SME IPOs close",
-   "Ecofuel Systems India (₹64.83 cr) and Neptune Holidays (₹33.18 cr) close for bidding."
-  ],
-  [
-   "24 Dec",
-   "Mainboard IPOs close",
-   "Sagar Defence, Supreet Chemicals and Krishna Buildspace bidding ends."
-  ],
-  [
-   "25 Dec",
-   "Market holiday",
-   "NSE and BSE are closed for Christmas."
-  ],
-  [
-   "29 Dec",
    "Record dates",
    "Vedanta Aluminium Metal buyback and Can Fin Homes interim dividend."
+  ],
+  [
+   "Today",
+   "Monthly derivatives expiry",
+   "December monthly futures and options contracts expire."
   ]
  ],
  "tips": [
-  "A buyback filing states its size as a % of paid-up equity; check that figure rather than the rupee total alone.",
-  "A preferential issue needs shareholder and regulatory approvals, so the filing date is not the completion date.",
-  "A regulator's action letter is a stage in a process; the company's own statement says what it does and does not affect."
+  "A QIP filing gives the maximum amount; the final amount raised is known only after the issue closes.",
+  "Order announcements are worth reading against the company's yearly revenue, not the rupee figure alone.",
+  "A company's own statement on a cybersecurity incident says what was and was not affected; early assessments can change."
  ],
  "sources": [
   [
-   "bbntimes – Sensex and Nifty close, 22 Dec",
-   "https://www.bbntimes.com/global-economy/bse-sensex-falls-446-points-to-82-831-as-oil-and-us-yields-weigh"
+   "Business Standard – Stocks to watch, 29 Dec",
+   "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html"
   ],
   [
-   "The Reader – GIFT Nifty, Asia and US close, 23 Dec",
-   "https://thereader.ai/news/market/live-gift-nifty-signals-cautious-start-as-oil-rallies-3-kospi-jumps-2-6b2b255807b7024231ea2dcb"
+   "Business Standard – Stock market live, 29 Dec",
+   "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
   ],
   [
-   "The Reader – Stocks in news, 23 Dec",
-   "https://thereader.ai/news/market/stocks-in-news-nse-bse-lt-vedanta-aluminium-jio-financial-maruti-suzuki-can-fin-homes-and-bls-international-6b2b1ec340a2119f6944d631"
-  ],
-  [
-   "Airnews – L&T buyout of MHI power joint ventures, 22 Dec",
-   "https://www.airnews.in/articles/36f251f4e7-larsen-toubro-clears-661-50-crore-buyout-to-take-full-control-of-mhi-power-joint-ventures"
-  ],
-  [
-   "Equitybulls – BLS International fundraise, 22 Dec",
-   "https://www.equitybulls.com/news/381075/bls-international-board-approves-fundraise-up-975-crore"
-  ],
-  [
-   "Business Upturn – Dr. Reddy's USFDA letter, 22 Dec",
-   "https://businessupturn.com/business/dr-reddys-laboratories-receives-usfda-post-application-action-letter/"
-  ],
-  [
-   "The Hawk (IANS) – Maruti Suzuki supplier fire, 22 Dec",
-   "https://www.thehawk.in/news/states-and-uts/haryana/maruti-suzuki-car-output-to-dip-by-35000-units-in-fy27-due-to-fire-at-suppliers-factory"
-  ],
-  [
-   "Outlook Money – IPOs this week",
-   "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-sagar-defence-supreet-chemicals-and-krishna-buildspace-among-six-ipos-issue"
+   "The Hawk (IANS) – Sensex and Nifty close, 28 Dec",
+   "https://www.thehawk.in/news/economy-and-business/market/sensex-jumps-340-points-nifty-closes-above-25390-as-banking-realty-stocks-rally"
   ]
  ]
 }
