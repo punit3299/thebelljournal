@@ -76,3 +76,26 @@ US EN is for an international audience: ET first, no India-only wording.
 
 ### First comment
 One specific, neutral question about today's hook that a viewer can answer in a few words, in the video's language, then "News only, not investment advice." No URL (not clickable, looks like spam), no "comment below", and never ask whether to buy or sell or where a price will go. Different wording each day.
+
+## IPO Shorts (market = `ipo`, added 30 Dec 2026)
+A THIRD pair of Shorts, only on days with real IPO news. Everything above (format rules, voice, two channels, publishing, safety scan) applies unchanged; this section replaces the source and the metadata.
+
+SOURCE: https://raw.githubusercontent.com/punit3299/thebelljournal/main/ipo.json — the PUBLIC, facts-only IPO desk, refreshed daily at about 8:37 AM IST. Its `date` must equal today's India date; if not, poll every 2 minutes for up to 20 minutes, then stop with "No IPO Short today: desk not refreshed". NEVER use the private IPO dashboard artifact, Groww, INDmoney or any broker/GMP site, and never open them for this task.
+
+POST ONLY IF one of these is true today (India date), strongest hook first:
+1. an IPO opens for bidding today (its Bidding row starts today);
+2. a mainboard IPO lists today (a `soon` row dated today about listing);
+3. today is the last day to apply for an IPO that this channel has NOT covered in the last 7 days.
+Otherwise stop with "No IPO Short today: nothing new". Never invent urgency.
+
+REPEAT GUARD: keep $HOME/mnt/free-voice/ipo_covered.json as {"YYYY-MM-DD": ["Company", ...]}. Read it first; drop entries older than 14 days; after publishing, add today's companies. Do not post if the hook's companies were all covered in the last 7 days, and never publish more than 3 IPO Shorts in any Monday-Sunday week (count the file's dates).
+
+CONTENT: 2-3 IPOs at most, the biggest or best-known first. Per IPO say only: what the company does, price band, lot size (and minimum amount), issue size, open and close dates, listing date, fresh issue vs offer for sale. US IPOs only as one extra line inside the same Short when a deal prices that week; never a separate US IPO Short.
+NEVER: grey market premium (GMP), subscription figures or demand, "apply", "avoid", "subscribe to this IPO", expected listing price or gain, verdicts, ratings, analyst or broker views, or anything about how an earlier IPO moved after listing. Run the same word scan as the desk before publishing (gmp, grey market, premium, subscri, apply, avoid, likely, listing gain, probability, verdict, rating, target) over the title, description, tags, comment and the spoken script.
+
+TITLES (aim 60 characters): EN "<N> IPOs Open Now, Close <D Mon> | IPO News Today" or "<Company> IPO Opens Today | IPO News Today"; HI "<Company> IPO आज खुला | IPO News Today" or "<N> IPO अभी खुले · <D Mon> को बंद | IPO News Today".
+DESCRIPTION: as in Metadata above, but line 1 is "IPO news today, <full date>: <hook fact>" (HI: Devanagari sentence containing "IPO news today"), line 2 names each IPO with its price band and close date, and add one line "Always read the Red Herring Prospectus before any decision." (HI: "किसी भी फैसले से पहले Red Herring Prospectus जरूर पढ़ें।").
+HASHTAGS (exactly 3): EN "#IPO #<Company> #StockMarket"; HI "#IPO #<Company> #शेयरबाजार".
+TAGS: EN ipo news today, ipo, mainboard ipo, sme ipo, new ipo, ipo open today, the bell journal + company names. HI ipo news today, ipo news hindi, aaj ka ipo, नया ipo, आईपीओ, the bell journal hindi + company names.
+FIRST COMMENT: one neutral question about the businesses in the video (never about applying, allotment, listing gains or whether to buy), plus "News only, not investment advice."
+THUMBNAIL: the IPO template — kicker "IPO NEWS TODAY · INDIA" (HI "IPO आज · शेयर बाजार"), big value = the number of IPOs or the lead company name, sub line = close date. Keep all text between y=190 and y=1730.
