@@ -1,233 +1,257 @@
 {
  "format": "news",
  "market": "us",
- "date": "2026-12-23",
- "session_label": "Wed 23 Dec session",
- "prepared": "8:34 AM ET (7:04 PM IST)",
- "headline": "US futures edge up as PCE inflation and GDP data land",
- "lede": "US stock futures were slightly higher before the open after Tuesday's chip-led drop, with the Dow up about 0.3% and the Nasdaq 100 close to flat. November PCE inflation and the third estimate of Q3 GDP came out at 8:30 AM ET, while KB Home's results and a Hub Group auditor exit headline the company news.",
+ "date": "2026-12-29",
+ "session_label": "Tue 29 Dec session",
+ "prepared": "8:16 AM ET (6:46 PM IST)",
+ "headline": "US futures dip as Treasury yields top 5% and Cuba tensions linger",
+ "lede": "US stock futures were slightly lower before the open after Monday's small losses, with the 10-year Treasury yield above 5% and oil higher on fresh tanker attacks near the Strait of Hormuz. No major earnings are due, so index changes, a pipeline sale and a bank refinancing lead the company news in a holiday-thinned week.",
  "glance": [
-  "S&P 500 futures were up about 0.1%, Dow futures about 0.3% and Nasdaq 100 futures close to flat at about 5:30 AM ET, Reuters reported.",
-  "KB Home reported lower fourth-quarter revenue and orders after the close; BWX Technologies announced a $375M share repurchase; Hub Group's auditor will not stand for reappointment.",
-  "November PCE inflation (economists expected 3.7% year on year) and Q3 GDP (expected 4.3%) were due at 8:30 AM ET (7:00 PM IST).",
-  "Reuters reported China is weighing broad new rare-earth export curbs, while President Trump told the Wall Street Journal only Nvidia's Blackwell and future top chips should be curbed for China.",
-  "US markets close early at 1:00 PM ET (11:30 PM IST) on Thursday and are shut on Friday."
+  "S&P 500 futures were down about 0.1%, Dow futures about 0.1% to 0.2% and Nasdaq 100 futures about 0.2% in early trading, Reuters and Yahoo Finance reported.",
+  "S&P Dow Jones Indices said IonQ will join the S&P MidCap 400 and Flex's spin-off Axiom will join the S&P 500, both before the open on Jan. 4; NGL Energy Partners sold its Grand Mesa Pipeline interest.",
+  "American Airlines suspended its Cuba flights through Jan. 1 after US strikes on Havana, and Medical Properties Trust closed an $866M bank refinancing.",
+  "Home-price data is due at 9:00 AM ET (7:30 PM IST) and Consumer Confidence at 10:00 AM ET (8:30 PM IST); Fed meeting minutes follow on Wednesday at 2:00 PM ET (12:30 AM IST Thursday).",
+  "The 10-year Treasury yield rose above 5% for the first time since Dec. 4, and CME Group data show about an 83% chance of a rate hike after the January meeting."
  ],
  "signal": {
-  "label": "S&P 500 futures · about 5:30 AM ET",
-  "value": "+0.1%",
-  "change": "vs Tuesday's close",
-  "dir": "up",
+  "label": "S&P 500 futures · about 5:45 AM ET",
+  "value": "−0.1%",
+  "change": "vs Monday's close",
+  "dir": "dn",
   "note": "Futures are an indicator of early mood, not a forecast. Readings differed slightly between sources."
  },
  "last": {
-  "label": "Last session · Tue 22 Dec",
+  "label": "Last session · Mon 28 Dec",
   "rows": [
    [
     "S&P 500",
-    "−0.42%",
+    "−0.16%",
     "dn"
    ],
    [
     "Nasdaq Composite",
-    "−1.08%",
+    "−0.38%",
     "dn"
    ],
    [
     "Dow Jones",
-    "−0.04%",
+    "−0.11%",
     "dn"
    ]
   ]
  },
  "cues": [
   [
+   "dn",
+   "S&P 500 futures",
+   "Slightly lower in early trading after Monday's decline, with Cuba and AI-spending worries cited by Reuters.",
+   "−0.1%"
+  ],
+  [
    "up",
-   "Dow futures",
-   "Dow futures rose about 0.3% and S&P 500 futures about 0.1%, Reuters reported at 5:27 AM ET",
+   "10-year Treasury yield",
+   "Rose above 5% for the first time since Dec. 4, reaching about 5.09% in early trading; the 2-year was about 4.89%.",
+   "5.09%"
+  ],
+  [
+   "up",
+   "Oil (WTI crude)",
+   "Higher after reports of attacks on two more tankers in the Strait of Hormuz.",
+   "+1.5%"
+  ],
+  [
+   "up",
+   "Gold",
+   "Spot gold was modestly higher in early trading.",
    "+0.3%"
   ],
   [
-   "fl",
-   "Nasdaq 100 futures",
-   "Tech-heavy futures were close to flat after Tuesday's chip-led fall",
-   "+0.0%"
-  ],
-  [
-   "fl",
-   "US chip export bill",
-   "The House passed the bill on Monday; Trump told the Wall Street Journal only sales of Nvidia's Blackwell and future top chips to China should be curbed, Reuters reported",
-   "Pending"
-  ],
-  [
-   "up",
-   "Rare earths",
-   "Reuters reported China is weighing broad new restrictions on rare-earth exports; US-listed rare-earth miners rose in pre-market trade",
-   "Report"
-  ],
-  [
    "dn",
-   "Crude oil",
-   "Oil fell after a five-day gain, as Trump said he had no immediate plans to resume strikes on Iran; Brent was down about 2.6%",
-   "−2.6%"
+   "Bitcoin",
+   "Slightly lower over the past 24 hours.",
+   "−0.4%"
   ],
   [
    "fl",
-   "US 10-year yield",
-   "The 10-year Treasury yield was near 5.0%; markets largely price a 25-basis-point Fed rate hike in January, per CME Group data",
-   "About 5.0%"
+   "US dollar index",
+   "Little changed in early trading.",
+   "−0.02%"
   ],
   [
    "up",
-   "Asia",
-   "MSCI's Asia-Pacific index gained 0.36% in early trade; Kospi rose more than 1%, Hang Seng 1.8% and Nikkei slipped 0.4%, Reuters reported",
-   "+0.36%"
+   "Fed rate-hike odds",
+   "CME Group data show about an 83% chance of a hike after the January meeting.",
+   "82.7%"
+  ],
+  [
+   "fl",
+   "Cuba and chip export law",
+   "Cuba cut diplomatic ties with Washington after US strikes on Havana. Separately, a chip export-control bill becomes law without President Trump's signature on Jan. 1 (AP).",
+   "—"
   ]
  ],
  "sectors": [
   {
-   "name": "Earnings",
-   "count": "1 company",
-   "cue": "A homebuilder reported fiscal fourth-quarter results after the close.",
+   "name": "Deals and mergers",
+   "count": "3 companies",
+   "cue": "A pipeline sale, plus index changes tied to a spin-off and an acquisition.",
    "stocks": [
     [
-     "KB Home",
-     "KBH",
+     "NGL Energy Partners",
+     "NGL",
      null,
      "Company release",
-     "Fourth-quarter revenue fell 9% to $1.54B and diluted EPS was $1.07, down from $1.55; net orders fell 24% and housing gross margin was 14.1%, down from 17.0%. For the first quarter it guided to 2,000–2,100 home deliveries and housing revenue of $900M–$950M, and said the first quarter should be the low point of the year.",
-     "After close",
-     "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html",
-     "Full-year revenue was $5.03B and diluted EPS $3.06, versus $6.24B and $6.15 a year earlier."
-    ]
-   ]
-  },
-  {
-   "name": "Deals and mergers",
-   "count": "1 company",
-   "cue": "A large chip-purchase plan was reported but not confirmed.",
-   "stocks": [
-    [
-     "Nvidia",
-     "NVDA",
-     null,
-     "Media report",
-     "The New York Times reported SpaceX is on track to buy about $250B of Nvidia chips next year; no party has confirmed the figure, according to Reuters.",
+     "Sold its Grand Mesa Pipeline interest (about 34% of a 550-mile crude line from Colorado to Oklahoma) and related terminals to an unnamed buyer; four sales together brought in about $500M, and proceeds will repurchase about 60% of its Class D preferred units and cut debt.",
      "Pre-market",
-     "https://kfgo.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/",
-     "Reports say; not confirmed by either company."
+     "https://finance.yahoo.com/energy/articles/ngl-energy-partners-lp-announces-113100912.html",
+     "Closing was expected the same day, according to the release."
+    ],
+    [
+     "Flex",
+     "FLEX",
+     null,
+     "Company release",
+     "S&P Dow Jones Indices said Axiom Solutions International, which Flex is spinning off (expected to complete Jan. 4), will join the S&P 500 before the open that day; Aptiv moves to the S&P SmallCap 600.",
+     "After close",
+     "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+     "The release and its table differ by one day on the timing of Aptiv's S&P 500 exit (Jan. 4 or Jan. 5)."
+    ],
+    [
+     "Aveanna Healthcare",
+     "AVAH",
+     null,
+     "Company release",
+     "S&P Dow Jones Indices said Aveanna will join the S&P SmallCap 600 before the open on Jan. 5, replacing Centerspace, which Independence Realty Trust is acquiring.",
+     "After close",
+     "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+     "The acquisition of Centerspace is pending closing conditions."
     ]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "2 companies",
-   "cue": "A share repurchase and an auditor change after the close.",
+   "count": "3 companies",
+   "cue": "A bank refinancing, a Cuba flight suspension and an index addition.",
    "stocks": [
     [
-     "BWX Technologies",
-     "BWXT",
+     "Medical Properties Trust",
+     "MPW",
      null,
-     "Company release",
-     "Announced a $375M share repurchase at about 4:10 PM ET (2:40 AM IST Wed).",
-     "After close",
-     "https://www.stocktitan.net/news/2026-12-22/",
-     ""
+     "SEC filing",
+     "Completed a new $866M three-year bank facility ($430M term loan plus a $436M revolver, undrawn at closing), extending bank debt maturities to December 2029 and cutting bank borrowings by about $100M.",
+     "Overnight",
+     "https://www.sec.gov/Archives/edgar/data/0001287865/000119312526510861/d175914dex991.htm",
+     "Release dated Dec. 28; details are in a Form 8-K."
     ],
     [
-     "Hub Group",
-     "HUBG",
+     "American Airlines",
+     "AAL",
      null,
      "Media report",
-     "Said Ernst & Young will not stand for reappointment as its 2026 auditor, citing governance and board-independence uncertainty; the company has also received a Nasdaq notice over late financial reports and asked for until Feb. 26 to comply.",
-     "After close",
-     "https://www.investing.com/news/stock-market-news/anthropic-climbs-premarket-chevron-exxonmobil-tick-lower-5102253",
-     "The announcement came at about 4:34 PM ET (3:04 AM IST Wed)."
-    ]
-   ]
-  },
-  {
-   "name": "Regulation and policy",
-   "count": "1 company",
-   "cue": "An FDA approval announced after the close.",
-   "stocks": [
+     "Suspended flights to Cuba through Jan. 1 after US strikes on Havana; it typically runs 22 to 24 daily flights between Miami and Cuba, and service to Venezuela, Jamaica and Mexico was also disrupted.",
+     "Pre-market",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/64472497/why-is-american-airlines-stock-falling-on-tuesday",
+     "Reported by Benzinga at 7:12 AM ET."
+    ],
     [
-     "Viatris",
-     "VTRS",
+     "IonQ",
+     "IONQ",
      null,
      "Company release",
-     "Announced FDA approval of Kladglo for acute pain at about 5:00 PM ET (3:30 AM IST Wed).",
+     "S&P Dow Jones Indices said IonQ will join the S&P MidCap 400 before the open on Monday, Jan. 4, replacing Equitable Holdings, which Corebridge Financial is acquiring.",
      "After close",
-     "https://www.stocktitan.net/news/2026-12-22/",
-     ""
+     "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+     "Index funds that track the S&P MidCap 400 adjust holdings on the effective date."
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is PCE inflation?",
-  "text": "PCE stands for personal consumption expenditures. The PCE price index tracks how much prices paid by US households change over time, and the Federal Reserve follows it closely. Core PCE leaves out food and energy, which swing a lot from month to month."
+  "term": "What is the 10-year Treasury yield?",
+  "text": "The 10-year Treasury yield is the annual interest rate the US government pays to borrow money for ten years. It is quoted as a percentage rate, not a price. Because many loans, including mortgages, are priced off it, a rising yield usually means borrowing is getting costlier for companies and households, which is why markets follow it closely."
  },
  "timeline": [
   [
-   "4:00 AM ET (2:30 PM IST Wed)",
-   "US pre-market trading opens",
-   "Trading before the regular session has fewer buyers and sellers."
-  ],
-  [
-   "8:30 AM ET (7:00 PM IST)",
-   "November PCE inflation, Q3 GDP and jobless claims",
-   "Economists expected PCE prices up 3.7% from a year earlier (core 3.3% to 3.4%) and Q3 GDP confirmed at 4.3% annualised."
+   "9:00 AM ET (7:30 PM IST)",
+   "Home-price data",
+   "S&P Cotality Case-Shiller home price index for October is due by 9:00 AM ET."
   ],
   [
    "9:30 AM ET (8:00 PM IST)",
    "US stock market opens",
-   "Regular trading begins."
+   "Regular trading begins on the NYSE and Nasdaq."
   ],
   [
-   "After the close",
-   "Earnings after the close: none from major companies confirmed",
-   "No large company with an after-close report today was confirmed in our check."
+   "10:00 AM ET (8:30 PM IST)",
+   "Consumer Confidence",
+   "The Conference Board's December consumer confidence reading is due."
   ],
   [
-   "Thu 1:00 PM ET (11:30 PM IST)",
-   "Early close for Christmas",
-   "US markets close early on Thursday and are shut on Friday."
+   "Earnings after the close",
+   "No major reports",
+   "Yahoo Finance listed no notable company earnings for today."
+  ],
+  [
+   "IPOs",
+   "None scheduled",
+   "Renaissance Capital said no IPOs were scheduled for the holiday-thinned final week of the year, though small issuers may still join."
+  ],
+  [
+   "Wed 2:00 PM ET (Thu 12:30 AM IST)",
+   "Fed meeting minutes",
+   "The Federal Reserve publishes minutes of its December meeting."
+  ],
+  [
+   "Mon Jan. 4 (before the open)",
+   "Index changes take effect",
+   "IonQ joins the S&P MidCap 400 and Axiom joins the S&P 500, per S&P Dow Jones Indices."
   ]
  ],
  "tips": [
-  "Pre-market trading before 9:30 AM ET has fewer buyers and sellers, so prices can swing more than during regular hours.",
-  "A bill passed by Congress becomes law only after the President signs it, so its effect on companies depends on what happens next.",
-  "For Indian investors in US shares, a change in the rupee-dollar rate changes the rupee value of holdings even if the share price does not move."
+  "Read the change, not the level: a rate moving from 4.9% to 5.1% tells you more about direction than the number alone.",
+  "Holiday weeks often have thin trading, so even routine news can move the market more than usual. Check when a company announcement was published before reading anything into it.",
+  "If you invest in US assets from India, a weaker rupee against the dollar raises the rupee value of dollar holdings, and a stronger rupee does the opposite. Currency moves can add to or offset the market's own change."
  ],
  "sources": [
   [
-   "Reuters via KFGO: US stock futures steady before inflation data",
-   "https://kfgo.com/2026/12/23/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+   "Yahoo Finance — Stock market today, Dec. 29",
+   "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
   ],
   [
-   "Investing.com: Anthropic climbs premarket; Chevron, ExxonMobil tick lower",
-   "https://www.investing.com/news/stock-market-news/anthropic-climbs-premarket-chevron-exxonmobil-tick-lower-5102253"
+   "Reuters via Investing.com — US stock futures slip",
+   "https://za.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-4645307"
   ],
   [
-   "Yahoo Finance: KB Home reports 2026 fourth quarter and full year results",
-   "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html"
+   "Benzinga — Stock market today, futures and company news",
+   "https://www.benzinga.com/markets/equities/26/12/64471016/stock-market-today-dow-jones-sp-500-futures-fall-as-trump-faces-backlash-on-cuba-attacks-ionq-and-skhy-in-focus"
   ],
   [
-   "Yahoo Finance: How major US stock indexes fared Tuesday 12/22/2026",
-   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
+   "Yahoo Finance — How major US stock indexes fared Monday",
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
   ],
   [
-   "Stock Titan: Company news, Dec. 22, 2026",
-   "https://www.stocktitan.net/news/2026-12-22/"
+   "S&P Dow Jones Indices via PR Newswire — Flex, IonQ index changes",
+   "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html"
   ],
   [
-   "Reuters via Yahoo Finance: Asia stocks edge higher as Trump casts doubt on chip curbs",
-   "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html"
+   "NGL Energy Partners release via Yahoo Finance",
+   "https://finance.yahoo.com/energy/articles/ngl-energy-partners-lp-announces-113100912.html"
   ],
   [
-   "Invezz: Dow futures ahead of PCE data",
-   "https://invezz.com/nz/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens"
+   "Medical Properties Trust release (SEC exhibit 99.1)",
+   "https://www.sec.gov/Archives/edgar/data/0001287865/000119312526510861/d175914dex991.htm"
+  ],
+  [
+   "Benzinga — American Airlines suspends Cuba flights",
+   "https://www.benzinga.com/trading-ideas/movers/26/12/64472497/why-is-american-airlines-stock-falling-on-tuesday"
+  ],
+  [
+   "Associated Press — chip export bill",
+   "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
+  ],
+  [
+   "Renaissance Capital — US IPO week ahead",
+   "https://www.renaissancecapital.com/IPO-Center/News/123197/US-IPO-Week-Ahead-Holiday-lull-sets-in-as-2026-wraps-up"
   ]
  ]
 }
