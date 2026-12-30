@@ -3,7 +3,7 @@
  "market": "us",
  "date": "2026-12-30",
  "session_label": "Wed 30 Dec session",
- "prepared": "8:16 AM ET (6:46 PM IST)",
+ "prepared": "8:16 AM ET (6:46 PM IST), updated 9:55 AM ET",
  "headline": "US futures edge up as Fed minutes and a 5% Treasury yield loom",
  "lede": "US stock futures were slightly higher before the open, led by Nasdaq 100 futures, after Tuesday's losses, with the 10-year Treasury yield near 5% and oil lower. No major earnings are due, so a data-centre financing, a tender offer and a security incident at Google lead the company news.",
  "glance": [
@@ -99,8 +99,8 @@
  "sectors": [
   {
    "name": "Company announcements",
-   "count": "3 companies",
-   "cue": "A data-centre financing and contract, a security incident at Google and a small rights offering.",
+   "count": "5 companies",
+   "cue": "A data-centre financing and contract, a security incident at Google, a leaked video at Kering, a legal settlement at Reckitt and a small rights offering.",
    "stocks": [
     [
      "Sharon AI",
@@ -123,6 +123,26 @@
      "Reported by Investing.com at 6:54 AM ET; Reuters carried the same disclosure."
     ],
     [
+     "Kering (US-traded ADR)",
+     "PPRUY",
+     null,
+     "Media report",
+     "The owner of Gucci is dealing with leaked footage in which its CEO spoke dismissively of the brand's top-spending clients; its Paris shares were down 3.9% at 11:17 GMT, Reuters reported.",
+     "Pre-market",
+     "https://www.marketscreener.com/news/kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows-ce7959d8df8eff25",
+     "A Kering spokesperson said the comments, taken in isolation, do not reflect the discussion."
+    ],
+    [
+     "Reckitt (US-traded ADR)",
+     "RBGLY",
+     null,
+     "Media report",
+     "The maker of Dettol and Enfamil baby formula will pay up to $425M to settle more than 15,000 US claims about its preterm formula, Reuters reported.",
+     "Pre-market",
+     "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/reckitt-to-pay-up-to-us425-million-to-settle-over-15000-us-baby-formula-claims/",
+     "Reckitt did not admit liability and suspended a £500M share buyback to help fund the settlement."
+    ],
+    [
      "Rafael Holdings",
      "RFL",
      null,
@@ -131,6 +151,63 @@
      "Pre-market",
      "https://www.globenewswire.com/news-release/2026/12/30/3428464/0/en/rafael-holdings-announces-intention-to-conduct-rights-offering-of-up-to-12-0-million-of-units-consisting-of-class-b-common-stock-and-warrants.html",
      "The record date is not set, no one has committed to buy unsubscribed units, and the offering needs an SEC registration statement not yet filed."
+    ]
+   ]
+  },
+  {
+   "name": "Sector news",
+   "count": "5 companies",
+   "cue": "Cybersecurity shares rose before the open after a run of reported cyberattacks, including a code theft at Google.",
+   "stocks": [
+    [
+     "Palo Alto Networks",
+     "PANW",
+     null,
+     "Media report",
+     "Sells network and cloud security to companies. Shares were up about 3.4% before the open, Investing.com reported at 6:54 AM ET.",
+     "Pre-market",
+     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
+     "Reported as part of a wider rise in cybersecurity shares."
+    ],
+    [
+     "CrowdStrike",
+     "CRWD",
+     null,
+     "Media report",
+     "Protects company computers and servers from hackers. Shares were up about 3.6% before the open, Investing.com reported at 6:54 AM ET.",
+     "Pre-market",
+     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
+     "Reported as part of a wider rise in cybersecurity shares."
+    ],
+    [
+     "Okta",
+     "OKTA",
+     null,
+     "Media report",
+     "Runs login and identity checks for businesses. Shares were up about 4.3% before the open, Investing.com reported at 6:54 AM ET.",
+     "Pre-market",
+     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
+     "Reported as part of a wider rise in cybersecurity shares."
+    ],
+    [
+     "Zscaler",
+     "ZS",
+     null,
+     "Media report",
+     "Secures companies' internet traffic through the cloud. Shares were up about 3.7% before the open, Investing.com reported at 6:54 AM ET.",
+     "Pre-market",
+     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
+     "Reported as part of a wider rise in cybersecurity shares."
+    ],
+    [
+     "Fortinet",
+     "FTNT",
+     null,
+     "Media report",
+     "Makes firewalls and other network security products. Shares were up about 3.2% before the open, Investing.com reported at 6:54 AM ET.",
+     "Pre-market",
+     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
+     "Reported as part of a wider rise in cybersecurity shares."
     ]
    ]
   },
@@ -252,6 +329,14 @@
   [
    "Renaissance Capital — US IPO week ahead",
    "https://www.renaissancecapital.com/IPO-Center/News/123197/US-IPO-Week-Ahead-Holiday-lull-sets-in-as-2026-wraps-up"
+  ],
+  [
+   "Reuters via MarketScreener — Kering shares",
+   "https://www.marketscreener.com/news/kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows-ce7959d8df8eff25"
+  ],
+  [
+   "Reuters via BNN Bloomberg — Reckitt settlement",
+   "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/reckitt-to-pay-up-to-us425-million-to-settle-over-15000-us-baby-formula-claims/"
   ]
  ]
 }
