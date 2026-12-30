@@ -1,195 +1,196 @@
 {
  "format": "news",
  "market": "us",
- "date": "2026-12-29",
- "session_label": "Tue 29 Dec session",
+ "date": "2026-12-30",
+ "session_label": "Wed 30 Dec session",
  "prepared": "8:16 AM ET (6:46 PM IST)",
- "headline": "US futures dip as Treasury yields top 5% and Cuba tensions linger",
- "lede": "US stock futures were slightly lower before the open after Monday's small losses, with the 10-year Treasury yield above 5% and oil higher on fresh tanker attacks near the Strait of Hormuz. No major earnings are due, so index changes, a pipeline sale and a bank refinancing lead the company news in a holiday-thinned week.",
+ "headline": "US futures edge up as Fed minutes and a 5% Treasury yield loom",
+ "lede": "US stock futures were slightly higher before the open, led by Nasdaq 100 futures, after Tuesday's losses, with the 10-year Treasury yield near 5% and oil lower. No major earnings are due, so a data-centre financing, a tender offer and a security incident at Google lead the company news.",
  "glance": [
-  "S&P 500 futures were down about 0.1%, Dow futures about 0.1% to 0.2% and Nasdaq 100 futures about 0.2% in early trading, Reuters and Yahoo Finance reported.",
-  "S&P Dow Jones Indices said IonQ will join the S&P MidCap 400 and Flex's spin-off Axiom will join the S&P 500, both before the open on Jan. 4; NGL Energy Partners sold its Grand Mesa Pipeline interest.",
-  "American Airlines suspended its Cuba flights through Jan. 1 after US strikes on Havana, and Medical Properties Trust closed an $866M bank refinancing.",
-  "Home-price data is due at 9:00 AM ET (7:30 PM IST) and Consumer Confidence at 10:00 AM ET (8:30 PM IST); Fed meeting minutes follow on Wednesday at 2:00 PM ET (12:30 AM IST Thursday).",
-  "The 10-year Treasury yield rose above 5% for the first time since Dec. 4, and CME Group data show about an 83% chance of a rate hike after the January meeting."
+  "S&P 500 futures were up about 0.1%, Dow futures about 0.1% and Nasdaq 100 futures about 0.5% at 7:19 AM ET, Reuters reported.",
+  "Sharon AI announced a $330M private placement and a $920M GPU contract; Alphabet said a hacker stole code from two Gemini AI models, and cybersecurity shares rose in pre-market trading (Investing.com).",
+  "A cash tender offer for Sportsman's Warehouse began on Dec. 29, and Jasper Therapeutics stockholders approved the conversions tied to its Kira merger.",
+  "Chicago PMI is due at 9:45 AM ET (8:15 PM IST) and Fed meeting minutes at 2:00 PM ET (12:30 AM IST Thursday); the NYSE is closed on Friday for New Year's Day.",
+  "The 10-year Treasury yield was near 5.06% and CME Group data put the chance of a January rate hike at about 85%."
  ],
  "signal": {
-  "label": "S&P 500 futures · about 5:45 AM ET",
-  "value": "−0.1%",
-  "change": "vs Monday's close",
-  "dir": "dn",
+  "label": "S&P 500 futures · 7:19 AM ET",
+  "value": "+0.1%",
+  "change": "vs Tuesday's close",
+  "dir": "up",
   "note": "Futures are an indicator of early mood, not a forecast. Readings differed slightly between sources."
  },
  "last": {
-  "label": "Last session · Mon 28 Dec",
+  "label": "Last session · Tue 29 Dec",
   "rows": [
    [
     "S&P 500",
-    "−0.16%",
+    "−0.3%",
     "dn"
    ],
    [
     "Nasdaq Composite",
-    "−0.38%",
+    "−0.6%",
     "dn"
    ],
    [
     "Dow Jones",
-    "−0.11%",
+    "−0.1%",
     "dn"
    ]
   ]
  },
  "cues": [
   [
-   "dn",
+   "up",
    "S&P 500 futures",
-   "Slightly lower in early trading after Monday's decline, with Cuba and AI-spending worries cited by Reuters.",
-   "−0.1%"
+   "Slightly higher before the open; Nasdaq 100 futures were up more (about 0.5%), Reuters reported.",
+   "+0.1%"
   ],
   [
    "up",
    "10-year Treasury yield",
-   "Rose above 5% for the first time since Dec. 4, reaching about 5.09% in early trading; the 2-year was about 4.89%.",
-   "5.09%"
-  ],
-  [
-   "up",
-   "Oil (WTI crude)",
-   "Higher after reports of attacks on two more tankers in the Strait of Hormuz.",
-   "+1.5%"
-  ],
-  [
-   "up",
-   "Gold",
-   "Spot gold was modestly higher in early trading.",
-   "+0.3%"
+   "Near 5% in early trading after topping 5% on Tuesday; Reuters said rising interest rates weigh on the AI trade.",
+   "≈5.06%"
   ],
   [
    "dn",
+   "Oil (WTI crude)",
+   "Lower in early trading, a day after tanker-attack headlines near the Strait of Hormuz.",
+   "−2.5%"
+  ],
+  [
+   "dn",
+   "Gold",
+   "Slightly lower as yields climbed.",
+   "−0.3%"
+  ],
+  [
+   "up",
    "Bitcoin",
-   "Slightly lower over the past 24 hours.",
-   "−0.4%"
+   "Slightly higher over the past 24 hours.",
+   "+0.7%"
+  ],
+  [
+   "up",
+   "US dollar index",
+   "Little changed to slightly higher against the euro.",
+   "+0.08%"
+  ],
+  [
+   "up",
+   "Cybersecurity shares",
+   "Rose in pre-market trading after Alphabet disclosed a code theft at its AI unit, Investing.com reported at 6:54 AM ET.",
+   "+3% to +4%"
   ],
   [
    "fl",
-   "US dollar index",
-   "Little changed in early trading.",
-   "−0.02%"
+   "Chip export bill",
+   "A bill restricting Chinese access to advanced chips becomes law in the new year without President Trump's signature, per AP and Reuters.",
+   "—"
   ],
   [
    "up",
    "Fed rate-hike odds",
-   "CME Group data show about an 83% chance of a hike after the January meeting.",
-   "82.7%"
-  ],
-  [
-   "fl",
-   "Cuba and chip export law",
-   "Cuba cut diplomatic ties with Washington after US strikes on Havana. Separately, a chip export-control bill becomes law without President Trump's signature on Jan. 1 (AP).",
-   "—"
+   "CME Group data put the chance of a quarter-point hike in January at about 85%, Reuters reported.",
+   "≈85%"
   ]
  ],
  "sectors": [
   {
-   "name": "Deals and mergers",
+   "name": "Company announcements",
    "count": "3 companies",
-   "cue": "A pipeline sale, plus index changes tied to a spin-off and an acquisition.",
+   "cue": "A data-centre financing and contract, a security incident at Google and a small rights offering.",
    "stocks": [
     [
-     "NGL Energy Partners",
-     "NGL",
+     "Sharon AI",
+     "SHAZ",
      null,
      "Company release",
-     "Sold its Grand Mesa Pipeline interest (about 34% of a 550-mile crude line from Colorado to Oklahoma) and related terminals to an unnamed buyer; four sales together brought in about $500M, and proceeds will repurchase about 60% of its Class D preferred units and cut debt.",
+     "Announced an oversubscribed $330M private placement anchored by Oaktree-managed funds, with closing expected in early January, and separately signed a roughly $920M, 4.75-year GPU contract for about 10.6 MW of capacity with an unnamed US AI company.",
      "Pre-market",
-     "https://finance.yahoo.com/energy/articles/ngl-energy-partners-lp-announces-113100912.html",
-     "Closing was expected the same day, according to the release."
+     "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+     "About $100M of the proceeds buys convertible notes in the developer of the Albury Technology Park in Australia; the customer must prepay 25% of the contract (about $230M). Both releases were dated 7:00 AM ET."
     ],
     [
-     "Flex",
-     "FLEX",
+     "Alphabet",
+     "GOOGL",
      null,
-     "Company release",
-     "S&P Dow Jones Indices said Axiom Solutions International, which Flex is spinning off (expected to complete Jan. 4), will join the S&P 500 before the open that day; Aptiv moves to the S&P SmallCap 600.",
-     "After close",
-     "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
-     "The release and its table differ by one day on the timing of Aptiv's S&P 500 exit (Jan. 4 or Jan. 5)."
+     "Media report",
+     "Disclosed that a hacker used an employee credential to enter a cloud testing environment on Dec. 24-25 and stole code from two Gemini AI models; Google said it blocked access and found no evidence that customer, user or training data was accessed.",
+     "Pre-market",
+     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
+     "Reported by Investing.com at 6:54 AM ET; Reuters carried the same disclosure."
     ],
     [
-     "Aveanna Healthcare",
-     "AVAH",
+     "Rafael Holdings",
+     "RFL",
      null,
      "Company release",
-     "S&P Dow Jones Indices said Aveanna will join the S&P SmallCap 600 before the open on Jan. 5, replacing Centerspace, which Independence Realty Trust is acquiring.",
-     "After close",
-     "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
-     "The acquisition of Centerspace is pending closing conditions."
+     "Announced its intention to run a rights offering of up to $12.0M, giving each Class A and Class B holder one non-transferable right to buy units of one Class B share plus a warrant.",
+     "Pre-market",
+     "https://www.globenewswire.com/news-release/2026/12/30/3428464/0/en/rafael-holdings-announces-intention-to-conduct-rights-offering-of-up-to-12-0-million-of-units-consisting-of-class-b-common-stock-and-warrants.html",
+     "The record date is not set, no one has committed to buy unsubscribed units, and the offering needs an SEC registration statement not yet filed."
     ]
    ]
   },
   {
-   "name": "Company announcements",
-   "count": "3 companies",
-   "cue": "A bank refinancing, a Cuba flight suspension and an index addition.",
+   "name": "Deals and mergers",
+   "count": "2 companies",
+   "cue": "A cash tender offer began and a merger-related stockholder vote passed.",
    "stocks": [
     [
-     "Medical Properties Trust",
-     "MPW",
-     null,
-     "SEC filing",
-     "Completed a new $866M three-year bank facility ($430M term loan plus a $436M revolver, undrawn at closing), extending bank debt maturities to December 2029 and cutting bank borrowings by about $100M.",
-     "Overnight",
-     "https://www.sec.gov/Archives/edgar/data/0001287865/000119312526510861/d175914dex991.htm",
-     "Release dated Dec. 28; details are in a Form 8-K."
-    ],
-    [
-     "American Airlines",
-     "AAL",
-     null,
-     "Media report",
-     "Suspended flights to Cuba through Jan. 1 after US strikes on Havana; it typically runs 22 to 24 daily flights between Miami and Cuba, and service to Venezuela, Jamaica and Mexico was also disrupted.",
-     "Pre-market",
-     "https://www.benzinga.com/trading-ideas/movers/26/12/64472497/why-is-american-airlines-stock-falling-on-tuesday",
-     "Reported by Benzinga at 7:12 AM ET."
-    ],
-    [
-     "IonQ",
-     "IONQ",
+     "Sportsman's Warehouse",
+     "SPWH",
      null,
      "Company release",
-     "S&P Dow Jones Indices said IonQ will join the S&P MidCap 400 before the open on Monday, Jan. 4, replacing Equitable Holdings, which Corebridge Financial is acquiring.",
+     "A subsidiary of Great Outdoors Group began its cash tender offer for all outstanding Sportsman's Warehouse shares on Dec. 29, under the merger agreement signed on Dec. 14.",
      "After close",
-     "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
-     "Index funds that track the S&P MidCap 400 adjust holdings on the effective date."
+     "https://www.joplinglobe.com/region/national_business/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc/article_ae6cfdfc-7a2b-50b9-b2d0-d727dfefb1da.html",
+     "The release does not state a total deal value; the offer remains subject to the conditions in the tender documents."
+    ],
+    [
+     "Jasper Therapeutics",
+     "JSPR",
+     null,
+     "SEC filing",
+     "Stockholders approved the issuance of common stock on conversion of preferred stock from its Kira Pharmaceuticals acquisition and from a private placement; conversion is expected at 5:00 PM ET on Jan. 4 at about 2.03 common shares per preferred share.",
+     "Overnight",
+     "https://www.sec.gov/Archives/edgar/data/0001788028/000121390026133826/ea0316909-8k_jasper.htm",
+     "Form 8-K signed Dec. 30; the vote took place on Dec. 29. Conversion is limited by holders' beneficial-ownership caps."
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is the 10-year Treasury yield?",
-  "text": "The 10-year Treasury yield is the annual interest rate the US government pays to borrow money for ten years. It is quoted as a percentage rate, not a price. Because many loans, including mortgages, are priced off it, a rising yield usually means borrowing is getting costlier for companies and households, which is why markets follow it closely."
+  "term": "What is a tender offer?",
+  "text": "A tender offer is a public offer by a buyer to purchase shares directly from a company's shareholders, usually for cash and within a set time window. It is often the first step of an acquisition agreed with the company's board, and it can be completed only if conditions such as a minimum number of shares tendered and regulatory clearances are met."
  },
  "timeline": [
   [
-   "9:00 AM ET (7:30 PM IST)",
-   "Home-price data",
-   "S&P Cotality Case-Shiller home price index for October is due by 9:00 AM ET."
-  ],
-  [
-   "9:30 AM ET (8:00 PM IST)",
+   "9:30 AM ET (7:00 PM IST)",
    "US stock market opens",
    "Regular trading begins on the NYSE and Nasdaq."
   ],
   [
-   "10:00 AM ET (8:30 PM IST)",
-   "Consumer Confidence",
-   "The Conference Board's December consumer confidence reading is due."
+   "9:45 AM ET (8:15 PM IST)",
+   "Chicago PMI",
+   "The December Chicago purchasing managers' index is due; MNI's consensus is for 56, per Yahoo Finance."
+  ],
+  [
+   "10:30 AM ET (9:00 PM IST)",
+   "EIA crude inventories",
+   "The weekly US crude oil inventory report is due."
+  ],
+  [
+   "2:00 PM ET (12:30 AM IST Thu)",
+   "Fed meeting minutes",
+   "The Federal Reserve publishes minutes of its Dec. 8-9 meeting."
   ],
   [
    "Earnings after the close",
    "No major reports",
-   "Yahoo Finance listed no notable company earnings for today."
+   "Yahoo Finance and Premarket Daily listed no major company earnings; only small companies such as Taylor Devices were listed, with timing to be announced."
   ],
   [
    "IPOs",
@@ -197,57 +198,56 @@
    "Renaissance Capital said no IPOs were scheduled for the holiday-thinned final week of the year, though small issuers may still join."
   ],
   [
-   "Wed 2:00 PM ET (Thu 12:30 AM IST)",
-   "Fed meeting minutes",
-   "The Federal Reserve publishes minutes of its December meeting."
-  ],
-  [
-   "Mon Jan. 4 (before the open)",
-   "Index changes take effect",
-   "IonQ joins the S&P MidCap 400 and Axiom joins the S&P 500, per S&P Dow Jones Indices."
+   "Fri Jan. 1",
+   "Markets closed",
+   "The NYSE and Nasdaq are closed for New Year's Day; trading continues on Thursday."
   ]
  ],
  "tips": [
-  "Read the change, not the level: a rate moving from 4.9% to 5.1% tells you more about direction than the number alone.",
-  "Holiday weeks often have thin trading, so even routine news can move the market more than usual. Check when a company announcement was published before reading anything into it.",
+  "A yield or rate is quoted as a percentage, so compare it with where it was a week ago rather than reading the number alone.",
+  "Many announcements are timed for 7:00 AM ET, before the market opens; check the publish time and read the release itself, not only the headline.",
   "If you invest in US assets from India, a weaker rupee against the dollar raises the rupee value of dollar holdings, and a stronger rupee does the opposite. Currency moves can add to or offset the market's own change."
  ],
  "sources": [
   [
-   "Yahoo Finance — Stock market today, Dec. 29",
-   "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+   "Yahoo Finance — Stock market today, Dec. 30",
+   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
   ],
   [
-   "Reuters via Investing.com — US stock futures slip",
-   "https://za.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-4645307"
+   "Reuters via AOL — Wall St futures subdued as AI jitters persist",
+   "https://www.aol.com/articles/wall-st-futures-subdued-ai-111442000.html"
   ],
   [
-   "Benzinga — Stock market today, futures and company news",
-   "https://www.benzinga.com/markets/equities/26/12/64471016/stock-market-today-dow-jones-sp-500-futures-fall-as-trump-faces-backlash-on-cuba-attacks-ionq-and-skhy-in-focus"
+   "AP via Yahoo Finance — How major US stock indexes fared Tuesday",
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
   ],
   [
-   "Yahoo Finance — How major US stock indexes fared Monday",
-   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+   "Investing.com — Cybersecurity stocks rise premarket",
+   "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244"
   ],
   [
-   "S&P Dow Jones Indices via PR Newswire — Flex, IonQ index changes",
-   "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html"
+   "Sharon AI release via PR Newswire — $330M financing",
+   "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html"
   ],
   [
-   "NGL Energy Partners release via Yahoo Finance",
-   "https://finance.yahoo.com/energy/articles/ngl-energy-partners-lp-announces-113100912.html"
+   "Sharon AI release via PR Newswire — GPU contract",
+   "https://www.prnewswire.com/news-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years-302976349.html"
   ],
   [
-   "Medical Properties Trust release (SEC exhibit 99.1)",
-   "https://www.sec.gov/Archives/edgar/data/0001287865/000119312526510861/d175914dex991.htm"
+   "Rafael Holdings release via GlobeNewswire",
+   "https://www.globenewswire.com/news-release/2026/12/30/3428464/0/en/rafael-holdings-announces-intention-to-conduct-rights-offering-of-up-to-12-0-million-of-units-consisting-of-class-b-common-stock-and-warrants.html"
   ],
   [
-   "Benzinga — American Airlines suspends Cuba flights",
-   "https://www.benzinga.com/trading-ideas/movers/26/12/64472497/why-is-american-airlines-stock-falling-on-tuesday"
+   "Great Outdoors Group tender offer release via PR Newswire",
+   "https://www.joplinglobe.com/region/national_business/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc/article_ae6cfdfc-7a2b-50b9-b2d0-d727dfefb1da.html"
   ],
   [
-   "Associated Press — chip export bill",
-   "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
+   "SEC — Jasper Therapeutics Form 8-K",
+   "https://www.sec.gov/Archives/edgar/data/0001788028/000121390026133826/ea0316909-8k_jasper.htm"
+  ],
+  [
+   "Squawk News — Dec. 30 market brief",
+   "https://squawknews.com/brief/livecast/2026-12-30"
   ],
   [
    "Renaissance Capital — US IPO week ahead",
