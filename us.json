@@ -1,342 +1,431 @@
 {
  "format": "news",
  "market": "us",
- "date": "2026-12-30",
- "session_label": "Wed 30 Dec session",
- "prepared": "8:16 AM ET (6:46 PM IST), updated 9:55 AM ET",
- "headline": "US futures edge up as Fed minutes and a 5% Treasury yield loom",
- "lede": "US stock futures were slightly higher before the open, led by Nasdaq 100 futures, after Tuesday's losses, with the 10-year Treasury yield near 5% and oil lower. No major earnings are due, so a data-centre financing, a tender offer and a security incident at Google lead the company news.",
+ "date": "2026-12-31",
+ "session_label": "Thu 31 Dec session",
+ "prepared": "8:32 AM ET (7:02 PM IST)",
+ "headline": "US futures slip as oil jumps 6% and copper tariff nears",
+ "lede": "US stock futures were lower before the last session of 2026, after three straight daily losses. Oil jumped about 6% on a report that the US is weighing new strikes on Iran, and copper rose after President Trump set a 15% tariff on refined copper imports from Jan. 1.",
  "glance": [
-  "S&P 500 futures were up about 0.1%, Dow futures about 0.1% and Nasdaq 100 futures about 0.5% at 7:19 AM ET, Reuters reported.",
-  "Sharon AI announced a $330M private placement and a $920M GPU contract; Alphabet said a hacker stole code from two Gemini AI models, and cybersecurity shares rose in pre-market trading (Investing.com).",
-  "A cash tender offer for Sportsman's Warehouse began on Dec. 29, and Jasper Therapeutics stockholders approved the conversions tied to its Kira merger.",
-  "Chicago PMI is due at 9:45 AM ET (8:15 PM IST) and Fed meeting minutes at 2:00 PM ET (12:30 AM IST Thursday); the NYSE is closed on Friday for New Year's Day.",
-  "The 10-year Treasury yield was near 5.06% and CME Group data put the chance of a January rate hike at about 85%."
+  "S&P 500 futures were down about 0.25% and Nasdaq 100 futures about 0.26% at 8:07 AM ET, Benzinga reported. The falls were near 0.5% half an hour earlier.",
+  "Copper miners rose before the open after the tariff order; Freeport-McMoRan was up about 11.6%, Reuters reported at about 6 AM ET.",
+  "Caris Life Sciences will join the S&P SmallCap 600 on Jan. 5, and Papa John's will leave it.",
+  "The weekly jobless claims report was scheduled for 8:30 AM ET (7:00 PM IST); its figure was not available when this edition was prepared.",
+  "US stocks trade a full day until 4:00 PM ET (2:30 AM IST Friday); markets are closed on Friday for New Year's Day."
  ],
  "signal": {
-  "label": "S&P 500 futures · 7:19 AM ET",
-  "value": "+0.1%",
-  "change": "vs Tuesday's close",
-  "dir": "up",
-  "note": "Futures are an indicator of early mood, not a forecast. Readings differed slightly between sources."
+  "label": "S&P 500 futures · 8:07 AM ET",
+  "value": "−0.25%",
+  "change": "vs Wednesday's close",
+  "dir": "dn",
+  "note": "Futures are an indicator of early mood, not a forecast."
  },
  "last": {
-  "label": "Last session · Tue 29 Dec",
+  "label": "Last session · Wed 30 Dec",
   "rows": [
    [
     "S&P 500",
-    "−0.3%",
+    "−0.84%",
     "dn"
    ],
    [
     "Nasdaq Composite",
-    "−0.6%",
+    "−0.83%",
     "dn"
    ],
    [
     "Dow Jones",
-    "−0.1%",
+    "−0.98%",
     "dn"
    ]
   ]
  },
  "cues": [
   [
-   "up",
+   "dn",
    "S&P 500 futures",
-   "Slightly higher before the open; Nasdaq 100 futures were up more (about 0.5%), Reuters reported.",
-   "+0.1%"
+   "Lower before the open; Nasdaq 100 futures were down about 0.26% (Benzinga, 8:07 AM ET). Earlier falls were near 0.5%.",
+   "−0.25%"
   ],
   [
    "up",
+   "Oil (Brent crude)",
+   "Rose after The New York Times reported that President Trump is weighing new strikes on Iran. US crude rose 6.2% (Reuters, 6:30 AM ET).",
+   "+6.1%"
+  ],
+  [
+   "up",
+   "Copper (London)",
+   "Rose as much as 9% overnight after the US tariff order, then gave back much of the gain (Reuters, 5 AM ET).",
+   "+2.6%"
+  ],
+  [
+   "fl",
    "10-year Treasury yield",
-   "Near 5% in early trading after topping 5% on Tuesday; Reuters said rising interest rates weigh on the AI trade.",
+   "Little changed and still above 5%, a level that raises borrowing costs across the economy (Yahoo Finance).",
    "≈5.06%"
   ],
   [
    "dn",
-   "Oil (WTI crude)",
-   "Lower in early trading, a day after tanker-attack headlines near the Strait of Hormuz.",
-   "−2.5%"
-  ],
-  [
-   "dn",
-   "Gold",
-   "Slightly lower as yields climbed.",
-   "−0.3%"
-  ],
-  [
-   "up",
-   "Bitcoin",
-   "Slightly higher over the past 24 hours.",
-   "+0.7%"
-  ],
-  [
-   "up",
-   "US dollar index",
-   "Little changed to slightly higher against the euro.",
-   "+0.08%"
-  ],
-  [
-   "up",
-   "Cybersecurity shares",
-   "Rose in pre-market trading after Alphabet disclosed a code theft at its AI unit, Investing.com reported at 6:54 AM ET.",
-   "+3% to +4%"
-  ],
-  [
-   "fl",
-   "Chip export bill",
-   "A bill restricting Chinese access to advanced chips becomes law in the new year without President Trump's signature, per AP and Reuters.",
+   "Federal Reserve",
+   "Minutes of the Dec. 8-9 meeting showed almost all officials expect more rate rises. The Fed's rate is now 4% to 4.25% (Quartz).",
    "—"
   ],
   [
    "up",
-   "Fed rate-hike odds",
-   "CME Group data put the chance of a quarter-point hike in January at about 85%, Reuters reported.",
-   "≈85%"
+   "Bitcoin",
+   "Rose above $51,000 after progress on a plan to protect it from quantum computers (Investing.com).",
+   "≈+6% in 24h"
+  ],
+  [
+   "up",
+   "US dollar index",
+   "Touched a 22-month high in early trading (Reuters).",
+   "+0.06%"
+  ],
+  [
+   "fl",
+   "US-China trade",
+   "President Trump signed a law banning Chinese cars from the US market, Bloomberg reported.",
+   "—"
   ]
  ],
  "sectors": [
   {
-   "name": "Company announcements",
-   "count": "5 companies",
-   "cue": "A data-centre financing and contract, a security incident at Google, a leaked video at Kering, a legal settlement at Reckitt and a small rights offering.",
-   "stocks": [
-    [
-     "Sharon AI",
-     "SHAZ",
-     null,
-     "Company release",
-     "Announced an oversubscribed $330M private placement anchored by Oaktree-managed funds, with closing expected in early January, and separately signed a roughly $920M, 4.75-year GPU contract for about 10.6 MW of capacity with an unnamed US AI company.",
-     "Pre-market",
-     "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
-     "About $100M of the proceeds buys convertible notes in the developer of the Albury Technology Park in Australia; the customer must prepay 25% of the contract (about $230M). Both releases were dated 7:00 AM ET."
-    ],
-    [
-     "Alphabet",
-     "GOOGL",
-     null,
-     "Media report",
-     "Disclosed that a hacker used an employee credential to enter a cloud testing environment on Dec. 24-25 and stole code from two Gemini AI models; Google said it blocked access and found no evidence that customer, user or training data was accessed.",
-     "Pre-market",
-     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
-     "Reported by Investing.com at 6:54 AM ET; Reuters carried the same disclosure."
-    ],
-    [
-     "Kering (US-traded ADR)",
-     "PPRUY",
-     null,
-     "Media report",
-     "The owner of Gucci is dealing with leaked footage in which its CEO spoke dismissively of the brand's top-spending clients; its Paris shares were down 3.9% at 11:17 GMT, Reuters reported.",
-     "Pre-market",
-     "https://www.marketscreener.com/news/kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows-ce7959d8df8eff25",
-     "A Kering spokesperson said the comments, taken in isolation, do not reflect the discussion."
-    ],
-    [
-     "Reckitt (US-traded ADR)",
-     "RBGLY",
-     null,
-     "Media report",
-     "The maker of Dettol and Enfamil baby formula will pay up to $425M to settle more than 15,000 US claims about its preterm formula, Reuters reported.",
-     "Pre-market",
-     "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/reckitt-to-pay-up-to-us425-million-to-settle-over-15000-us-baby-formula-claims/",
-     "Reckitt did not admit liability and suspended a £500M share buyback to help fund the settlement."
-    ],
-    [
-     "Rafael Holdings",
-     "RFL",
-     null,
-     "Company release",
-     "Announced its intention to run a rights offering of up to $12.0M, giving each Class A and Class B holder one non-transferable right to buy units of one Class B share plus a warrant.",
-     "Pre-market",
-     "https://www.globenewswire.com/news-release/2026/12/30/3428464/0/en/rafael-holdings-announces-intention-to-conduct-rights-offering-of-up-to-12-0-million-of-units-consisting-of-class-b-common-stock-and-warrants.html",
-     "The record date is not set, no one has committed to buy unsubscribed units, and the offering needs an SEC registration statement not yet filed."
-    ]
-   ]
-  },
-  {
    "name": "Sector news",
-   "count": "5 companies",
-   "cue": "Cybersecurity shares rose before the open after a run of reported cyberattacks, including a code theft at Google.",
+   "count": "16 companies",
+   "cue": "Five shared causes: a new US copper tariff, a jump in oil, a rise in bitcoin, a run of cyberattacks and a chip export bill.",
    "stocks": [
     [
-     "Palo Alto Networks",
-     "PANW",
+     "Freeport-McMoRan",
+     "FCX",
      null,
      "Media report",
-     "Sells network and cloud security to companies. Shares were up about 3.4% before the open, Investing.com reported at 6:54 AM ET.",
+     "The largest US copper miner. President Trump set a 15% tariff on refined copper imports from Jan. 1. Shares were up about 11.6% before the open, Reuters reported at about 6 AM ET.",
      "Pre-market",
-     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
-     "Reported as part of a wider rise in cybersecurity shares."
+     "https://whbl.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/",
+     "Freeport supplies about 70% of US refined copper, according to its 2025 annual report (Benzinga). The 15% tariff on refined copper imports starts Jan. 1 and rises to 30% a year later; ores, concentrates and scrap are excluded."
+    ],
+    [
+     "Southern Copper",
+     "SCCO",
+     null,
+     "Media report",
+     "Mines and refines copper in Peru and Mexico. Shares were up about 7.3% before the open after the US copper tariff, Reuters reported at about 6 AM ET.",
+     "Pre-market",
+     "https://whbl.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/",
+     "The 15% tariff on refined copper imports starts Jan. 1 and rises to 30% a year later; ores, concentrates and scrap are excluded."
+    ],
+    [
+     "Hudbay Minerals",
+     "HBM",
+     null,
+     "Media report",
+     "A Canadian copper and gold miner. Shares were up about 11.7% before the open after the US copper tariff, Reuters reported at about 6 AM ET.",
+     "Pre-market",
+     "https://whbl.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/",
+     "The 15% tariff on refined copper imports starts Jan. 1 and rises to 30% a year later; ores, concentrates and scrap are excluded."
+    ],
+    [
+     "Teck Resources",
+     "TECK",
+     null,
+     "Media report",
+     "A Canadian copper and zinc miner. Shares were up about 5.8% before the open after the US copper tariff, Reuters reported at about 6 AM ET.",
+     "Pre-market",
+     "https://whbl.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/",
+     "The 15% tariff on refined copper imports starts Jan. 1 and rises to 30% a year later; ores, concentrates and scrap are excluded."
+    ],
+    [
+     "Nvidia",
+     "NVDA",
+     null,
+     "Media report",
+     "The largest maker of AI chips. Shares were down about 1.2% before the open, Benzinga reported at 8:07 AM ET.",
+     "Pre-market",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/64525811/whats-going-on-with-nvidia-stock-on-thursday-6",
+     "A US bill restricting China's access to advanced AI chips is expected to become law in early January without the president's signature (Bloomberg)."
+    ],
+    [
+     "Micron",
+     "MU",
+     null,
+     "Media report",
+     "Makes memory chips for computers and data centres. Shares were down about 1.4% before the open, Reuters reported at about 6 AM ET.",
+     "Pre-market",
+     "https://whbl.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/",
+     "A US bill restricting China's access to advanced AI chips is expected to become law in early January without the president's signature (Bloomberg)."
+    ],
+    [
+     "AMD",
+     "AMD",
+     null,
+     "Media report",
+     "Makes processors and AI chips. Shares were down about 1% before the open, Reuters reported at about 6 AM ET.",
+     "Pre-market",
+     "https://whbl.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/",
+     "A US bill restricting China's access to advanced AI chips is expected to become law in early January without the president's signature (Bloomberg)."
+    ],
+    [
+     "Strategy",
+     "MSTR",
+     null,
+     "Media report",
+     "Holds 855,000 bitcoin, more than any other listed company. Shares were up about 6.6% before the open after bitcoin rose above $51,000, Investing.com reported at 7:34 AM.",
+     "Pre-market",
+     "https://ca.investing.com/news/stock-market-news/why-is-strategy-stock-surging-on-new-years-eve-93CH-5033094",
+     "It spent $242.6M buying back its preferred shares instead of adding bitcoin, the report said."
+    ],
+    [
+     "Coinbase",
+     "COIN",
+     null,
+     "Media report",
+     "Runs the largest US crypto exchange. Shares were up about 3.5% before the open as bitcoin rose, Investing.com reported at 7:34 AM.",
+     "Pre-market",
+     "https://ca.investing.com/news/stock-market-news/why-is-coinbase-stock-rallying-on-new-years-eve-93CH-5033095",
+     "Bitcoin gained roughly 6% over 24 hours after progress on a plan to protect it from quantum computers."
+    ],
+    [
+     "Rubrik",
+     "RBRK",
+     null,
+     "Media report",
+     "Backs up and protects company data from attacks. Shares were up about 5.6% before the open as recent cyberattacks stayed in focus, Investing.com reported in early trading.",
+     "Pre-market",
+     "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html",
+     "The shares had already risen about 10% on Wednesday."
     ],
     [
      "CrowdStrike",
      "CRWD",
      null,
      "Media report",
-     "Protects company computers and servers from hackers. Shares were up about 3.6% before the open, Investing.com reported at 6:54 AM ET.",
+     "Protects company computers from hackers. Shares were up about 3.1% before the open as recent cyberattacks stayed in focus, Investing.com reported in early trading.",
      "Pre-market",
-     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
-     "Reported as part of a wider rise in cybersecurity shares."
+     "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html",
+     "Google disclosed a code theft on Tuesday, and UK distributor RS Group said an attack could cut revenue by up to £100M."
     ],
     [
-     "Okta",
-     "OKTA",
+     "APA Corp",
+     "APA",
      null,
      "Media report",
-     "Runs login and identity checks for businesses. Shares were up about 4.3% before the open, Investing.com reported at 6:54 AM ET.",
+     "An oil and gas producer in the US, Egypt and the North Sea. Reuters named it among US producers whose shares gained in 2026 as crude climbed; oil rose more than 5% again on Thursday.",
      "Pre-market",
-     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
-     "Reported as part of a wider rise in cybersecurity shares."
+     "https://boereport.com/2026/12/31/crudes-wild-ride-fuels-banner-2026-for-us-oil-and-gas-stocks/",
+     "Its shares are up about 76% in 2026, Reuters reported on Thursday."
     ],
     [
-     "Zscaler",
-     "ZS",
+     "United Airlines",
+     "UAL",
      null,
      "Media report",
-     "Secures companies' internet traffic through the cloud. Shares were up about 3.7% before the open, Investing.com reported at 6:54 AM ET.",
-     "Pre-market",
-     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
-     "Reported as part of a wider rise in cybersecurity shares."
+     "One of the largest US airlines, with jet fuel among its biggest costs. Oil rose about 6% overnight, a day after a fall in oil had lifted its shares by about 2.4% (Benzinga, Wednesday 12:22 PM ET).",
+     "Overnight",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/64511262/delta-shares-rise-as-falling-oil-prices-lift-airline-stocks",
+     "Oil rose after The New York Times reported that President Trump is weighing new strikes on Iran; Reuters gave the 6% figure at 6:30 AM ET."
     ],
     [
-     "Fortinet",
-     "FTNT",
+     "American Airlines",
+     "AAL",
      null,
      "Media report",
-     "Makes firewalls and other network security products. Shares were up about 3.2% before the open, Investing.com reported at 6:54 AM ET.",
-     "Pre-market",
-     "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
-     "Reported as part of a wider rise in cybersecurity shares."
+     "One of the largest US airlines, with jet fuel among its biggest costs. Oil rose about 6% overnight, a day after a fall in oil had lifted its shares by about 2.1% (Benzinga, Wednesday 12:22 PM ET).",
+     "Overnight",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/64511262/delta-shares-rise-as-falling-oil-prices-lift-airline-stocks",
+     "Oil rose after The New York Times reported that President Trump is weighing new strikes on Iran; Reuters gave the 6% figure at 6:30 AM ET."
+    ],
+    [
+     "Delta Air Lines",
+     "DAL",
+     null,
+     "Media report",
+     "One of the largest US airlines, with jet fuel among its biggest costs. Oil rose about 6% overnight, a day after a fall in oil had lifted its shares by about 1.9% (Benzinga, Wednesday 12:22 PM ET).",
+     "Overnight",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/64511262/delta-shares-rise-as-falling-oil-prices-lift-airline-stocks",
+     "Oil rose after The New York Times reported that President Trump is weighing new strikes on Iran; Reuters gave the 6% figure at 6:30 AM ET."
+    ],
+    [
+     "Southwest Airlines",
+     "LUV",
+     null,
+     "Media report",
+     "One of the largest US airlines, with jet fuel among its biggest costs. Oil rose about 6% overnight, a day after a fall in oil had lifted its shares by about 2.7% (Benzinga, Wednesday 12:22 PM ET).",
+     "Overnight",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/64511262/delta-shares-rise-as-falling-oil-prices-lift-airline-stocks",
+     "Oil rose after The New York Times reported that President Trump is weighing new strikes on Iran; Reuters gave the 6% figure at 6:30 AM ET."
+    ]
+   ]
+  },
+  {
+   "name": "Company announcements",
+   "count": "3 companies",
+   "cue": "Two index changes and two conditional power agreements.",
+   "stocks": [
+    [
+     "Caris Life Sciences",
+     "CAI",
+     null,
+     "Company release",
+     "Sells genetic tests that help doctors choose cancer treatment. It will join the S&P SmallCap 600 index before the open on Tuesday, Jan. 5, S&P Dow Jones Indices said.",
+     "After close",
+     "https://www.prnewswire.com/news-releases/trinzic-and-caris-life-sciences-set-to-join-sp-smallcap-600-302976693.html",
+     "It replaces NCR Atleos, which Brink's is buying. Shares were up about 5.3% before the open, Investing.com reported."
+    ],
+    [
+     "Papa John's",
+     "PZZA",
+     null,
+     "Company release",
+     "The pizza chain will leave the S&P SmallCap 600 index before the open on Tuesday, Jan. 5, S&P Dow Jones Indices said.",
+     "After close",
+     "https://www.prnewswire.com/news-releases/trinzic-and-caris-life-sciences-set-to-join-sp-smallcap-600-302976693.html",
+     "S&P said the company is no longer representative of the small-cap market."
+    ],
+    [
+     "Liberty Energy",
+     "LBRT",
+     null,
+     "SEC filing",
+     "An oilfield services company that also builds power projects. Its units signed two agreements covering about 600 megawatts of power generation.",
+     "After close",
+     "https://www.sec.gov/Archives/edgar/data/0001694028/000169402826000077/lbrt-20261230.htm",
+     "The projects go ahead only if the customer gives notice to proceed, which it may withhold. The customers and contract values are not named."
     ]
    ]
   },
   {
    "name": "Deals and mergers",
-   "count": "2 companies",
-   "cue": "A cash tender offer began and a merger-related stockholder vote passed.",
+   "count": "1 company",
+   "cue": "A small purchase in oil drilling outside the US.",
    "stocks": [
     [
-     "Sportsman's Warehouse",
-     "SPWH",
+     "Patterson-UTI",
+     "PTEN",
      null,
      "Company release",
-     "A subsidiary of Great Outdoors Group began its cash tender offer for all outstanding Sportsman's Warehouse shares on Dec. 29, under the merger agreement signed on Dec. 14.",
-     "After close",
-     "https://www.joplinglobe.com/region/national_business/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc/article_ae6cfdfc-7a2b-50b9-b2d0-d727dfefb1da.html",
-     "The release does not state a total deal value; the offer remains subject to the conditions in the tender documents."
-    ],
-    [
-     "Jasper Therapeutics",
-     "JSPR",
-     null,
-     "SEC filing",
-     "Stockholders approved the issuance of common stock on conversion of preferred stock from its Kira Pharmaceuticals acquisition and from a private placement; conversion is expected at 5:00 PM ET on Jan. 4 at about 2.03 common shares per preferred share.",
-     "Overnight",
-     "https://www.sec.gov/Archives/edgar/data/0001788028/000121390026133826/ea0316909-8k_jasper.htm",
-     "Form 8-K signed Dec. 30; the vote took place on Dec. 29. Conversion is limited by holders' beneficial-ownership caps."
+     "A US oil and gas drilling contractor. It agreed to buy Ensign Energy's drilling business in Argentina for $45M in cash.",
+     "Pre-market",
+     "https://finance.yahoo.com/energy/articles/patterson-uti-acquire-ensigns-argentina-120000433.html",
+     "The business runs two drilling rigs. The deal is expected to close early in 2027."
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a tender offer?",
-  "text": "A tender offer is a public offer by a buyer to purchase shares directly from a company's shareholders, usually for cash and within a set time window. It is often the first step of an acquisition agreed with the company's board, and it can be completed only if conditions such as a minimum number of shares tendered and regulatory clearances are met."
+  "term": "What is an import tariff?",
+  "text": "An import tariff is a tax a government charges on goods brought into the country. The importer pays it at the border, so the cost can be passed on to factories and shoppers. Tariffs are meant to favour local producers. Metals often move between countries before a tariff starts, because buyers try to bring stock in early."
  },
  "timeline": [
+  [
+   "8:30 AM ET (7:00 PM IST)",
+   "Weekly jobless claims",
+   "New claims for unemployment benefits; the forecast was 190,000 after 181,000 a week earlier."
+  ],
   [
    "9:30 AM ET (8:00 PM IST)",
    "US stock market opens",
    "Regular trading begins on the NYSE and Nasdaq."
   ],
   [
-   "9:45 AM ET (8:15 PM IST)",
-   "Chicago PMI",
-   "The December Chicago purchasing managers' index is due; MNI's consensus is for 56, per Yahoo Finance."
+   "Later this morning",
+   "Natural gas inventories",
+   "The weekly US natural gas storage report from the Energy Information Administration is due."
   ],
   [
-   "10:30 AM ET (9:00 PM IST)",
-   "EIA crude inventories",
-   "The weekly US crude oil inventory report is due."
-  ],
-  [
-   "2:00 PM ET (12:30 AM IST Thu)",
-   "Fed meeting minutes",
-   "The Federal Reserve publishes minutes of its Dec. 8-9 meeting."
+   "2:00 PM ET (12:30 AM IST Fri)",
+   "Bond market closes early",
+   "US stocks trade a full session until 4:00 PM ET (2:30 AM IST Friday)."
   ],
   [
    "Earnings after the close",
    "No major reports",
-   "Yahoo Finance and Premarket Daily listed no major company earnings; only small companies such as Taylor Devices were listed, with timing to be announced."
-  ],
-  [
-   "IPOs",
-   "None scheduled",
-   "Renaissance Capital said no IPOs were scheduled for the holiday-thinned final week of the year, though small issuers may still join."
+   "Yahoo Finance listed no notable company earnings for Thursday."
   ],
   [
    "Fri Jan. 1",
    "Markets closed",
-   "The NYSE and Nasdaq are closed for New Year's Day; trading continues on Thursday."
+   "US stock and bond markets are closed for New Year's Day. Trading resumes on Monday, Jan. 4."
   ]
  ],
  "tips": [
-  "A yield or rate is quoted as a percentage, so compare it with where it was a week ago rather than reading the number alone.",
-  "Many announcements are timed for 7:00 AM ET, before the market opens; check the publish time and read the release itself, not only the headline.",
-  "If you invest in US assets from India, a weaker rupee against the dollar raises the rupee value of dollar holdings, and a stronger rupee does the opposite. Currency moves can add to or offset the market's own change."
+  "A tariff can affect companies in the same industry differently. Check where a company produces and where it sells before comparing headlines.",
+  "Holiday weeks often have fewer trades than usual, so prices can swing more on the same news.",
+  "US assets are priced in dollars. For an investor in India, a weaker rupee raises the rupee value of dollar holdings and a stronger rupee lowers it, whatever the US market does."
  ],
  "sources": [
+  [
+   "Yahoo Finance — Stock market today, Dec. 31",
+   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+  ],
   [
    "Yahoo Finance — Stock market today, Dec. 30",
    "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
   ],
   [
-   "Reuters via AOL — Wall St futures subdued as AI jitters persist",
-   "https://www.aol.com/articles/wall-st-futures-subdued-ai-111442000.html"
+   "Reuters via WHBL — Wall St set for weakest year since 2022",
+   "https://whbl.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
   ],
   [
-   "AP via Yahoo Finance — How major US stock indexes fared Tuesday",
-   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   "Reuters via Yahoo Finance — Copper miners rise on tariff",
+   "https://finance.yahoo.com/markets/commodities/articles/copper-miners-rise-trump-announces-103355577.html"
   ],
   [
-   "Investing.com — Cybersecurity stocks rise premarket",
-   "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244"
+   "Reuters via Lufkin Daily News — Oil prices up 6%",
+   "https://lufkindailynews.com/news_reuters/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes/article_12fc310d-7df6-55fa-8264-22e459910316.html"
   ],
   [
-   "Sharon AI release via PR Newswire — $330M financing",
-   "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html"
+   "Reuters via Yahoo Finance — Oil and copper jump, dollar",
+   "https://finance.yahoo.com/markets/articles/stocks-dip-dollar-stands-tall-031513327.html"
   ],
   [
-   "Sharon AI release via PR Newswire — GPU contract",
-   "https://www.prnewswire.com/news-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years-302976349.html"
+   "Reuters via BOE Report — US oil and gas stocks in 2026",
+   "https://boereport.com/2026/12/31/crudes-wild-ride-fuels-banner-2026-for-us-oil-and-gas-stocks/"
   ],
   [
-   "Rafael Holdings release via GlobeNewswire",
-   "https://www.globenewswire.com/news-release/2026/12/30/3428464/0/en/rafael-holdings-announces-intention-to-conduct-rights-offering-of-up-to-12-0-million-of-units-consisting-of-class-b-common-stock-and-warrants.html"
+   "Quartz — Fed minutes",
+   "https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026"
   ],
   [
-   "Great Outdoors Group tender offer release via PR Newswire",
-   "https://www.joplinglobe.com/region/national_business/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc/article_ae6cfdfc-7a2b-50b9-b2d0-d727dfefb1da.html"
+   "Investing.com — Premarket movers",
+   "https://ca.investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5033068"
   ],
   [
-   "SEC — Jasper Therapeutics Form 8-K",
-   "https://www.sec.gov/Archives/edgar/data/0001788028/000121390026133826/ea0316909-8k_jasper.htm"
+   "Investing.com via Yahoo Finance — Cybersecurity stocks",
+   "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html"
   ],
   [
-   "Squawk News — Dec. 30 market brief",
-   "https://squawknews.com/brief/livecast/2026-12-30"
+   "Investing.com via Yahoo Finance — Bitcoin tops $51,000",
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html"
   ],
   [
-   "Renaissance Capital — US IPO week ahead",
-   "https://www.renaissancecapital.com/IPO-Center/News/123197/US-IPO-Week-Ahead-Holiday-lull-sets-in-as-2026-wraps-up"
+   "Bloomberg via Yahoo Finance — Chinese car ban",
+   "https://finance.yahoo.com/economy/policy/articles/trump-signs-chinese-car-ban-040150133.html"
   ],
   [
-   "Reuters via MarketScreener — Kering shares",
-   "https://www.marketscreener.com/news/kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows-ce7959d8df8eff25"
+   "Benzinga — Freeport and the copper tariff",
+   "https://www.benzinga.com/markets/commodities/26/12/64524958/freeport-mcmoran-soars-what-makes-it-a-potential-winner-from-trumps-tariffs"
   ],
   [
-   "Reuters via BNN Bloomberg — Reckitt settlement",
-   "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/reckitt-to-pay-up-to-us425-million-to-settle-over-15000-us-baby-formula-claims/"
+   "Benzinga — Airline shares and oil, Dec. 30",
+   "https://www.benzinga.com/trading-ideas/movers/26/12/64511262/delta-shares-rise-as-falling-oil-prices-lift-airline-stocks"
+  ],
+  [
+   "S&P Dow Jones Indices release via PR Newswire",
+   "https://www.prnewswire.com/news-releases/trinzic-and-caris-life-sciences-set-to-join-sp-smallcap-600-302976693.html"
+  ],
+  [
+   "SEC — Liberty Energy Form 8-K",
+   "https://www.sec.gov/Archives/edgar/data/0001694028/000169402826000077/lbrt-20261230.htm"
+  ],
+  [
+   "Patterson-UTI release via Yahoo Finance",
+   "https://finance.yahoo.com/energy/articles/patterson-uti-acquire-ensigns-argentina-120000433.html"
+  ],
+  [
+   "Benzinga — Nvidia and stock futures, Dec. 31",
+   "https://www.benzinga.com/trading-ideas/movers/26/12/64525811/whats-going-on-with-nvidia-stock-on-thursday-6"
   ]
  ]
 }
