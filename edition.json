@@ -3,7 +3,7 @@
  "market": "in",
  "date": "2026-12-31",
  "session_label": "Thu 31 Dec session",
- "prepared": "7:55 AM IST",
+ "prepared": "7:57 AM IST",
  "headline": "Nifty fell 0.78% on Wednesday; US stocks dropped for a third day",
  "lede": "Indian shares fell on Wednesday, with the Nifty 50 down 0.78% and the Sensex down 0.77%, and US stocks then fell for a third day. Since the close, Japan's SMBC set out a plan to take control of Yes Bank, and BHEL, Tejas Networks and JSW Energy reported new agreements.",
  "glance": [
@@ -14,11 +14,11 @@
   "Today is the last trading day of 2026; share allotment is expected for the Oswal Cables and Shriram Food Industry IPOs."
  ],
  "signal": {
-  "label": "GIFT Nifty · before the open",
-  "value": "—",
+  "label": "GIFT Nifty · 7:48 AM IST",
+  "value": "+116 pts",
   "change": "vs Nifty's Wednesday close",
   "dir": "",
-  "note": "No reading taken at 7:30 AM IST or later could be confirmed from a news outlet or the exchange before publication, so none is shown. GIFT Nifty is an indicator of the opening level, not a forecast for the day."
+  "note": "From Business Standard's 7:48 AM IST report, which also showed the contract down 9.5 points (0.04%) from its own previous close. GIFT Nifty is a futures contract, and futures often sit above the index itself. It is an indicator of the opening level, not a forecast for the day."
  },
  "last": {
   "label": "Last session · 30 Dec",
@@ -243,16 +243,6 @@
      "No penalty was imposed."
     ],
     [
-     "ICICI Lombard General Insurance",
-     "ICICIGI",
-     null,
-     "Media report",
-     "Jharkhand tax authorities issued a GST demand, interest and penalty totalling about ₹31.99 cr for FY23.",
-     "After close",
-     "https://businessupturn.com/business/icici-lombard-faces-gst-demand-and-penalty-totalling-rs31-99-crore/",
-     "The insurer plans to appeal and reports no impact at this stage."
-    ],
-    [
      "Gallantt Ispat",
      "GALLANTT",
      null,
@@ -271,12 +261,22 @@
      "After close",
      "https://businessupturn.com/business/tanla-platforms-informs-on-rbis-amendment-to-sms-alerts-for-electronic-banking/",
      "The company gave no figures; it says the effect depends on how banks adapt."
+    ],
+    [
+     "Gujarat State Fertilizers & Chemicals",
+     "GSFC",
+     null,
+     "Media report",
+     "The state-promoted fertiliser maker signed five-year agreements with the Gujarat government to explore expansion in speciality chemicals, fertilisers and green ammonia.",
+     "After close",
+     "https://businessupturn.com/nation/gsfc-signs-five-year-mous-with-gujarat-government-to-explore-expansion-in-chemicals-fertilisers-and-green-ammonia/",
+     "No investment amount, capacity or schedule was disclosed."
     ]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "3 companies",
+   "count": "4 companies",
    "cue": "A drug approval, a finance chief's exit and a plant stoppage.",
    "stocks": [
     [
@@ -308,6 +308,16 @@
      "After close",
      "https://www.equitybulls.com/news/381381/temporary-suspension-mdf-plant-operations-vadodara-plant",
      "The company expects to restart within a week."
+    ],
+    [
+     "Stove Kraft",
+     "STOVEKRAFT",
+     null,
+     "Media report",
+     "The maker of Pigeon kitchen appliances ends its licence agreement with US tool and appliance brand Black & Decker today, 31 December.",
+     "After close",
+     "https://www.equitybulls.com/news/381395/stove-kraft-ltd-discontinue-license-agreement-black-decker",
+     "The company expects only a minor financial effect, Business Standard Hindi reported."
     ]
    ]
   }
@@ -354,6 +364,10 @@
   "When a deal is announced subject to approvals, the filing lists who must approve it and the expected timing."
  ],
  "sources": [
+  [
+   "Business Standard – company news and GIFT Nifty, 31 Dec",
+   "https://www.business-standard.com/markets/news/stocks-to-watch-december-31-bhel-icici-bank-irfc-asian-paints-zydus-lifesciences-126123100074_1.html"
+  ],
   [
    "SMFG filing (Form 6-K) – Yes Bank",
    "https://www.stocktitan.net/sec-filings/SMFG/6-k-sumitomo-mitsui-financial-group-inc-current-report-foreign-issuer-546c2fde9cc8.html"
