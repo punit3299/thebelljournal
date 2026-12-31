@@ -1,216 +1,430 @@
 {
  "format": "news",
  "market": "in",
- "date": "2026-12-29",
- "session_label": "Tue 29 Dec session",
- "prepared": "9:12 AM IST",
- "headline": "Nifty and Sensex rose Monday; GIFT Nifty points to a flat start",
- "lede": "Indian shares rose on Monday, with the Nifty 50 up 0.44% and the Sensex up 0.41%, while US stocks ended slightly lower overnight. Since the close, HCC won a ₹375 cr order, Lloyds Metals allotted shares in a subsidiary for ₹606.76 cr and PC Jeweller launched a second QIP.",
+ "date": "2026-12-31",
+ "session_label": "Thu 31 Dec session",
+ "prepared": "7:55 AM IST",
+ "headline": "Nifty fell 0.78% on Wednesday; US stocks dropped for a third day",
+ "lede": "Indian shares fell on Wednesday, with the Nifty 50 down 0.78% and the Sensex down 0.77%, and US stocks then fell for a third day. Since the close, Japan's SMBC set out a plan to take control of Yes Bank, and BHEL, Tejas Networks and JSW Energy reported new agreements.",
  "glance": [
-  "Nifty 50 rose 0.44% and Sensex 0.41% on Monday; Nifty Midcap 100 rose 0.35% and Smallcap 100 fell 0.38% (The Hawk/IANS).",
-  "Dow fell 0.11%, S&P 500 0.16% and Nasdaq 0.38% overnight; Nikkei rose 1.34% and Kospi 0.73% this morning (Business Standard).",
-  "HCC won an order of about ₹375 cr from an Ambuja Cements subsidiary; Lloyds Metals allotted 3.5 crore shares in Thriveni Earthmovers for ₹606.76 cr.",
-  "PC Jeweller launched a QIP of up to ₹480 cr; Bharat Forge put ₹284 cr into two overseas subsidiaries; Indian Bank raised US$300 million.",
-  "Mainboard IPOs Oswal Cables, Shriram Food Industry, Transline Technologies and Conceptia Technologies are in their second day of bidding."
+  "Nifty 50 fell 0.78% and Sensex 0.77% on Wednesday; the Nifty MidCap 100 fell 0.87% (Marketcalls, IANS).",
+  "In the US, the Dow fell 0.98%, the S&P 500 0.84% and the Nasdaq 0.83% after Federal Reserve minutes pointed to more rate increases.",
+  "SMBC plans to put up to ₹53,180 cr into Yes Bank and make an open offer for up to 26%, subject to approvals.",
+  "Tejas Networks signed a US$77 million overseas 4G supply agreement; BHEL got a start notice on a 1,320 MW Odisha power project.",
+  "Today is the last trading day of 2026; share allotment is expected for the Oswal Cables and Shriram Food Industry IPOs."
  ],
  "signal": {
-  "label": "GIFT Nifty · 8:29 AM IST",
-  "value": "+14 pts",
-  "change": "vs Nifty's Monday close",
-  "dir": "up",
-  "note": "Business Standard's 8:29 AM IST reading showed GIFT Nifty up 14 points; an earlier quote in the same report was up 23 points. GIFT Nifty is an indicator of the opening level, not a forecast for the day."
+  "label": "GIFT Nifty · before the open",
+  "value": "—",
+  "change": "vs Nifty's Wednesday close",
+  "dir": "",
+  "note": "No reading taken at 7:30 AM IST or later could be confirmed from a news outlet or the exchange before publication, so none is shown. GIFT Nifty is an indicator of the opening level, not a forecast for the day."
  },
  "last": {
-  "label": "Last session · 28 Dec",
+  "label": "Last session · 30 Dec",
   "rows": [
    [
     "Nifty 50",
-    "+0.44%",
-    "up"
+    "−0.78%",
+    "dn"
    ],
    [
     "Sensex",
-    "+0.41%",
-    "up"
+    "−0.77%",
+    "dn"
    ]
   ]
  },
  "cues": [
   [
    "dn",
-   "US stocks (Mon)",
-   "Dow fell 0.11%, S&P 500 0.16% and Nasdaq Composite 0.38% (Business Standard)",
-   "Nasdaq −0.38%"
+   "US stocks (Wed)",
+   "S&P 500 fell 0.84%, Dow 0.98% and Nasdaq Composite 0.83%, a third straight fall (AP via Yahoo Finance)",
+   "S&P 500 −0.84%"
   ],
   [
-   "up",
-   "Asia (Tue)",
-   "Japan's Nikkei rose 1.34% and South Korea's Kospi 0.73% despite the Wall Street decline (Business Standard)",
-   "Nikkei +1.34%"
+   "dn",
+   "Asia (early Thu)",
+   "MSCI Asia Pacific Index fell 0.4% and Australia's S&P/ASX 200 fell 0.9% in thin trading; Japan is on holiday (Bloomberg via Swissinfo)",
+   "MSCI Asia −0.4%"
   ],
   [
    "up",
    "Oil",
-   "Brent March futures rose 0.58% on supply fears after attacks in West Asia (Business Standard)",
-   "Brent +0.58%"
+   "Brent rose almost 3% in early Asian hours on reports that the US is weighing new strikes on Iran (Bloomberg via Swissinfo)",
+   "Brent about +3%"
   ],
   [
-   "up",
-   "Gold and silver",
-   "Gold futures rose 0.41% and silver 1.12% (Business Standard)",
-   "Silver +1.12%"
-  ],
-  [
-   "up",
-   "Indian shares (Mon)",
-   "Sensex rose 339.88 points and Nifty 50 110.25 points, led by banks and realty; Nifty Metal lagged (The Hawk/IANS)",
-   "Nifty +0.44%"
+   "dn",
+   "Gold",
+   "Spot gold fell 0.57% on Wednesday to near a five-week low (Eurasia Business News)",
+   "Gold −0.57%"
   ],
   [
    "fl",
-   "Broader market (Mon)",
-   "Nifty Midcap 100 rose 0.35% while Nifty Smallcap 100 fell 0.38% (The Hawk/IANS)",
-   "Smallcap −0.38%"
+   "US interest rates",
+   "Minutes of the Fed's 8–9 December meeting showed nearly all officials saw a risk of higher inflation; the 10-year yield held near 5.06% (Eurasia Business News)",
+   "5.06% yield"
+  ],
+  [
+   "dn",
+   "Indian shares (Wed)",
+   "Sensex fell 635.56 points and Nifty 50 fell 196.20 points; 14 of 16 sectors fell, led by metals, down 2.24% (Marketcalls)",
+   "Nifty −0.78%"
+  ],
+  [
+   "dn",
+   "Broader market (Wed)",
+   "Nifty MidCap 100 fell 0.87% and the Nifty SmallCap index fell 1.94% (IANS)",
+   "SmallCap −1.94%"
   ],
   [
    "fl",
-   "Rupee",
-   "Opened 2 paise weaker against the dollar, little changed from Monday's close (Business Standard)",
-   "−2 paise"
-  ],
-  [
-   "fl",
-   "US–Cuba",
-   "US military strikes on Cuba were in focus; Asian markets rose as traders hoped tensions would ease (Business Standard)",
-   "In focus"
+   "Institutional flows (Wed)",
+   "Foreign investors sold a net ₹369.08 cr of shares; domestic institutions bought a net ₹2,479.38 cr (AirNews)",
+   "FII −₹369 cr"
   ]
  ],
  "sectors": [
   {
-   "name": "Order wins",
-   "count": "1 company",
-   "cue": "A contract awarded by an Adani Group subsidiary.",
+   "name": "Deals and stake sales",
+   "count": "7 companies",
+   "cue": "A bank control deal, a power plant joint venture and a drug licence.",
    "stocks": [
     [
-     "Hindustan Construction Company",
-     "HCC",
+     "Yes Bank",
+     "YESBANK",
+     null,
+     "Exchange filing",
+     "Japan's Sumitomo Mitsui Banking Corporation (SMBC) plans to take control of the bank: up to ₹53,180 cr of new shares, plus an open offer for up to 26%.",
+     "After close",
+     "https://www.stocktitan.net/sec-filings/SMFG/6-k-sumitomo-mitsui-financial-group-inc-current-report-foreign-issuer-546c2fde9cc8.html",
+     "SMBC holds 24.9% now and would end with between 62% and 74%. Shareholder and regulatory approvals are needed; completion is expected during 2027."
+    ],
+    [
+     "JSW Energy",
+     "JSWENERGY",
      null,
      "Media report",
-     "Won an order of about ₹375 cr from Ambuja Concrete North, a wholly owned subsidiary of Ambuja Cements, to build a 2.9 million tonnes a year cement grinding unit at Kalyan, Maharashtra.",
-     "Overnight",
-     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
-     "Scope covers civil, structural, mechanical, electrical and instrumentation work plus commissioning."
+     "The power producer signed a joint venture agreement with state-owned Karnataka Power Corporation for a 1,600 MW thermal plant in Chhattisgarh, estimated to cost ₹19,200 cr.",
+     "After close",
+     "https://thebengalurulive.com/kpcl-jsw-energy-joint-venture-agreement-1600-mw-godhna-chhattisgarh-thermal-plant-19200-crore-shivakumar/",
+     "JSW Energy will own 74%. The plant is planned for 2030-31, subject to environmental and other clearances."
+    ],
+    [
+     "Zydus Lifesciences",
+     "ZYDUSLIFE",
+     null,
+     "Media report",
+     "The drugmaker took exclusive rights to sell a lower-cost version of the cancer drug Keytruda in 21 European markets, made by Germany's Formycon.",
+     "After close",
+     "https://www.business-standard.com/companies/news/zydus-expands-pembrolizumab-biosimilar-rights-to-21-european-markets-126123001264_1.html",
+     "Payments were not disclosed. European filings are expected to start in the first quarter of 2027."
+    ],
+    [
+     "Prestige Estates Projects",
+     "PRESTIGE",
+     null,
+     "Media report",
+     "The Bengaluru developer took a 42.83% share in Nexgrid Data Ventures and set up a second firm, Nexgrid Realtors, for real estate in Hyderabad.",
+     "After close",
+     "https://businessupturn.com/business/prestige-estates-projects-forms-nexgrid-realtors-and-acquires-stake-in-nexgrid-data-ventures/",
+     "Neither firm has started operations; the initial contributions are only a few lakh rupees."
+    ],
+    [
+     "REC",
+     "RECLTD",
+     null,
+     "Media report",
+     "The state-owned power lender completed the sale of four Rajasthan transmission project companies to winning bidders for about ₹74.34 cr.",
+     "After close",
+     "https://psuwatch.com/newsupdates/rec-completes-transfer-of-four-bikaner-transmission-spvs-to-successful-bidders",
+     "H.G. Infra Engineering, Resonia and two others were the buyers."
+    ],
+    [
+     "IndoStar Capital Finance",
+     "INDOSTAR",
+     null,
+     "Media report",
+     "The vehicle-loan lender approved selling stressed loans with ₹206.45 cr of principal outstanding to Encore ARC for up to ₹91.1 cr.",
+     "After close",
+     "https://www.equitybulls.com/news/381412/indostar-capital-finance-sells-206-45-crore-stressed",
+     "The price is about 44% of the principal outstanding."
+    ],
+    [
+     "Utkarsh Small Finance Bank",
+     "UTKARSHBNK",
+     null,
+     "Media report",
+     "The bank completed the sale of stressed microfinance loans with about ₹246 cr of principal to Shriram ARC for ₹33.22 cr.",
+     "After close",
+     "https://www.equitybulls.com/news/381408/utkarsh-small-finance-bank-sells-246-crore-stressed",
+     "The bank says it had already made full provisions for these loans."
+    ]
+   ]
+  },
+  {
+   "name": "Order wins",
+   "count": "2 companies",
+   "cue": "A power equipment start notice and an overseas telecom contract.",
+   "stocks": [
+    [
+     "Bharat Heavy Electricals",
+     "BHEL",
+     null,
+     "Media report",
+     "The state-owned equipment maker got a limited notice to proceed, worth ₹100–150 cr, on Odisha Power Generation Corporation's 1,320 MW IB Thermal expansion.",
+     "After close",
+     "https://www.tradingview.com/news/cnbctv:0cec29f7d094b:0/",
+     "The main contract, estimated at ₹8,000–10,000 cr, is to be awarded after this first phase."
+    ],
+    [
+     "Tejas Networks",
+     "TEJASNET",
+     null,
+     "Media report",
+     "The Tata Group telecom equipment maker signed an agreement worth about US$77 million to supply 4G base station equipment to an overseas customer.",
+     "After close",
+     "https://www.equitybulls.com/news/381399/tejas-networks-ltd-receives-order-worth-77-mn",
+     "Supply runs over three financial years from FY28 and depends on certain conditions being met first."
     ]
    ]
   },
   {
    "name": "Fund raising",
-   "count": "3 companies",
-   "cue": "A QIP, a subsidiary share allotment and overseas borrowing.",
+   "count": "1 company",
+   "cue": "A large lending agreement by a state-owned financier.",
    "stocks": [
     [
-     "PC Jeweller",
-     "PCJEWELLER",
+     "Indian Railway Finance Corporation",
+     "IRFC",
      null,
      "Media report",
-     "Launched a Qualified Institutional Placement of up to ₹480 cr after the QIP committee met on Monday 28 Dec.",
-     "Overnight",
-     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
-     "A QIP is open to institutional buyers only."
+     "The state-owned railway financier signed loan agreements worth ₹8,000 cr: ₹5,000 cr for Sinnar Thermal Power and ₹3,000 cr for NTPC Mining.",
+     "After close",
+     "https://www.equitybulls.com/news/381401/irfc-signs-loan-agreements-worth-8-000-crore",
+     "IRFC is the lender here, not the borrower."
+    ]
+   ]
+  },
+  {
+   "name": "Government and policy",
+   "count": "6 companies",
+   "cue": "Tax orders, a coal gasification scheme and a change in bank SMS rules.",
+   "stocks": [
+    [
+     "ICICI Bank",
+     "ICICIBANK",
+     null,
+     "Media report",
+     "A Maharashtra GST authority upheld a ₹229.14 cr tax demand, plus interest and a ₹22.91 cr penalty, over services to customers who keep minimum balances.",
+     "After close",
+     "https://inshorts.com/en/news/gst-authority-upholds--229-crore-demand-against-icici-bank-1798641523027",
+     "The bank says it will challenge the order."
     ],
     [
-     "Lloyds Metals and Energy",
-     "LLOYDSME",
+     "Asian Paints",
+     "ASIANPAINT",
      null,
      "Media report",
-     "Received an allotment of 3.5 crore equity shares in subsidiary Thriveni Earthmovers and Infra for a total of ₹606.76 cr.",
-     "Overnight",
-     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
-     ""
+     "Karnataka GST authorities issued a ₹109.57 cr tax demand and a ₹10.96 cr penalty over tax credits claimed in FY23.",
+     "After close",
+     "https://www.tradingview.com/news/cnbctv:6d7c08d4f094b:0/",
+     "The company plans to appeal and expects no material impact."
     ],
     [
-     "Indian Bank",
-     "INDIANB",
+     "SBI Life Insurance",
+     "SBILIFE",
      null,
      "Media report",
-     "Raised US$300 million of five-year funding through its GIFT City branch.",
-     "Overnight",
-     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
-     "The bank says the funding strengthens its long-term foreign currency position."
+     "A correction order cut the insurer's FY24 tax demand to ₹129.42 cr from ₹537.75 cr.",
+     "After close",
+     "https://businessupturn.com/business/sbi-life-insurance-receives-rectification-order-reduces-tax-demand-to-rs-129-42-crore/",
+     "No penalty was imposed."
+    ],
+    [
+     "ICICI Lombard General Insurance",
+     "ICICIGI",
+     null,
+     "Media report",
+     "Jharkhand tax authorities issued a GST demand, interest and penalty totalling about ₹31.99 cr for FY23.",
+     "After close",
+     "https://businessupturn.com/business/icici-lombard-faces-gst-demand-and-penalty-totalling-rs31-99-crore/",
+     "The insurer plans to appeal and reports no impact at this stage."
+    ],
+    [
+     "Gallantt Ispat",
+     "GALLANTT",
+     null,
+     "Media report",
+     "The steelmaker was selected by the Coal Ministry under a ₹37,500 cr incentive scheme for turning coal into gas, for a plant that makes iron using that gas.",
+     "After close",
+     "https://www.equitybulls.com/news/381405/gallantt-ispat-ltd-selected-ministry-coal-under-financial",
+     "₹37,500 cr is the size of the whole scheme, not the company's share."
+    ],
+    [
+     "Tanla Platforms",
+     "TANLA",
+     null,
+     "Media report",
+     "The business-messaging company told exchanges about an RBI rule that makes bank SMS alerts optional for electronic payments up to ₹500 from 1 January.",
+     "After close",
+     "https://businessupturn.com/business/tanla-platforms-informs-on-rbis-amendment-to-sms-alerts-for-electronic-banking/",
+     "The company gave no figures; it says the effect depends on how banks adapt."
     ]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "2 companies",
-   "cue": "An overseas capital injection and a cybersecurity disclosure.",
+   "count": "3 companies",
+   "cue": "A drug approval, a finance chief's exit and a plant stoppage.",
    "stocks": [
     [
-     "Bharat Forge",
-     "BHARATFORG",
+     "Alembic Pharmaceuticals",
+     "APLLTD",
      null,
      "Media report",
-     "Announced ₹284 cr of investment in wholly owned subsidiaries: US$25 million (₹233.84 cr) in Bharat Forge America and €5 million (₹49.96 cr) in Bharat Forge Global Holding, Germany.",
-     "Overnight",
-     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
-     "Both subsidiaries stay wholly owned."
+     "The drugmaker received final US FDA approval for labetalol injection in prefilled syringes, used to control very high blood pressure.",
+     "After close",
+     "https://www.equitybulls.com/news/381380/alembic-pharmaceuticals-ltd-announces-usfda-final-approval",
+     "It now has 250 US generic approvals, of which 17 are tentative."
     ],
     [
-     "CreditAccess Grameen",
-     "CREDITACC",
+     "VRL Logistics",
+     "VRLLOG",
      null,
      "Media report",
-     "Disclosed that it identified a cybersecurity incident on Monday 28 Dec and took precautionary and corrective measures.",
-     "Overnight",
-     "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html",
-     "Its initial assessment found no financial loss to the company or its customers."
+     "The trucking company's CFO, Sunil Nalavadi, resigned; his last day is today, 31 December.",
+     "After close",
+     "https://businessupturn.com/business/vrl-logistics-cfo-sunil-nalavadi-resigns-to-pursue-better-career-opportunities/",
+     "He cited career opportunities elsewhere. A successor has not been named."
+    ],
+    [
+     "Greenply Industries",
+     "GREENPLY",
+     null,
+     "Media report",
+     "The plywood maker's subsidiary stopped production of MDF (a wood panel) at its Vadodara plant after a 950 kW motor broke down.",
+     "After close",
+     "https://www.equitybulls.com/news/381381/temporary-suspension-mdf-plant-operations-vadodara-plant",
+     "The company expects to restart within a week."
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is a QIP?",
-  "text": "A Qualified Institutional Placement lets a listed company raise money by selling shares only to qualified institutional buyers such as mutual funds and insurers. The filing states the maximum amount, and shares are allotted after the issue closes. It adds to the number of shares outstanding."
+  "term": "What is an open offer?",
+  "text": "When a buyer sets out to take a large stake in a listed Indian company, takeover rules generally require it to also offer to buy shares from public shareholders. The offer states the maximum number of shares it will accept. Shareholders can choose to take part or keep their shares."
  },
  "timeline": [
   [
    "9:15 AM",
    "Market opens",
-   "Regular trading runs until 3:30 PM."
+   "Regular trading runs until 3:30 PM. This is the last session of 2026."
   ],
   [
    "Today",
-   "IPO bidding, day 2",
-   "Mainboard issues Oswal Cables, Shriram Food Industry, Transline Technologies and Conceptia Technologies are open for bidding."
+   "IPO allotment",
+   "Share allotment is expected for Oswal Cables (₹435 cr issue) and Shriram Food Industry (₹150.43 cr issue). Bidding closed on 30 December."
   ],
   [
    "Today",
-   "Record dates",
-   "Vedanta Aluminium Metal buyback and Can Fin Homes interim dividend."
+   "US markets",
+   "Last US trading day of the year; US markets are closed on Friday."
   ],
   [
-   "Today",
-   "Monthly derivatives expiry",
-   "December monthly futures and options contracts expire."
+   "1 Jan",
+   "Extra margin on some derivatives",
+   "BSE Clearing starts a 15% additional exposure margin on derivatives of 22 stocks where a few clients hold large positions."
+  ],
+  [
+   "1 Jan",
+   "IRCTC record date",
+   "Record date for the railway ticketing company's interim dividend."
+  ],
+  [
+   "4 Jan",
+   "New listings",
+   "Oswal Cables and Shriram Food Industry are tentatively due to list."
   ]
  ],
  "tips": [
-  "A QIP filing gives the maximum amount; the final amount raised is known only after the issue closes.",
-  "Order announcements are worth reading against the company's yearly revenue, not the rupee figure alone.",
-  "A company's own statement on a cybersecurity incident says what was and was not affected; early assessments can change."
+  "A limited notice to proceed starts early work only; the main contract is a separate, later award.",
+  "A tax demand is a claim, not a final bill. Companies can appeal, and amounts often change on review.",
+  "When a deal is announced subject to approvals, the filing lists who must approve it and the expected timing."
  ],
  "sources": [
   [
-   "Business Standard – Stocks to watch, 29 Dec",
-   "https://www.business-standard.com/markets/news/stocks-to-watch-december-29-rvnl-bharat-forge-pc-jeweller-hcc-nykaa-indian-bank-126122900060_1.html"
+   "SMFG filing (Form 6-K) – Yes Bank",
+   "https://www.stocktitan.net/sec-filings/SMFG/6-k-sumitomo-mitsui-financial-group-inc-current-report-foreign-issuer-546c2fde9cc8.html"
   ],
   [
-   "Business Standard – Stock market live, 29 Dec",
-   "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+   "Business Standard – Zydus and Formycon",
+   "https://www.business-standard.com/companies/news/zydus-expands-pembrolizumab-biosimilar-rights-to-21-european-markets-126123001264_1.html"
   ],
   [
-   "The Hawk (IANS) – Sensex and Nifty close, 28 Dec",
-   "https://www.thehawk.in/news/economy-and-business/market/sensex-jumps-340-points-nifty-closes-above-25390-as-banking-realty-stocks-rally"
+   "CNBC-TV18 via TradingView – BHEL order",
+   "https://www.tradingview.com/news/cnbctv:0cec29f7d094b:0/"
+  ],
+  [
+   "CNBC-TV18 via TradingView – Asian Paints GST",
+   "https://www.tradingview.com/news/cnbctv:6d7c08d4f094b:0/"
+  ],
+  [
+   "Inshorts – ICICI Bank GST order",
+   "https://inshorts.com/en/news/gst-authority-upholds--229-crore-demand-against-icici-bank-1798641523027"
+  ],
+  [
+   "The Bengaluru Live – JSW Energy and KPCL",
+   "https://thebengalurulive.com/kpcl-jsw-energy-joint-venture-agreement-1600-mw-godhna-chhattisgarh-thermal-plant-19200-crore-shivakumar/"
+  ],
+  [
+   "Equity Bulls – Tejas Networks order",
+   "https://www.equitybulls.com/news/381399/tejas-networks-ltd-receives-order-worth-77-mn"
+  ],
+  [
+   "Business Upturn – VRL Logistics",
+   "https://businessupturn.com/business/vrl-logistics-cfo-sunil-nalavadi-resigns-to-pursue-better-career-opportunities/"
+  ],
+  [
+   "PSU Watch – REC transfers",
+   "https://psuwatch.com/newsupdates/rec-completes-transfer-of-four-bikaner-transmission-spvs-to-successful-bidders"
+  ],
+  [
+   "AP via Yahoo Finance – US indexes, 30 Dec",
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+  ],
+  [
+   "Bloomberg via Swissinfo – Asian markets",
+   "https://www.swissinfo.ch/eng/asian-stocks-drop-in-thin-trading,-oil-advances:-markets-wrap/92616744"
+  ],
+  [
+   "Eurasia Business News – Wall Street, 30 Dec",
+   "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+  ],
+  [
+   "Marketcalls – India post-market, 30 Dec",
+   "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+  ],
+  [
+   "IANS via Ommcom News – Sensex and Nifty close",
+   "https://ommcomnews.com/business-news/sensex-plunges-636-points-nifty-slips-below-25100-as-metal-pharma-stocks-drag/"
+  ],
+  [
+   "AirNews – FII and DII flows",
+   "https://www.airnews.in/articles/2c0b8256e1-fiis-sell-369-08-crore-on-dec-30-diis-buy-2-479-38-crore"
+  ],
+  [
+   "ETV Bharat – IPO dates and sizes",
+   "https://www.etvbharat.com/en/business/ipo-alert-oswal-cables-shriram-food-industry-ipo-transline-technologies-ipo-open-for-subscription-all-details-enn26122803785"
+  ],
+  [
+   "Business Upturn – BSE Clearing margin",
+   "https://businessupturn.com/finance/stock-market/bse-clearing-imposes-15-extra-margin-on-22-stocks-including-vodafone-idea-lic-sail-and-canara-bank-from-1-january-2027/"
+  ],
+  [
+   "Business Upturn – BHEL notice to proceed",
+   "https://businessupturn.com/business/bharat-heavy-electricals-secures-lntp-order-from-odisha-power-generation-corporation/"
   ]
  ]
 }
