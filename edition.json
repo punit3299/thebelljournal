@@ -1,444 +1,373 @@
 {
  "format": "news",
  "market": "in",
- "date": "2026-12-31",
- "session_label": "Thu 31 Dec session",
- "prepared": "7:57 AM IST",
- "headline": "Nifty fell 0.78% on Wednesday; US stocks dropped for a third day",
- "lede": "Indian shares fell on Wednesday, with the Nifty 50 down 0.78% and the Sensex down 0.77%, and US stocks then fell for a third day. Since the close, Japan's SMBC set out a plan to take control of Yes Bank, and BHEL, Tejas Networks and JSW Energy reported new agreements.",
+ "date": "2027-01-01",
+ "session_label": "Fri 1 Jan session",
+ "prepared": "7:49 AM IST",
+ "headline": "Oil jumps 7% and copper 10% before India's first 2027 session",
+ "lede": "Brent crude rose about 7% and US copper about 10% on Thursday, while US stocks fell for a fourth day. Indian shares had closed 2026 higher, and since then Ambuja Cements has completed two mergers and Petronet LNG has warned three buyers about gas supply.",
  "glance": [
-  "Nifty 50 fell 0.78% and Sensex 0.77% on Wednesday; the Nifty MidCap 100 fell 0.87% (Marketcalls, IANS).",
-  "In the US, the Dow fell 0.98%, the S&P 500 0.84% and the Nasdaq 0.83% after Federal Reserve minutes pointed to more rate increases.",
-  "SMBC plans to put up to ₹53,180 cr into Yes Bank and make an open offer for up to 26%, subject to approvals.",
-  "Tejas Networks signed a US$77 million overseas 4G supply agreement; BHEL got a start notice on a 1,320 MW Odisha power project.",
-  "Today is the last trading day of 2026; share allotment is expected for the Oswal Cables and Shriram Food Industry IPOs."
+  "Nifty 50 rose 0.92% and Sensex 0.86% on Thursday, the last session of 2026 (UNI).",
+  "Brent crude rose 7.13% on fears of new US strikes on Iran; the S&P 500 fell 0.90% (StockTitan).",
+  "ACC and Orient Cement became part of Ambuja Cements from today; the record date for both is 13 January.",
+  "Petronet LNG sent force majeure notices to GAIL, Indian Oil and BPCL over disrupted supply from Qatar.",
+  "A 15% US tariff on refined copper imports starts today; US markets are closed for New Year's Day."
  ],
  "signal": {
-  "label": "GIFT Nifty · 7:48 AM IST",
-  "value": "+116 pts",
-  "change": "vs Nifty's Wednesday close",
+  "label": "GIFT Nifty",
+  "value": "—",
+  "change": "vs Nifty's Thursday close",
   "dir": "",
-  "note": "From Business Standard's 7:48 AM IST report, which also showed the contract down 9.5 points (0.04%) from its own previous close. GIFT Nifty is a futures contract, and futures often sit above the index itself. It is an indicator of the opening level, not a forecast for the day."
+  "note": "No GIFT Nifty reading from this morning could be confirmed with a source we use, so none is shown. GIFT Nifty is a futures contract and an indicator, not a forecast."
  },
  "last": {
-  "label": "Last session · 30 Dec",
+  "label": "Last session · 31 Dec",
   "rows": [
    [
     "Nifty 50",
-    "−0.78%",
-    "dn"
+    "+0.92%",
+    "up"
    ],
    [
     "Sensex",
-    "−0.77%",
-    "dn"
+    "+0.86%",
+    "up"
    ]
   ]
  },
  "cues": [
   [
    "dn",
-   "US stocks (Wed)",
-   "S&P 500 fell 0.84%, Dow 0.98% and Nasdaq Composite 0.83%, a third straight fall (AP via Yahoo Finance)",
-   "S&P 500 −0.84%"
-  ],
-  [
-   "dn",
-   "Asia (early Thu)",
-   "MSCI Asia Pacific Index fell 0.4% and Australia's S&P/ASX 200 fell 0.9% in thin trading; Japan is on holiday (Bloomberg via Swissinfo)",
-   "MSCI Asia −0.4%"
+   "US stocks (Thu)",
+   "S&P 500 fell 0.90%, Dow 0.88% and Nasdaq Composite 0.96%, a fourth straight fall (StockTitan)",
+   "S&P 500 −0.90%"
   ],
   [
    "up",
    "Oil",
-   "Brent rose almost 3% in early Asian hours on reports that the US is weighing new strikes on Iran (Bloomberg via Swissinfo)",
-   "Brent about +3%"
+   "Brent settled 7.13% higher and US crude 5.91% higher on fears of new US strikes on Iran; no decision has been announced (StockTitan)",
+   "Brent +7.13%"
   ],
   [
-   "dn",
-   "Gold",
-   "Spot gold fell 0.57% on Wednesday to near a five-week low (Eurasia Business News)",
-   "Gold −0.57%"
+   "up",
+   "Copper",
+   "US copper futures rose 10.06% after the US set a 15% tariff on refined copper imports from today (StockTitan)",
+   "Copper +10.06%"
   ],
   [
-   "fl",
+   "up",
    "US interest rates",
-   "Minutes of the Fed's 8–9 December meeting showed nearly all officials saw a risk of higher inflation; the 10-year yield held near 5.06% (Eurasia Business News)",
-   "5.06% yield"
+   "The 10-year US government bond yield ended at 5.21%, up from 5.06% on Wednesday (StockTitan)",
+   "5.21% yield"
+  ],
+  [
+   "up",
+   "Indian shares (Thu)",
+   "Sensex rose 702.77 points and Nifty 50 rose 231.25 points; auto, IT, metal and FMCG shares were bought (UNI)",
+   "Nifty +0.92%"
   ],
   [
    "dn",
-   "Indian shares (Wed)",
-   "Sensex fell 635.56 points and Nifty 50 fell 196.20 points; 14 of 16 sectors fell, led by metals, down 2.24% (Marketcalls)",
-   "Nifty −0.78%"
-  ],
-  [
-   "dn",
-   "Broader market (Wed)",
-   "Nifty MidCap 100 fell 0.87% and the Nifty SmallCap index fell 1.94% (IANS)",
-   "SmallCap −1.94%"
+   "Indian pharma shares (Thu)",
+   "The pharma sector fell about 1% and consumer durables 0.5% on a day the wider market rose (UNI)",
+   "Pharma about −1%"
   ],
   [
    "fl",
-   "Institutional flows (Wed)",
-   "Foreign investors sold a net ₹369.08 cr of shares; domestic institutions bought a net ₹2,479.38 cr (AirNews)",
-   "FII −₹369 cr"
+   "Holidays today",
+   "US markets are closed for New Year's Day and reopen on Monday, 4 January (StockTitan). NSE and BSE are open.",
+   "US closed"
   ]
  ],
  "sectors": [
   {
-   "name": "Deals and stake sales",
-   "count": "7 companies",
-   "cue": "A bank control deal, a power plant joint venture and a drug licence.",
+   "name": "Results",
+   "count": "1 company",
+   "cue": "One company gave an early view of its December quarter.",
    "stocks": [
     [
-     "Yes Bank",
-     "YESBANK",
-     null,
-     "Exchange filing",
-     "Japan's Sumitomo Mitsui Banking Corporation (SMBC) plans to take control of the bank: up to ₹53,180 cr of new shares, plus an open offer for up to 26%.",
-     "After close",
-     "https://www.stocktitan.net/sec-filings/SMFG/6-k-sumitomo-mitsui-financial-group-inc-current-report-foreign-issuer-546c2fde9cc8.html",
-     "SMBC holds 24.9% now and would end with between 62% and 74%. Shareholder and regulatory approvals are needed; completion is expected during 2027."
-    ],
-    [
-     "JSW Energy",
-     "JSWENERGY",
+     "Cupid",
+     "CUPID",
      null,
      "Media report",
-     "The power producer signed a joint venture agreement with state-owned Karnataka Power Corporation for a 1,600 MW thermal plant in Chhattisgarh, estimated to cost ₹19,200 cr.",
+     "The maker of condoms and personal-care products expects December-quarter revenue above ₹281 cr, which would be its highest for any quarter.",
      "After close",
-     "https://thebengalurulive.com/kpcl-jsw-energy-joint-venture-agreement-1600-mw-godhna-chhattisgarh-thermal-plant-19200-crore-shivakumar/",
-     "JSW Energy will own 74%. The plant is planned for 2030-31, subject to environmental and other clearances."
-    ],
-    [
-     "Zydus Lifesciences",
-     "ZYDUSLIFE",
-     null,
-     "Media report",
-     "The drugmaker took exclusive rights to sell a lower-cost version of the cancer drug Keytruda in 21 European markets, made by Germany's Formycon.",
-     "After close",
-     "https://www.business-standard.com/companies/news/zydus-expands-pembrolizumab-biosimilar-rights-to-21-european-markets-126123001264_1.html",
-     "Payments were not disclosed. European filings are expected to start in the first quarter of 2027."
-    ],
-    [
-     "Prestige Estates Projects",
-     "PRESTIGE",
-     null,
-     "Media report",
-     "The Bengaluru developer took a 42.83% share in Nexgrid Data Ventures and set up a second firm, Nexgrid Realtors, for real estate in Hyderabad.",
-     "After close",
-     "https://businessupturn.com/business/prestige-estates-projects-forms-nexgrid-realtors-and-acquires-stake-in-nexgrid-data-ventures/",
-     "Neither firm has started operations; the initial contributions are only a few lakh rupees."
-    ],
-    [
-     "REC",
-     "RECLTD",
-     null,
-     "Media report",
-     "The state-owned power lender completed the sale of four Rajasthan transmission project companies to winning bidders for about ₹74.34 cr.",
-     "After close",
-     "https://psuwatch.com/newsupdates/rec-completes-transfer-of-four-bikaner-transmission-spvs-to-successful-bidders",
-     "H.G. Infra Engineering, Resonia and two others were the buyers."
-    ],
-    [
-     "IndoStar Capital Finance",
-     "INDOSTAR",
-     null,
-     "Media report",
-     "The vehicle-loan lender approved selling stressed loans with ₹206.45 cr of principal outstanding to Encore ARC for up to ₹91.1 cr.",
-     "After close",
-     "https://www.equitybulls.com/news/381412/indostar-capital-finance-sells-206-45-crore-stressed",
-     "The price is about 44% of the principal outstanding."
-    ],
-    [
-     "Utkarsh Small Finance Bank",
-     "UTKARSHBNK",
-     null,
-     "Media report",
-     "The bank completed the sale of stressed microfinance loans with about ₹246 cr of principal to Shriram ARC for ₹33.22 cr.",
-     "After close",
-     "https://www.equitybulls.com/news/381408/utkarsh-small-finance-bank-sells-246-crore-stressed",
-     "The bank says it had already made full provisions for these loans."
+     "https://www.businesstoday.in/markets/stocks/story/cupid-expects-q3-fy27-revenue-to-cross-rs281-crore-sees-fy27-revenue-pat-guidance-being-exceeded-576677-2026-12-31",
+     "The company also expects to exceed its full-year guidance of ₹880 cr revenue and ₹275 cr net profit. Final results are still to come."
     ]
    ]
   },
   {
    "name": "Order wins",
-   "count": "2 companies",
-   "cue": "A power equipment start notice and an overseas telecom contract.",
+   "count": "3 companies",
+   "cue": "A monthly order total, a power line contract and a software order.",
    "stocks": [
     [
-     "Bharat Heavy Electricals",
-     "BHEL",
+     "NCC",
+     "NCC",
      null,
      "Media report",
-     "The state-owned equipment maker got a limited notice to proceed, worth ₹100–150 cr, on Odisha Power Generation Corporation's 1,320 MW IB Thermal expansion.",
+     "The construction company received nine orders worth ₹1,762.73 cr, before GST, during December.",
      "After close",
-     "https://www.tradingview.com/news/cnbctv:0cec29f7d094b:0/",
-     "The main contract, estimated at ₹8,000–10,000 cr, is to be awarded after this first phase."
+     "https://www.freepressjournal.in/business/ncc-bags-176273-crore-orders-in-december-buildings-division-leads-fresh-contract-wins",
+     "Buildings made up ₹1,134.14 cr and transport projects ₹582.79 cr. Customers were not named."
     ],
     [
-     "Tejas Networks",
-     "TEJASNET",
+     "Bajel Projects",
+     "BAJEL",
      null,
      "Media report",
-     "The Tata Group telecom equipment maker signed an agreement worth about US$77 million to supply 4G base station equipment to an overseas customer.",
+     "The Bajaj Group power-line builder won an order of more than ₹350 cr from state-owned Power Grid for a 400 kV transmission line in Karnataka.",
      "After close",
-     "https://www.equitybulls.com/news/381399/tejas-networks-ltd-receives-order-worth-77-mn",
-     "Supply runs over three financial years from FY28 and depends on certain conditions being met first."
+     "https://businessupturn.com/business/bajel-projects-secures-mega-order-worth-rs350-cr-for-400-kv-transmission-line/",
+     "The work is to be finished within 21 months of the award."
+    ],
+    [
+     "Newgen Software Technologies",
+     "NEWGEN",
+     null,
+     "Media report",
+     "The business-software maker received an order worth ₹36.67 cr, before taxes, from an Indian customer it did not name.",
+     "After close",
+     "https://businessupturn.com/business/newgen-software-secures-order-worth-rs36-67-15-200-from-indian-entity/",
+     "The contract runs for five years."
     ]
    ]
   },
   {
-   "name": "Fund raising",
-   "count": "1 company",
-   "cue": "A large lending agreement by a state-owned financier.",
+   "name": "Deals and stake sales",
+   "count": "3 companies",
+   "cue": "Two cement mergers inside the Adani Group took effect today.",
    "stocks": [
     [
-     "Indian Railway Finance Corporation",
-     "IRFC",
+     "Ambuja Cements",
+     "AMBUJACEM",
      null,
      "Media report",
-     "The state-owned railway financier signed loan agreements worth ₹8,000 cr: ₹5,000 cr for Sinnar Thermal Power and ₹3,000 cr for NTPC Mining.",
-     "After close",
-     "https://www.equitybulls.com/news/381401/irfc-signs-loan-agreements-worth-8-000-crore",
-     "IRFC is the lender here, not the borrower."
-    ]
-   ]
-  },
-  {
-   "name": "Government and policy",
-   "count": "6 companies",
-   "cue": "Tax orders, a coal gasification scheme and a change in bank SMS rules.",
-   "stocks": [
-    [
-     "ICICI Bank",
-     "ICICIBANK",
-     null,
-     "Media report",
-     "A Maharashtra GST authority upheld a ₹229.14 cr tax demand, plus interest and a ₹22.91 cr penalty, over services to customers who keep minimum balances.",
-     "After close",
-     "https://inshorts.com/en/news/gst-authority-upholds--229-crore-demand-against-icici-bank-1798641523027",
-     "The bank says it will challenge the order."
+     "Adani Group's main cement company completed its mergers with ACC and Orient Cement, effective today, 1 January.",
+     "Overnight",
+     "https://businessupturn.com/business/orient-cement-merges-with-ambuja-cements-as-amalgamation-scheme-takes-effect/",
+     "Ambuja will issue new shares to the shareholders of both companies."
     ],
     [
-     "Asian Paints",
-     "ASIANPAINT",
+     "ACC",
+     "ACC",
      null,
      "Media report",
-     "Karnataka GST authorities issued a ₹109.57 cr tax demand and a ₹10.96 cr penalty over tax credits claimed in FY23.",
-     "After close",
-     "https://www.tradingview.com/news/cnbctv:6d7c08d4f094b:0/",
-     "The company plans to appeal and expects no material impact."
+     "The cement maker merged into Ambuja Cements from today. Shareholders get 328 Ambuja shares for every 100 ACC shares.",
+     "Overnight",
+     "https://businessupturn.com/business/acc-amalgamates-with-ambuja-cements-effective-january-1-2027/",
+     "The record date is 13 January."
     ],
     [
-     "SBI Life Insurance",
-     "SBILIFE",
+     "Orient Cement",
+     "ORIENTCEM",
      null,
      "Media report",
-     "A correction order cut the insurer's FY24 tax demand to ₹129.42 cr from ₹537.75 cr.",
-     "After close",
-     "https://businessupturn.com/business/sbi-life-insurance-receives-rectification-order-reduces-tax-demand-to-rs-129-42-crore/",
-     "No penalty was imposed."
-    ],
-    [
-     "Gallantt Ispat",
-     "GALLANTT",
-     null,
-     "Media report",
-     "The steelmaker was selected by the Coal Ministry under a ₹37,500 cr incentive scheme for turning coal into gas, for a plant that makes iron using that gas.",
-     "After close",
-     "https://www.equitybulls.com/news/381405/gallantt-ispat-ltd-selected-ministry-coal-under-financial",
-     "₹37,500 cr is the size of the whole scheme, not the company's share."
-    ],
-    [
-     "Tanla Platforms",
-     "TANLA",
-     null,
-     "Media report",
-     "The business-messaging company told exchanges about an RBI rule that makes bank SMS alerts optional for electronic payments up to ₹500 from 1 January.",
-     "After close",
-     "https://businessupturn.com/business/tanla-platforms-informs-on-rbis-amendment-to-sms-alerts-for-electronic-banking/",
-     "The company gave no figures; it says the effect depends on how banks adapt."
-    ],
-    [
-     "Gujarat State Fertilizers & Chemicals",
-     "GSFC",
-     null,
-     "Media report",
-     "The state-promoted fertiliser maker signed five-year agreements with the Gujarat government to explore expansion in speciality chemicals, fertilisers and green ammonia.",
-     "After close",
-     "https://businessupturn.com/nation/gsfc-signs-five-year-mous-with-gujarat-government-to-explore-expansion-in-chemicals-fertilisers-and-green-ammonia/",
-     "No investment amount, capacity or schedule was disclosed."
+     "The cement maker merged into Ambuja Cements from today. Shareholders get 33 Ambuja shares for every 100 Orient Cement shares.",
+     "Overnight",
+     "https://businessupturn.com/business/orient-cement-merges-with-ambuja-cements-as-amalgamation-scheme-takes-effect/",
+     "The record date is 13 January. A company-law tribunal approved the scheme on 17 December."
     ]
    ]
   },
   {
    "name": "Company announcements",
-   "count": "4 companies",
-   "cue": "A drug approval, a finance chief's exit and a plant stoppage.",
+   "count": "5 companies",
+   "cue": "Gas supply notices, a loan rate change, a US drug launch and monthly sales.",
    "stocks": [
     [
-     "Alembic Pharmaceuticals",
-     "APLLTD",
+     "Petronet LNG",
+     "PETRONET",
      null,
      "Media report",
-     "The drugmaker received final US FDA approval for labetalol injection in prefilled syringes, used to control very high blood pressure.",
+     "India's largest liquefied natural gas importer told GAIL, Indian Oil and BPCL that it may be unable to meet supply commitments because of disruption in Qatar.",
      "After close",
-     "https://www.equitybulls.com/news/381380/alembic-pharmaceuticals-ltd-announces-usfda-final-approval",
-     "It now has 250 US generic approvals, of which 17 are tentative."
+     "https://newsable.asianetnews.com/business/petronet-lng-declares-force-majeure-amid-qatari-supply-disruptions-articleshow-87l86bp",
+     "This is a force majeure notice. QatarEnergy had already cut contracted 2027 supply to about 5 million tonnes from 7.5 million tonnes."
     ],
     [
-     "VRL Logistics",
-     "VRLLOG",
+     "GAIL (India)",
+     "GAIL",
      null,
      "Media report",
-     "The trucking company's CFO, Sunil Nalavadi, resigned; his last day is today, 31 December.",
+     "The state-owned gas company is one of three buyers that received Petronet LNG's notice on possible supply shortfalls.",
      "After close",
-     "https://businessupturn.com/business/vrl-logistics-cfo-sunil-nalavadi-resigns-to-pursue-better-career-opportunities/",
-     "He cited career opportunities elsewhere. A successor has not been named."
+     "https://newsable.asianetnews.com/business/petronet-lng-declares-force-majeure-amid-qatari-supply-disruptions-articleshow-87l86bp",
+     "Petronet said the financial and operating effect cannot be estimated yet."
     ],
     [
-     "Greenply Industries",
-     "GREENPLY",
+     "Punjab National Bank",
+     "PNB",
      null,
      "Media report",
-     "The plywood maker's subsidiary stopped production of MDF (a wood panel) at its Vadodara plant after a 950 kW motor broke down.",
+     "The state-owned bank raised its MCLR, a benchmark used to price many loans, by 0.20 percentage points from today. The one-year rate is now 9.20%.",
      "After close",
-     "https://www.equitybulls.com/news/381381/temporary-suspension-mdf-plant-operations-vadodara-plant",
-     "The company expects to restart within a week."
+     "https://www.newsbytesapp.com/news/business/punjab-national-bank-raises-lending-rates-by-020-across-maturities/tldr",
+     "Its repo-linked lending rate stays at 8.85%."
     ],
     [
-     "Stove Kraft",
-     "STOVEKRAFT",
+     "Lupin",
+     "LUPIN",
      null,
      "Media report",
-     "The maker of Pigeon kitchen appliances ends its licence agreement with US tool and appliance brand Black & Decker today, 31 December.",
+     "The drugmaker launched its generic version of the depression medicine Trintellix (vortioxetine) in the US.",
      "After close",
-     "https://www.equitybulls.com/news/381395/stove-kraft-ltd-discontinue-license-agreement-black-decker",
-     "The company expects only a minor financial effect, Business Standard Hindi reported."
+     "https://www.newsbytesapp.com/news/business/lupin-launches-depression-tablets-in-us-and-wins-japan-biosimilar-approval/tldr",
+     "It shares a 180-day period in which only the first generic applicants can sell."
+    ],
+    [
+     "Force Motors",
+     "FORCEMOT",
+     null,
+     "Media report",
+     "The van and utility-vehicle maker sold 3,866 vehicles in December, up 26.84% from a year earlier.",
+     "Overnight",
+     "https://businessupturn.com/business/force-motors-reports-december-2026-sales-figures/",
+     "Domestic sales rose 28.12% to 3,782. Exports were 84, against 96 a year earlier."
+    ]
+   ]
+  },
+  {
+   "name": "Sector news",
+   "count": "4 companies",
+   "cue": "Copper prices jumped after the US set a tariff on refined copper imports.",
+   "stocks": [
+    [
+     "Hindustan Copper",
+     "HINDCOPPER",
+     null,
+     "Media report",
+     "India's state-owned copper miner. Shares were up about 8.1% in early trade on Thursday as copper prices jumped, Business Upturn reported.",
+     "After close",
+     "https://businessupturn.com/business/copper-rally-lifts-hindustan-copper-polycab-kei-and-vedanta-while-voltas-falls-who-gains-from-the-us-tariff/",
+     "The US starts a 15% tariff on refined copper imports today."
+    ],
+    [
+     "Polycab India",
+     "POLYCAB",
+     null,
+     "Media report",
+     "The cable and wire maker uses copper as a main raw material. Shares were up about 7.4% at 9:22 AM on Thursday, Business Upturn reported.",
+     "After close",
+     "https://businessupturn.com/business/copper-rally-lifts-hindustan-copper-polycab-kei-and-vedanta-while-voltas-falls-who-gains-from-the-us-tariff/",
+     "The US starts a 15% tariff on refined copper imports today."
+    ],
+    [
+     "KEI Industries",
+     "KEI",
+     null,
+     "Media report",
+     "The cable maker uses copper as a main raw material. Shares were up about 6.0% at 9:19 AM on Thursday, Business Upturn reported.",
+     "After close",
+     "https://businessupturn.com/business/copper-rally-lifts-hindustan-copper-polycab-kei-and-vedanta-while-voltas-falls-who-gains-from-the-us-tariff/",
+     "The US starts a 15% tariff on refined copper imports today."
+    ],
+    [
+     "Voltas",
+     "VOLTAS",
+     null,
+     "Media report",
+     "The Tata Group air-conditioner maker uses copper in its products. Shares were down about 4.9% at 9:21 AM on Thursday, Business Upturn reported.",
+     "After close",
+     "https://businessupturn.com/business/copper-rally-lifts-hindustan-copper-polycab-kei-and-vedanta-while-voltas-falls-who-gains-from-the-us-tariff/",
+     "The US starts a 15% tariff on refined copper imports today."
     ]
    ]
   }
  ],
  "explainer": {
-  "term": "What is an open offer?",
-  "text": "When a buyer sets out to take a large stake in a listed Indian company, takeover rules generally require it to also offer to buy shares from public shareholders. The offer states the maximum number of shares it will accept. Shareholders can choose to take part or keep their shares."
+  "term": "What is force majeure?",
+  "text": "Force majeure is a contract clause for events outside a company's control, such as war or a blocked shipping route. A company that gives this notice is saying it may not be able to deliver on time or in full. It can protect the company from penalties while the event lasts, depending on the contract."
  },
  "timeline": [
   [
    "9:15 AM",
    "Market opens",
-   "Regular trading runs until 3:30 PM. This is the last session of 2026."
+   "First session of 2027. Regular trading runs until 3:30 PM."
   ],
   [
    "Today",
-   "IPO allotment",
-   "Share allotment is expected for Oswal Cables (₹435 cr issue) and Shriram Food Industry (₹150.43 cr issue). Bidding closed on 30 December."
+   "Cement mergers take effect",
+   "ACC and Orient Cement are now part of Ambuja Cements."
   ],
   [
    "Today",
-   "US markets",
-   "Last US trading day of the year; US markets are closed on Friday."
+   "Monthly vehicle sales",
+   "Vehicle makers usually report the previous month's sales on the first days of a month. Force Motors has already filed."
   ],
   [
-   "1 Jan",
-   "Extra margin on some derivatives",
-   "BSE Clearing starts a 15% additional exposure margin on derivatives of 22 stocks where a few clients hold large positions."
+   "Today",
+   "US copper tariff starts",
+   "A 15% US import tariff on refined copper begins. US markets are closed for the holiday."
   ],
   [
-   "1 Jan",
-   "IRCTC record date",
-   "Record date for the railway ticketing company's interim dividend."
-  ],
-  [
-   "4 Jan",
-   "New listings",
-   "Oswal Cables and Shriram Food Industry are tentatively due to list."
+   "13 Jan",
+   "Ambuja record date",
+   "ACC and Orient Cement shareholders on record that day will receive Ambuja shares."
   ]
  ],
  "tips": [
-  "A limited notice to proceed starts early work only; the main contract is a separate, later award.",
-  "A tax demand is a claim, not a final bill. Companies can appeal, and amounts often change on review.",
-  "When a deal is announced subject to approvals, the filing lists who must approve it and the expected timing."
+  "A record date decides who receives new shares or a dividend. Check the date in the company's filing.",
+  "A company's early sales estimate is not the final result. Audited or reviewed numbers come later.",
+  "An order's value is usually earned over its full period, not at once. Look for the completion time."
  ],
  "sources": [
   [
-   "Business Standard – company news and GIFT Nifty, 31 Dec",
-   "https://www.business-standard.com/markets/news/stocks-to-watch-december-31-bhel-icici-bank-irfc-asian-paints-zydus-lifesciences-126123100074_1.html"
+   "UNI – Indian market close, 31 Dec",
+   "https://www.uniindia.com/business-economy/business-stock-markets-31dc5/295470"
   ],
   [
-   "SMFG filing (Form 6-K) – Yes Bank",
-   "https://www.stocktitan.net/sec-filings/SMFG/6-k-sumitomo-mitsui-financial-group-inc-current-report-foreign-issuer-546c2fde9cc8.html"
+   "AP via Yahoo Finance – US indexes, 31 Dec",
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
   ],
   [
-   "Business Standard – Zydus and Formycon",
-   "https://www.business-standard.com/companies/news/zydus-expands-pembrolizumab-biosimilar-rights-to-21-european-markets-126123001264_1.html"
+   "StockTitan – US market, oil, copper and yields, 31 Dec",
+   "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
   ],
   [
-   "CNBC-TV18 via TradingView – BHEL order",
-   "https://www.tradingview.com/news/cnbctv:0cec29f7d094b:0/"
+   "Business Today – Cupid update",
+   "https://www.businesstoday.in/markets/stocks/story/cupid-expects-q3-fy27-revenue-to-cross-rs281-crore-sees-fy27-revenue-pat-guidance-being-exceeded-576677-2026-12-31"
   ],
   [
-   "CNBC-TV18 via TradingView – Asian Paints GST",
-   "https://www.tradingview.com/news/cnbctv:6d7c08d4f094b:0/"
+   "Free Press Journal – NCC orders",
+   "https://www.freepressjournal.in/business/ncc-bags-176273-crore-orders-in-december-buildings-division-leads-fresh-contract-wins"
   ],
   [
-   "Inshorts – ICICI Bank GST order",
-   "https://inshorts.com/en/news/gst-authority-upholds--229-crore-demand-against-icici-bank-1798641523027"
+   "Business Upturn – Bajel Projects order",
+   "https://businessupturn.com/business/bajel-projects-secures-mega-order-worth-rs350-cr-for-400-kv-transmission-line/"
   ],
   [
-   "The Bengaluru Live – JSW Energy and KPCL",
-   "https://thebengalurulive.com/kpcl-jsw-energy-joint-venture-agreement-1600-mw-godhna-chhattisgarh-thermal-plant-19200-crore-shivakumar/"
+   "Business Upturn – ACC merger",
+   "https://businessupturn.com/business/acc-amalgamates-with-ambuja-cements-effective-january-1-2027/"
   ],
   [
-   "Equity Bulls – Tejas Networks order",
-   "https://www.equitybulls.com/news/381399/tejas-networks-ltd-receives-order-worth-77-mn"
+   "Business Upturn – Orient Cement merger",
+   "https://businessupturn.com/business/orient-cement-merges-with-ambuja-cements-as-amalgamation-scheme-takes-effect/"
   ],
   [
-   "Business Upturn – VRL Logistics",
-   "https://businessupturn.com/business/vrl-logistics-cfo-sunil-nalavadi-resigns-to-pursue-better-career-opportunities/"
+   "Asianet Newsable – Petronet LNG",
+   "https://newsable.asianetnews.com/business/petronet-lng-declares-force-majeure-amid-qatari-supply-disruptions-articleshow-87l86bp"
   ],
   [
-   "PSU Watch – REC transfers",
-   "https://psuwatch.com/newsupdates/rec-completes-transfer-of-four-bikaner-transmission-spvs-to-successful-bidders"
+   "NewsBytes – PNB lending rates",
+   "https://www.newsbytesapp.com/news/business/punjab-national-bank-raises-lending-rates-by-020-across-maturities/tldr"
   ],
   [
-   "AP via Yahoo Finance – US indexes, 30 Dec",
-   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+   "NewsBytes – Lupin",
+   "https://www.newsbytesapp.com/news/business/lupin-launches-depression-tablets-in-us-and-wins-japan-biosimilar-approval/tldr"
   ],
   [
-   "Bloomberg via Swissinfo – Asian markets",
-   "https://www.swissinfo.ch/eng/asian-stocks-drop-in-thin-trading,-oil-advances:-markets-wrap/92616744"
+   "Business Upturn – Force Motors sales",
+   "https://businessupturn.com/business/force-motors-reports-december-2026-sales-figures/"
   ],
   [
-   "Eurasia Business News – Wall Street, 30 Dec",
-   "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+   "Business Upturn – Newgen order",
+   "https://businessupturn.com/business/newgen-software-secures-order-worth-rs36-67-15-200-from-indian-entity/"
   ],
   [
-   "Marketcalls – India post-market, 30 Dec",
-   "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
-  ],
-  [
-   "IANS via Ommcom News – Sensex and Nifty close",
-   "https://ommcomnews.com/business-news/sensex-plunges-636-points-nifty-slips-below-25100-as-metal-pharma-stocks-drag/"
-  ],
-  [
-   "AirNews – FII and DII flows",
-   "https://www.airnews.in/articles/2c0b8256e1-fiis-sell-369-08-crore-on-dec-30-diis-buy-2-479-38-crore"
-  ],
-  [
-   "ETV Bharat – IPO dates and sizes",
-   "https://www.etvbharat.com/en/business/ipo-alert-oswal-cables-shriram-food-industry-ipo-transline-technologies-ipo-open-for-subscription-all-details-enn26122803785"
-  ],
-  [
-   "Business Upturn – BSE Clearing margin",
-   "https://businessupturn.com/finance/stock-market/bse-clearing-imposes-15-extra-margin-on-22-stocks-including-vodafone-idea-lic-sail-and-canara-bank-from-1-january-2027/"
-  ],
-  [
-   "Business Upturn – BHEL notice to proceed",
-   "https://businessupturn.com/business/bharat-heavy-electricals-secures-lntp-order-from-odisha-power-generation-corporation/"
+   "Business Upturn – copper and Indian companies",
+   "https://businessupturn.com/business/copper-rally-lifts-hindustan-copper-polycab-kei-and-vedanta-while-voltas-falls-who-gains-from-the-us-tariff/"
   ]
  ]
 }
