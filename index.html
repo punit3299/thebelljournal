@@ -361,11 +361,11 @@ const arr=v=>Array.isArray(v)?v:[];
 const dirc=d=>d==='up'?'up':d==='dn'?'dn':'';
 const MK={
   in:{file:'edition.json',tz:'Asia/Kolkata',open:[9,15],close:[15,30],cur:'₹',loc:'en-IN',name:'Indian market',
-      openLbl:'9:15 AM IST',briefLbl:'about 8:40 AM IST on trading days',
+      openLbl:'9:15 AM IST',briefLbl:'about 8:00 AM IST on trading days',
       sigsub:'GIFT Nifty trades before the Indian market opens and gives an early read on where the Nifty may start. It is an indicator, not a forecast.',
       sxsub:'Grouped by type of announcement, with the source of each item. These are reported facts, not a view on any stock.',},
   us:{file:'us.json',tz:'America/New_York',open:[9,30],close:[16,0],cur:'$',loc:'en-US',name:'US market',
-      openLbl:'9:30 AM ET',briefLbl:'about 9:05 AM ET (7:35 PM IST in winter, 6:35 PM IST in US summer time) on US trading days',
+      openLbl:'9:30 AM ET',briefLbl:'about 8:35 AM ET (7:05 PM IST in winter, 6:05 PM IST in US summer time) on US trading days',
       sigsub:'US index futures trade before the 9:30 AM ET open and give an early read on where stocks may start. They are an indicator, not a forecast.',
       sxsub:'Grouped by type of announcement, with the source of each item. These are reported facts, not a view on any stock.',}
 };
@@ -498,5 +498,6 @@ fetch('ipo.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{ipo=j;
 setInterval(()=>{if(cache[mkt])render()},60000);
 }
 </script>
+<script src="/track.js" defer></script>
 </body>
 </html>
