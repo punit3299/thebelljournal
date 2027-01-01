@@ -14,11 +14,11 @@
   "A 15% US tariff on refined copper imports starts today; US markets are closed for New Year's Day."
  ],
  "signal": {
-  "label": "GIFT Nifty",
-  "value": "—",
-  "change": "vs Nifty's Thursday close",
-  "dir": "",
-  "note": "No GIFT Nifty reading from this morning could be confirmed with a source we use, so none is shown. GIFT Nifty is a futures contract and an indicator, not a forecast."
+  "label": "GIFT Nifty · 7:50 AM IST",
+  "value": "−103 pts",
+  "change": "−0.41% vs Nifty's Thursday close",
+  "dir": "dn",
+  "note": "From Business Standard's 7:50 AM IST reading on 1 January, compared with Nifty's Thursday close. Added after publication. GIFT Nifty is a futures contract. It is an indicator of the opening level, not a forecast for the day."
  },
  "last": {
   "label": "Last session · 31 Dec",
