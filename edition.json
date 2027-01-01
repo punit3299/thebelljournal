@@ -3,7 +3,7 @@
  "market": "in",
  "date": "2027-01-01",
  "session_label": "Fri 1 Jan session",
- "prepared": "7:49 AM IST",
+ "prepared": "7:57 AM IST",
  "headline": "Oil jumps 7% and copper 10% before India's first 2027 session",
  "lede": "Brent crude rose about 7% and US copper about 10% on Thursday, while US stocks fell for a fourth day. Indian shares had closed 2026 higher, and since then Ambuja Cements has completed two mergers and Petronet LNG has warned three buyers about gas supply.",
  "glance": [
@@ -99,8 +99,8 @@
   },
   {
    "name": "Order wins",
-   "count": "3 companies",
-   "cue": "A monthly order total, a power line contract and a software order.",
+   "count": "2 companies",
+   "cue": "A monthly order total and a power line contract.",
    "stocks": [
     [
      "NCC",
@@ -121,16 +121,6 @@
      "After close",
      "https://businessupturn.com/business/bajel-projects-secures-mega-order-worth-rs350-cr-for-400-kv-transmission-line/",
      "The work is to be finished within 21 months of the award."
-    ],
-    [
-     "Newgen Software Technologies",
-     "NEWGEN",
-     null,
-     "Media report",
-     "The business-software maker received an order worth ₹36.67 cr, before taxes, from an Indian customer it did not name.",
-     "After close",
-     "https://businessupturn.com/business/newgen-software-secures-order-worth-rs36-67-15-200-from-indian-entity/",
-     "The contract runs for five years."
     ]
    ]
   },
@@ -230,9 +220,59 @@
   },
   {
    "name": "Sector news",
-   "count": "4 companies",
-   "cue": "Copper prices jumped after the US set a tariff on refined copper imports.",
+   "count": "9 companies",
+   "cue": "Oil and copper prices both jumped on Thursday; these companies produce or use them.",
    "stocks": [
+    [
+     "ONGC",
+     "ONGC",
+     null,
+     "Media report",
+     "India's largest state-owned oil and gas producer. Higher crude prices raise what producers earn on their output, Outlook Business has reported.",
+     "After close",
+     "https://www.outlookbusiness.com/amp/story/markets/crude-sensitive-stocks-fall-as-brent-tops-95-hpcl-ioc-bpcl-lead-losses",
+     "Brent crude settled 7.13% higher on Thursday, after Indian trading had closed."
+    ],
+    [
+     "InterGlobe Aviation (IndiGo)",
+     "INDIGO",
+     null,
+     "Media report",
+     "India's largest airline. Jet fuel is one of an airline's largest costs and follows crude prices, Business Today reported on 23 December.",
+     "After close",
+     "https://www.businesstoday.in/markets/stocks/story/brent-crude-prices-rise-in-five-days-sectors-that-took-a-hit-575341-2026-12-23",
+     "Brent crude settled 7.13% higher on Thursday, after Indian trading had closed."
+    ],
+    [
+     "Asian Paints",
+     "ASIANPAINT",
+     null,
+     "Media report",
+     "The paint maker uses solvents and resins made from crude oil, Business Today reported on 23 December.",
+     "After close",
+     "https://www.businesstoday.in/markets/stocks/story/brent-crude-prices-rise-in-five-days-sectors-that-took-a-hit-575341-2026-12-23",
+     "Brent crude settled 7.13% higher on Thursday, after Indian trading had closed."
+    ],
+    [
+     "Oil India",
+     "OIL",
+     null,
+     "Media report",
+     "The state-owned oil and gas producer also earns more per barrel when crude prices are higher, Outlook Business has reported.",
+     "After close",
+     "https://www.outlookbusiness.com/amp/story/markets/crude-sensitive-stocks-fall-as-brent-tops-95-hpcl-ioc-bpcl-lead-losses",
+     "Brent crude settled 7.13% higher on Thursday, after Indian trading had closed."
+    ],
+    [
+     "CEAT",
+     "CEATLTD",
+     null,
+     "Media report",
+     "The tyre maker uses synthetic rubber and carbon black, which are linked to crude oil prices, Business Today reported on 23 December.",
+     "After close",
+     "https://www.businesstoday.in/markets/stocks/story/brent-crude-prices-rise-in-five-days-sectors-that-took-a-hit-575341-2026-12-23",
+     "Brent crude settled 7.13% higher on Thursday, after Indian trading had closed."
+    ],
     [
      "Hindustan Copper",
      "HINDCOPPER",
@@ -254,16 +294,6 @@
      "The US starts a 15% tariff on refined copper imports today."
     ],
     [
-     "KEI Industries",
-     "KEI",
-     null,
-     "Media report",
-     "The cable maker uses copper as a main raw material. Shares were up about 6.0% at 9:19 AM on Thursday, Business Upturn reported.",
-     "After close",
-     "https://businessupturn.com/business/copper-rally-lifts-hindustan-copper-polycab-kei-and-vedanta-while-voltas-falls-who-gains-from-the-us-tariff/",
-     "The US starts a 15% tariff on refined copper imports today."
-    ],
-    [
      "Voltas",
      "VOLTAS",
      null,
@@ -272,6 +302,16 @@
      "After close",
      "https://businessupturn.com/business/copper-rally-lifts-hindustan-copper-polycab-kei-and-vedanta-while-voltas-falls-who-gains-from-the-us-tariff/",
      "The US starts a 15% tariff on refined copper imports today."
+    ],
+    [
+     "Motherson Sumi Wiring India",
+     "MSUMI",
+     null,
+     "Media report",
+     "The maker of vehicle wiring uses copper, which is about 10% of its revenue, Autocar Professional reported in March.",
+     "After close",
+     "https://www.autocarpro.in/news/motherson-sumi-wiring-faces-near-term-margin-heat-as-copper-prices-climb-131856",
+     "Customers repay most copper cost increases, with a delay of three to six months. The US starts a 15% tariff on refined copper imports today."
     ]
    ]
   }
@@ -362,12 +402,20 @@
    "https://businessupturn.com/business/force-motors-reports-december-2026-sales-figures/"
   ],
   [
-   "Business Upturn – Newgen order",
-   "https://businessupturn.com/business/newgen-software-secures-order-worth-rs36-67-15-200-from-indian-entity/"
-  ],
-  [
    "Business Upturn – copper and Indian companies",
    "https://businessupturn.com/business/copper-rally-lifts-hindustan-copper-polycab-kei-and-vedanta-while-voltas-falls-who-gains-from-the-us-tariff/"
+  ],
+  [
+   "Business Today – how oil prices affect Indian sectors, 23 Dec",
+   "https://www.businesstoday.in/markets/stocks/story/brent-crude-prices-rise-in-five-days-sectors-that-took-a-hit-575341-2026-12-23"
+  ],
+  [
+   "Outlook Business – oil producers and oil users",
+   "https://www.outlookbusiness.com/amp/story/markets/crude-sensitive-stocks-fall-as-brent-tops-95-hpcl-ioc-bpcl-lead-losses"
+  ],
+  [
+   "Autocar Professional – Motherson Sumi Wiring and copper",
+   "https://www.autocarpro.in/news/motherson-sumi-wiring-faces-near-term-margin-heat-as-copper-prices-climb-131856"
   ]
  ]
 }
